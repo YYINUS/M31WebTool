@@ -1,0 +1,388 @@
+{
+  "week_label": "Nov 28 – Dec 4, 2026",
+  "status": "5-minute scan",
+  "coverage_warning": "",
+  "cards": [
+    {
+      "id": "filtertheory",
+      "nav": "FILTER THEORY",
+      "label": "WATCH",
+      "label_detail": "",
+      "meta": "CONSCIOUSNESS · PSYARXIV PREPRINT · NOV 29",
+      "claim": "Removing the brain's 'filter' entirely would yield ten predictions about experience; some match mystical and meditative reports, and others are contradicted by them.",
+      "people": "Patrizio Tressoldi (Università di Padova)",
+      "links": [
+        {
+          "label": "PsyArXiv p38qx ↗",
+          "url": "https://osf.io/preprints/psyarxiv/p38qx"
+        }
+      ],
+      "stage": 1,
+      "stage_headline": "Stage 1 of 5: an idea, not yet tested.",
+      "stage_note": "This is a thought experiment checked against existing descriptions of experiences. It contains no new data.",
+      "impact_heading": "IF TRUE, HOW BIG A DEAL?",
+      "impact": "LOW",
+      "impact_text": "It is notable mainly because a psi-sympathetic author partly argues against a corollary of filter theory.",
+      "details": [
+        {
+          "heading": "What the work shows",
+          "text": "The paper follows a 'Total-Field' scenario, in which the filter is fully removed. Some of its predictions fit reports of loss of self-boundary, unity and altered time. Others are contradicted, notably by the sparse, contentless character of the deepest meditative states."
+        },
+        {
+          "heading": "Still unknown",
+          "text": "No prediction has been tested with new data or against a control condition."
+        },
+        {
+          "heading": "Would make it more convincing",
+          "text": "A preregistered study that tests the predictions against a control condition, such as matched non-meditators."
+        },
+        {
+          "heading": "Would prove it wrong",
+          "text": "A controlled study in which the predicted signatures do not separate the deep-state group from the controls."
+        }
+      ],
+      "follow": [
+        {
+          "name": "Patrizio Tressoldi",
+          "role": "Author; possible contact for a preregistered test"
+        }
+      ],
+      "todo": "No action until a preregistered test appears.",
+      "rule_label": "Trigger",
+      "rule_text": "Move to ACT only if a preregistered study tests these predictions against a control condition, such as matched non-meditators.",
+      "needs_owner": false,
+      "compare_text": "",
+      "compare_link": {
+        "label": "",
+        "url": ""
+      },
+      "primary_link": {
+        "label": "PsyArXiv: Tressoldi filter-theory preprint ↗",
+        "url": "https://osf.io/preprints/psyarxiv/p38qx"
+      }
+    },
+    {
+      "id": "widebinary",
+      "nav": "WIDE BINARIES",
+      "label": "PENDING",
+      "label_detail": "ABSTRACT STUB",
+      "meta": "MOND · ARXIV PREPRINT · DEC 1",
+      "claim": "An updated triples model estimates how many hidden triple systems go undetected in wide-binary samples.",
+      "people": "P. Shepherd, W. Sutherland, C. Pittordis (affiliations not in source)",
+      "links": [
+        {
+          "label": "arXiv:2612.01848 ↗",
+          "url": "https://arxiv.org/abs/2612.01848"
+        }
+      ],
+      "stage": 0,
+      "stage_headline": "Not rated yet: we only saw an abstract stub.",
+      "stage_note": "The stub updates the Pittordis et al. (2025) triples model and says about 6% of all triples stay undetected. We have not seen the headline results.",
+      "impact_heading": "IF TRUE, HOW BIG A DEAL?",
+      "impact": "MEDIUM",
+      "impact_text": "Hidden third stars inflate relative velocities and can mimic a MOND signal. Getting this contamination right is central to the wide-binary dispute.",
+      "details": [
+        {
+          "heading": "What the stub says",
+          "text": "About 6% of all triples are described as staying undetected in samples of wide 'binaries'."
+        },
+        {
+          "heading": "Still unknown",
+          "text": "The headline results, and how the contamination estimate changes the MOND test."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Gaia DR4 papers appeared in this window (e.g. arXiv 2612.03531 and 2612.03817), so the wide-binary test is about to be rerun."
+        }
+      ],
+      "follow": [
+        {
+          "name": "Indranil Banik",
+          "role": "Wide-binary MOND tests"
+        },
+        {
+          "name": "Kyu-Hyun Chae",
+          "role": "Wide-binary MOND tests"
+        },
+        {
+          "name": "Will Sutherland",
+          "role": "Co-author; triples modelling"
+        }
+      ],
+      "todo": "Read the full abstract when arXiv access allows.",
+      "rule_label": "Trigger",
+      "rule_text": "Move to ACT when the first wide-binary gravity test using DR4 appears. Fund a replication only if two independent teams' DR4 analyses disagree on whether there is a roughly 20% velocity boost.",
+      "needs_owner": false,
+      "compare_text": "Cookson & Banik found no MOND enhancement in Gaia DR3 once strict quality cuts were applied.",
+      "compare_link": {
+        "label": "Cookson & Banik, MNRAS 547 stag342 ↗",
+        "url": "https://academic.oup.com/mnras/article/547/2/stag342/8497444"
+      },
+      "primary_link": {
+        "label": "arXiv: Shepherd, Sutherland & Pittordis on hidden triples ↗",
+        "url": "https://arxiv.org/abs/2612.01848"
+      }
+    },
+    {
+      "id": "rarorigin",
+      "nav": "RAR ORIGIN",
+      "label": "PENDING",
+      "label_detail": "ABSTRACT STUB",
+      "meta": "MODIFIED GRAVITY · ARXIV PREPRINT (GR-QC) · DEC 2",
+      "claim": "Radial acceleration relations can be derived from anisotropic stresses in Einstein's equations, as an alternative to both MOND and particle dark matter.",
+      "people": "Sandipan Sengupta (affiliation not in source)",
+      "links": [
+        {
+          "label": "arXiv:2612.03078 ↗",
+          "url": "https://arxiv.org/abs/2612.03078"
+        }
+      ],
+      "stage": 0,
+      "stage_headline": "Not rated yet: we only saw an abstract stub.",
+      "stage_note": "The stub describes exact galactic solutions with flat rotation curves. This is a theoretical idea, but we have not read the full abstract.",
+      "impact_heading": "WHY IT MATTERS",
+      "impact": "",
+      "impact_text": "It is a third option alongside MOND and dark matter for explaining the radial acceleration relation. Its value depends on whether it fits real rotation curves.",
+      "details": [
+        {
+          "heading": "What the stub says",
+          "text": "Radial acceleration relations come out of anisotropic stresses in Einstein's equations, using exact galactic solutions with flat rotation curves."
+        },
+        {
+          "heading": "Still unknown",
+          "text": "Whether the paper fits any observed rotation curves, and with how many free parameters."
+        }
+      ],
+      "follow": [
+        {
+          "name": "Sandipan Sengupta",
+          "role": "Author"
+        }
+      ],
+      "todo": "No action this week.",
+      "rule_label": "Trigger",
+      "rule_text": "Look again only if the full paper fits SPARC rotation curves with fewer free parameters than MOND.",
+      "needs_owner": false,
+      "compare_text": "",
+      "compare_link": {
+        "label": "",
+        "url": ""
+      },
+      "primary_link": {
+        "label": "arXiv: Sengupta on the origin of radial acceleration relations ↗",
+        "url": "https://arxiv.org/abs/2612.03078"
+      }
+    },
+    {
+      "id": "fastktwo",
+      "nav": "FAST K2-18",
+      "label": "PENDING",
+      "label_detail": "ABSTRACT STUB",
+      "meta": "SETI · ARXIV PREPRINT (ASTRO-PH.IM) · DEC 3",
+      "claim": "A filtering method that uses FAST's multiple beams was applied to three observations of K2-18.",
+      "people": "Tao et al. (affiliations not in source)",
+      "links": [
+        {
+          "label": "arXiv:2612.05154 ↗",
+          "url": "https://arxiv.org/abs/2612.05154"
+        }
+      ],
+      "stage": 0,
+      "stage_headline": "Not rated yet: we only saw an abstract stub.",
+      "stage_note": "The stub suggests a methods paper. We have not seen the headline result.",
+      "impact_heading": "WHY IT MATTERS",
+      "impact": "",
+      "impact_text": "Rejecting interference using multiple beams is relevant to any future narrowband candidate from FAST.",
+      "details": [
+        {
+          "heading": "What the stub says",
+          "text": "It describes a filtering method that uses FAST's multiple beams, applied to three observations of K2-18."
+        },
+        {
+          "heading": "Still unknown",
+          "text": "Whether any candidate signals were reported, and how the filter performed."
+        }
+      ],
+      "follow": [],
+      "todo": "No action this week.",
+      "rule_label": "Trigger",
+      "rule_text": "Follow up only if a candidate survives re-observation.",
+      "needs_owner": false,
+      "compare_text": "",
+      "compare_link": {
+        "label": "",
+        "url": ""
+      },
+      "primary_link": {
+        "label": "arXiv: Tao et al., FAST multibeam filtering of K2-18 ↗",
+        "url": "https://arxiv.org/abs/2612.05154"
+      }
+    },
+    {
+      "id": "kytwentysix",
+      "nav": "KY26",
+      "label": "CRITIQUE",
+      "label_detail": "READ FIRST",
+      "meta": "TECHNOSIGNATURES · ARXIV PREPRINT (COMMENT) · NOV 29",
+      "claim": "As published, the Phobos 1 spacecraft model cannot be bright enough to match the calibrated photometry of 1998 KY26.",
+      "people": "Stefano Ivan Stinga (affiliation not in source), commenting on Hibberd, Crowl & Loeb (Hibberd and Crowl at i4is per the paper; Loeb's affiliation not in source)",
+      "links": [
+        {
+          "label": "arXiv:2611.39768 ↗",
+          "url": "https://arxiv.org/abs/2611.39768"
+        },
+        {
+          "label": "Original: arXiv:2609.24283 ↗",
+          "url": "https://arxiv.org/abs/2609.24283"
+        }
+      ],
+      "stage": 2,
+      "stage_headline": "Stage 2 of 5: uses data, but no comparison group.",
+      "stage_note": "It tests a published model against independent calibrated data (Santana-Ros et al. 2025), with no control group. The original claim is also stage 2. The analysis code is released as ancillary files.",
+      "impact_heading": "WHY IT MATTERS",
+      "impact": "",
+      "impact_text": "It removes the photometric support for a widely covered 'artificial object' claim. It does not settle the orbital evidence.",
+      "details": [
+        {
+          "heading": "What he says",
+          "text": "He uses a deliberately generous upper bound: perfect Lambertian surfaces, no shadowing and all orders of reflection. Even so, at the authors' spin axis the model is too faint by at least 6.3× (V scale) or 4.8× (conservative r′/R variant). With mirror-like surfaces it is still about 2× too faint."
+        },
+        {
+          "heading": "Phase behaviour",
+          "text": "Between two nights at 5° and 101° phase, the object fades 13.8×. The fitted model fades less than 1.4×."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Strongly mirror-like or idealised white surfaces at other spin axes have not been fitted yet. The comment explicitly does not address the non-gravitational orbital evidence."
+        },
+        {
+          "heading": "Would prove the critique wrong",
+          "text": "A spacecraft model with physically plausible reflectivity that reproduces both the absolute brightness and the 13.8× fading with phase."
+        }
+      ],
+      "follow": [
+        {
+          "name": "Stefano Ivan Stinga",
+          "role": "Critic"
+        },
+        {
+          "name": "Adam Hibberd",
+          "role": "Lead author of the original paper"
+        }
+      ],
+      "todo": "Read it this week. It is a good template for the claim-versus-calibrated-data tests we fund.",
+      "rule_label": "Decide",
+      "rule_text": "Do not fund any further work on the KY26 = Phobos 1 idea unless a reply fits the absolute (calibrated) photometry.",
+      "needs_owner": false,
+      "compare_text": "Read against the original Hibberd et al. paper, which itself says that observations at rendezvous should settle what the object is.",
+      "compare_link": {
+        "label": "Hibberd et al., arXiv:2609.24283 ↗",
+        "url": "https://arxiv.org/abs/2609.24283"
+      },
+      "primary_link": {
+        "label": "arXiv: Stinga comment on Hibberd, Crowl & Loeb ↗",
+        "url": "https://arxiv.org/abs/2611.39768"
+      }
+    },
+    {
+      "id": "meerkat",
+      "nav": "MEERKAT",
+      "label": "BENCHMARK",
+      "label_detail": "",
+      "meta": "SETI · ARXIV PREPRINT (ACCEPTED, AJ) · DEC 1",
+      "claim": "No narrowband signal was detected in 18 galaxy clusters (about 2×10¹² stars), so fewer than about 2 in a trillion stars host a continuous Earth-directed transmitter of EIRP at least about 5×10²⁸ W.",
+      "people": "Yuri Uno, Daniel Czech, Chenoa Tremblay, Tetsuya Hashimoto, James O. Chibueze, I-Non Chiu, Tomotsugu Goto et al. (affiliations not in source)",
+      "links": [
+        {
+          "label": "arXiv:2612.01554 ↗",
+          "url": "https://arxiv.org/abs/2612.01554"
+        }
+      ],
+      "stage": 2,
+      "stage_headline": "Stage 2 of 5: uses data, but no comparison group.",
+      "stage_note": "It is a systematic search with filters to reject radio interference, but no other team has repeated it. Accepted to the Astronomical Journal (DOI 10.3847/1538-3881/aeaa4c).",
+      "impact_heading": "WHY IT MATTERS",
+      "impact": "",
+      "impact_text": "It sets a ceiling on how loud extragalactic 'supercivilisations' can be, and is the reference limit for extragalactic technosignature claims.",
+      "details": [
+        {
+          "heading": "What the work shows",
+          "text": "The data were taken commensally with the BLUSE backend, July–December 2023, in the UHF and L bands. The search used about 1 Hz resolution, drift rates up to ±10 Hz/s and 290 s integrations. No candidates were found with signal-to-noise between 10 and 40."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The upper signal-to-noise cut used to reject interference means very loud transmitters, above about 3×10²⁸ to 2×10²⁹ W depending on target and band, could be missed. The abstract states this. The search covers only drift rates above 0.2 Hz/s."
+        },
+        {
+          "heading": "Would prove the limit wrong",
+          "text": "A re-analysis without the upper signal-to-noise cut that recovers a persistent signal."
+        }
+      ],
+      "follow": [],
+      "todo": "File as the reference limit for any extragalactic technosignature claim. No action needed.",
+      "rule_label": "",
+      "rule_text": "",
+      "needs_owner": false,
+      "compare_text": "Read alongside the Breakthrough Listen ten-year review.",
+      "compare_link": {
+        "label": "Breakthrough Listen review, arXiv:2610.07482 ↗",
+        "url": "https://arxiv.org/pdf/2610.07482"
+      },
+      "primary_link": {
+        "label": "arXiv: Uno et al., MeerKAT SETI search of galaxy clusters ↗",
+        "url": "https://arxiv.org/abs/2612.01554"
+      }
+    },
+    {
+      "id": "desi",
+      "nav": "DESI",
+      "label": "BENCHMARK",
+      "label_detail": "",
+      "meta": "VACUUM ENERGY / COSMOLOGY · ARXIV PREPRINT · NOV 30",
+      "claim": "The preference for evolving dark energy in first-year DESI data weakens a lot when supernovae below z = 0.1 are excluded, while three-year DESI BAO data plus CMB alone still favour a departure from ΛCDM.",
+      "people": "Ioannis D. Gialamas (affiliation not in source)",
+      "links": [
+        {
+          "label": "arXiv:2611.40843 ↗",
+          "url": "https://arxiv.org/abs/2611.40843"
+        }
+      ],
+      "stage": 2,
+      "stage_headline": "Stage 2 of 5: uses data, but no comparison group.",
+      "stage_note": "It is a re-analysis of public data across several fits.",
+      "impact_heading": "WHY IT MATTERS",
+      "impact": "",
+      "impact_text": "Any 'vacuum energy is changing' or zero-point claim has to be consistent with this.",
+      "details": [
+        {
+          "heading": "What the work shows",
+          "text": "Both truncated parametrisations and canonical scalar-field models fit the data, and neither needs a phantom phase. In one Higgs-like potential model, the probability that the potential's minimum is negative is 93.8%. That figure depends on the model and priors chosen."
+        },
+        {
+          "heading": "Still unknown",
+          "text": "How robust the result is to the choice of supernova sample. Only DES-SN5YR is named."
+        }
+      ],
+      "follow": [],
+      "todo": "Use this as the consistency check whenever a fringe proposal invokes DESI. No action.",
+      "rule_label": "",
+      "rule_text": "",
+      "needs_owner": false,
+      "compare_text": "",
+      "compare_link": {
+        "label": "",
+        "url": ""
+      },
+      "primary_link": {
+        "label": "arXiv: Gialamas on DESI evolving dark energy ↗",
+        "url": "https://arxiv.org/abs/2611.40843"
+      }
+    }
+  ],
+  "left_out": "Left out were off-remit or mainstream papers (Gaia DR4, f(R)/teleparallel, QCD, quantum information, the Regge-lattice papers 2612.04408/04409, and non-fringe comments), the Dörner 'PSI' cognitive-architecture paper, items outside the window (DARPA MARRS coverage, a cold-fusion essay, Casimir startup funding), and AARO journalism with no sensor data.",
+  "searched_note": "We searched arXiv listings (rate-limited partway, so three items are stubs only), PsyArXiv, the Journal of Parapsychology, JSE, PLOS ONE, RSOS, NTRS and Retraction Watch; PubPeer was not searched directly, so its contents are unknown. Nothing new turned up for LENR/fusion in solids, psi experiments, UAP with sensor data, or zero-point/vacuum experiments, and no failed replications were found.",
+  "start": "2026-11-28",
+  "end": "2026-12-04",
+  "generated": "2026-12-04",
+  "generated_at": "2026-12-04T21:37:28+00:00"
+}
