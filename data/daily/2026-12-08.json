@@ -1,0 +1,1415 @@
+{
+  "date": "2026-12-08",
+  "headline": "SpaceX stays standalone as Tesla merger talks collapse over valuation",
+  "bottomLine": "Tesla and SpaceX ended merger talks over valuation, so SpaceX trades on its own: settle the position plan before the Grok 4.8 launch hinted for Dec 9. Nvidia's filing troubles and a Fed hike due Wednesday weigh on tech.",
+  "portfolio": [
+    {
+      "company": "SpaceX (prev. xAI)",
+      "title": "Tesla and SpaceX end merger talks after failing to agree on valuation",
+      "brief": "Tesla disclosed in an SEC filing that talks on a roughly $3.5 trillion merger ended over valuation and its special committee was dissolved. Tesla stock fell about 10% Monday.",
+      "impact": "With the deal off, SpaceX stands on its own numbers; Hyperliquid's SpaceX-linked contract rose while its TSLA perp fell 9%. Bloomberg and NPR say a tie-up could return, so the premium isn't gone for good.",
+      "action": "Have the SpaceX position owner decide by Friday whether to hold or sell the next tranche now merger upside is gone, and confirm the first sale was executed.",
+      "sectorId": "space",
+      "confidence": "confirmed",
+      "topRank": 1,
+      "itemIds": [
+        "n1",
+        "n2",
+        "n3",
+        "n4",
+        "n5",
+        "n6",
+        "n7",
+        "n9",
+        "n10",
+        "n13",
+        "n16",
+        "n17",
+        "n19",
+        "n20",
+        "n22",
+        "n41",
+        "n43",
+        "n176",
+        "n296"
+      ],
+      "sources": [
+        {
+          "id": "n1",
+          "name": "WardsAuto",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX3JtSHRBdExoaUxQSnNtWDdTNVo3V1JGZXNOeWxWd3Nac1MyRzlYeFlRbzd2WXp2Q011UDZTQ3FUNVJpenV4TEdaNXBsV2ZjcEI1RkpRXzRkb0x0N1lneDRGajBLRkNuY2YyV1VPYjBBckxBOVV0QXJ1V2tNUk5PSQ?oc=5",
+          "publishedAt": "2026-12-07T21:21:43.000Z",
+          "title": "Tesla, SpaceX merger is off the table"
+        },
+        {
+          "id": "n2",
+          "name": "Los Angeles Times",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMUZTWHpBTmtMYWdVMkthNDZsOG1PRVEwTFYyb05NOTBIZnhfN1hqemRLdUI1OTRVNDNhbVA1S3RXNmI2MWJXUVhNTmJ5bnBTUldxUUVBd1daUWVnaHppcEZwS1ZEZ2c4Yk1WdlJXUE9HTjFpLV9xRXBSNTh4VFI1U2h0VVNLVVViM0FRUw?oc=5",
+          "publishedAt": "2026-12-07T22:30:00.000Z",
+          "title": "Why Tesla and SpaceX called off merger talks"
+        },
+        {
+          "id": "n3",
+          "name": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYVJCMHY5Q19qWEJ1ZHQyQjZZeUlOdWFOdXVVNDUxbTJlRlp4Q0hCSWctcWc4S0s2a05wRVAyUllhV19mbnNIMEZqajZSQ0JpYThqalduWTJNbHE4NnpKMldPbmh6OEREQnRNcTNaRzc2SmFkT2xjWTRRWjNMQTZlb2JR0gGHAUFVX3lxTE82bUFRdXlFaGt6VU9ySjZqVUVlX0d1TEpfZi0yR3k1RjM0QXdMa05rVWh4clpCOWlHTnltSjlXQ0FNbmRqQnQxUnFlVHllMzlZVDFVLVJ2YUhUV2t4Y0xvNGNxUVlNR21SQ3d0OXpNUnlpcS1TTnFaNmlSYVpKdHJiSV95NmJ1aw?oc=5",
+          "publishedAt": "2026-12-07T11:59:18.000Z",
+          "title": "SpaceX and Tesla terminate merger talks after valuation clash"
+        },
+        {
+          "id": "n4",
+          "name": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUjJQa2Zoc1lHOU1nRFRHRkxIOXU5dVQ4N3V6aWUxSmZhQ1RnTVJNMTJpbzk1WTJTQU5UVXBmT2VwRzRGcFR1cEtYRmE4TXhFQW1RNHpvMWMtNHJGM29rY2VTSDZaaXVyVmxXcS15bG9VWElrTWhKQ1FSeHhUQWJJMEVyVzFFdw?oc=5",
+          "publishedAt": "2026-12-07T23:32:54.000Z",
+          "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation"
+        },
+        {
+          "id": "n5",
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/frontier/technology/tesla-and-spacex-end-merger-talks-without-an-agreement",
+          "publishedAt": "2026-12-07T12:20:31.000Z",
+          "title": "Tesla and SpaceX End Merger Talks Without an Agreement"
+        },
+        {
+          "id": "n6",
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOczkzYkpxdzJrU0RVbGtWSmtZamhSVG9UY2lIRnAwdDZnVWlqT1N1aURNZldjNlFpbXNrY2tBcmliT0xPaTdjS0I5MGgwaEd4VXZlSkNOdnNhaklkSVdqMDlKU21CZjdWZE9qckYzMGo4SjhvNlZpb2tDeWZscjY0S090WUt6RGRMSjVTOFhybXlNd2VmOWpnbkEzbW16bWdsVGE2MWloaG04X0hhUjJDTjZSMy1DaWhDOXBHQWdHVmpFdw?oc=5",
+          "publishedAt": "2026-12-07T22:32:51.000Z",
+          "title": "The SpaceX-Tesla Merger Talks Are Dead, Long Live the Tie-Up Talks"
+        },
+        {
+          "id": "n7",
+          "name": "Morningstar",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWpLSE8wNnB5OVRwTWdQdXpybU9NMW5uVWdEMXZZOW50TlNBbURFaVMzaFBaN2g2elpaTWltMVZRZU1ZbjBYQzVHbm5YeTMtcTFtVUlIejd6NFFPanRZeUhWTmc0WTJ4YkpsZmZQc0dlYWNocFh2WmFiWDR0aGVpSktEZGFYVlJ1M0NkdlphdHlNT0d5Nk1wSTVTb2lSTmkwUGRXQk90Skdldw?oc=5",
+          "publishedAt": "2026-12-07T17:49:35.000Z",
+          "title": "Tesla and SpaceX: Merger Talks End as Companies Unable to Agree on Valuation"
+        },
+        {
+          "id": "n9",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+          "publishedAt": "2026-12-07T14:09:15.000Z",
+          "title": "Tesla, SpaceX call off merger over disagreements on valuation"
+        },
+        {
+          "id": "n10",
+          "name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-07T21:20:00.000Z",
+          "title": "Tesla&#x2019;s stock slides as SpaceX merger talks are called off, but one analyst sees a &#x2018;silver lining&#x2019;"
+        },
+        {
+          "id": "n13",
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/07/tesla-ends-spacex-merger-talks-after-failing-to-agree-on-valuation-hyperliquid-tsla-perp-drops-9",
+          "publishedAt": "2026-12-07T12:00:36.000Z",
+          "title": "Tesla ends SpaceX merger talks after failing to agree on valuation; Hyperliquid TSLA perp drops 9%"
+        },
+        {
+          "id": "n16",
+          "name": "CNN",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGTmRfY1pLR3J0d2l4QWo0eHRtVjBlN1ZZblVlMkl0SmZ4NGk0OWlfcEtXYjk0ZWR1cTAyZTBZU0ZBb0g3bHFqMHRMQjZCYVhKOV8xemxCekt1eHR6aUkxRFlxb3k0OHo3TFdCM1A2bUk?oc=5",
+          "publishedAt": "2026-12-07T12:13:07.000Z",
+          "title": "Tesla and SpaceX call off talks for history’s biggest corporate merger"
+        },
+        {
+          "id": "n17",
+          "name": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWRGViZUcwZGl3b2lySVNRNGtlVVBWdTdIeDM2Y3ZRdlN0dUVpczZKR0F3YlA0S1B1Z2VZaHNXTWpMeTFFRFNlSEE1OTlZcWNsaU9zcWdTQThKZ2pja2ZPV0NCOGVYMGw2cFdkWWVqVm50VDVfcEdz?oc=5",
+          "publishedAt": "2026-12-07T22:53:00.000Z",
+          "title": "SpaceX, Tesla Call Off Talks to Execute Largest Merger in History"
+        },
+        {
+          "id": "n19",
+          "name": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmZpWjFUdmN1RWdVeHhkdFpJVFVhZVdUQVZIaXNPUjRDNEhkZGM1MUJuVWtqYnlrcHpndzNsbTROWGhxclpIblVPcGdNczNVNXRXOHZCRExoYnh5SHlHSGFNeG1USlA3aktxT0Zydzc2R1h5VlpOUlJQU1MyYzV0RzVINkRienVYLXM2b09WUEZzQXlPSzh2VzZFQ1h0dnByREZJVFY1Zktxdw?oc=5",
+          "publishedAt": "2026-12-07T19:35:00.000Z",
+          "title": "Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End"
+        },
+        {
+          "id": "n20",
+          "name": "NPR",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQkQzZVJiYXk2MmJhdVFvYS1BQ0xUTEd3SjI3OTVSX0VRZklyeGpMTzJoSDhsV2FvaUdrZmlNVjg2RmJ2VFE5U2ZUSHFidUswbTdNeGs0SGx2cVFOemJfemhqOHR1bk9EWHJWRHJWU012bFU4VEFkeE9iWXUxbTZJcA?oc=5",
+          "publishedAt": "2026-12-07T15:38:23.000Z",
+          "title": "Tesla and SpaceX call off a merger — at least for now"
+        },
+        {
+          "id": "n22",
+          "name": "Fortune",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNHpWLTdCcENyc09DN2lUSGNYclJUVXhPLXZDRTIybWhLdzVfZnpIcGxWeGF2QzZSa1Z4ZzNobWx6UUZUTVlXWGtUYXlTNmZTcV9UdWZRSi1OcnhYdzAwdGdGU2xtOUNrV0g2VEpNSEFTMGpzakVsN19QVDY1TV96M3Q5WWhUcTF2UDNnUkNyX1o0LTYzM3JVRVptVURqaHZBUWQwYnQtMjRTLXU1UTA0UnI3SFJ2REtMZ1pnX0hwRmx2Qkw5dU9VUnBBeFBDLU52YXJKaGhGaWtGVlNVSVFSdXlZeUxVN2hhdTUta0dlLVZFZw?oc=5",
+          "publishedAt": "2026-12-07T17:39:00.000Z",
+          "title": "Elon Musk’s dream to consolidate his business empire hit a wall as Tesla and SpaceX abandon $3.5 trillion merger talks"
+        },
+        {
+          "id": "n41",
+          "name": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTUZrNGFnUUpKYlAwM2NnSVhFWkFyc25yX0NCcFNrdlRkTE9hb3hCTnVXTWhBUHVKelppYUVseWlHSjRWSlVRbXlRYkdCTThpb0hjWFBXSldaX0wtYV9PdDZxbldDdWxRODI0Qzh1cjhNenY5Q0ROWW4wWnNBakFzUzA3UXBkNk5DSFIwNG1JXzhxV0hNZmYxbHpLSTRfbDFFZHpyREtIOFQ2SnV4SE5ENVlTNWJJVkRpTXdTX1ZwRQ?oc=5",
+          "publishedAt": "2026-12-07T17:44:00.000Z",
+          "title": "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout"
+        },
+        {
+          "id": "n43",
+          "name": "Ars Technica",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUlpETnhQWnU2bzQ5THVDcFYxdGVGMTMxcWFONnJvb3dvZWszSm5KOTJKMV9RLURHSW95YWdNYy1RaUhSY3p3OEhQaURfdkt1d3VWWnlFMFpIWFVuNk5fUTM0Tmx1d1N3eUlMc0M3dkZ3Uk0xR0RIWC1xd0lxYnVTYm9HXzJOUnVZSjBlSGFNdGMyR3otNlI5Uk9fSlpNc1RVM1ZhYWxFQzg1MkNL?oc=5",
+          "publishedAt": "2026-12-07T13:20:40.000Z",
+          "title": "SpaceX and Tesla abandon merger, can’t agree on how much Tesla is worth"
+        },
+        {
+          "id": "n176",
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUlhnaEVTU0k0UHBHSTRybHJlazRJMm5IXzRLbEJJMUNsdW9SQXg3aUZlaEFiU3FPbDBIT3Q2bmJZNzE2NzhkVTFLRm9mOU8wZkV1S1NrWk1LSWpEZ0FKbXl2MnNXc3psUGV4eWQyWmNkU3NDcThILWhVLTlSLUFqN1VzTy1ZSDliWERsWW5oLWljRTg4LWp0WnFlMFV0eFdSUjlxcy1jR2Q1RFNuNzUwR3I2d1JTd0JhWFp4ZGhfaDNfQ1k?oc=5",
+          "publishedAt": "2026-12-07T21:38:53.000Z",
+          "title": "Tesla's record $168 billion wipeout erases its entire SpaceX merger run"
+        },
+        {
+          "id": "n296",
+          "name": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KZHBpWWJoY1JzVWN6QV9UWUE2Njk0V1JXRWwtU2daVF9xZkVkUXhBdWJGY0ExUDF2eF9SQXdUZzBMSlQtT01DRXhNNTRZZHJnTDdZMnJHSjJpN2o0QzdQQWhMN20xY3lk?oc=5",
+          "publishedAt": "2026-12-07T15:40:46.000Z",
+          "title": "Tesla, SpaceX won't merge after failing to agree to terms"
+        }
+      ]
+    },
+    {
+      "company": "SpaceX (prev. xAI)",
+      "title": "New Mexico sues xAI over Grok child images; Grok 4.8 hinted for Dec 9",
+      "brief": "New Mexico's DOJ sued Musk and xAI, alleging Grok lacked safeguards against sexual images of children. OpenAI reversed its plan to cut Grok Build's model access; a teaser hints at Grok 4.8 on Dec 9.",
+      "impact": "A state child-safety suit lands days before a model launch, so Grok 4.8's safeguards now carry legal weight. OpenAI's reversal keeps Grok Build supplied, removing one product risk.",
+      "action": "Ask SpaceX IR before Dec 9 whether Grok 4.8 ships with new child-safety filters and whether the New Mexico suit is a disclosed risk; report back to partners.",
+      "sectorId": "space",
+      "confidence": "confirmed",
+      "itemIds": [
+        "n61",
+        "n62",
+        "n93",
+        "n94",
+        "n162",
+        "n709",
+        "n711"
+      ],
+      "sources": [
+        {
+          "id": "n61",
+          "name": "New Mexico Political Report",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY2ctRkNoOW55cURxWXlobVgwTjNXVElRTGVYWVRJdDN3emJ3OVdPeFFoaUlVYkNjbjlfVWlIVjFrN0ZyMHVNaWNvMWhxdFpaWm4wTWVWZmMzaDM5UnZERlBObmdLYUhrS0xKS2pEcGViQl9HLW53M3FxZ0Z6RmtlQVl6RzJMSHp1X1NlRDdjMVlYTjhIaDU1cm5NRm9EMGdHT2JaYjBTZkczcWlteWU5Vzk4MFMwbnNOS2ZORXp6RUlPSXFFQ3puT28wVWtBcDVrbzNfUDl6V1FRelczeVVzLVREU2dTc1BzUkdKb2t3?oc=5",
+          "publishedAt": "2026-12-02T01:20:28.000Z",
+          "title": "Fresh from Meta lawsuit win, New Mexico sues Elon Musk's xAI to block Grok from making AI-generated images of children"
+        },
+        {
+          "id": "n62",
+          "name": "KOAT",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR0hnMlNvdjY4WmQ3OHVjdFRhYmJwNXpCODJCTkRuTFJCYWVHczJ3QjVGSG5lazctbmk3UGJqQmgzaE9lY0lBSDQtRzZxTXpCd0JuRFJ4aHpadllnbndBM3JoZExWejZmMlhCcm9JWE1kRUtmOFphVVNnTFg1OW5RZHREWUo0M0tOMm9DMDFvcXo?oc=5",
+          "publishedAt": "2026-12-02T12:51:00.000Z",
+          "title": "New Mexico DOJ sues Elon Musk and xAI over Grok's creation of sexually explicit images of children"
+        },
+        {
+          "id": "n93",
+          "name": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYzdhQ1FhOXY2NjdzdGtwZWxNN0VsenRBU0Rra3pFM2o0S3hIWlJBMmtfV0NPSUJEa0YwOU1iNVhlM3gwWlVBY21Wd0h2VlpfMVBPZ2V2TVNwcmp1Z19OOVRtd0R5aW4yaC1BMFRwQVpWQ1I3cEFwT25YT2wyZVd0SzlwcTROU293dmptcExKM1Z0TDRRNlozUm80aHZ2QlFoZFdxcmIxYmFZZw?oc=5",
+          "publishedAt": "2026-12-02T08:09:59.000Z",
+          "title": "New Mexico sues Elon Musk, xAI over Grok child sexual abuse material"
+        },
+        {
+          "id": "n94",
+          "name": "KOB 4",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVVF4NlIwZGxVZ2kxOFpRMDRPenZLSWc5TzhkOV9fbk8tRHJEQ0RyOGIwOHhCZ3UwVlUyaTdrMFdlRkRFREhRWTdLS1E4VXNjaEpJQWtuQ2ktMU9WUTJfZVhSTjI4bG5FbFl2WFJuREN5aEMtVDFyaHRCeTd3ZGJfcUFIZGg5U0FKMnlhTmdhOElNYkNhRFNHYlZlMEY4Zw?oc=5",
+          "publishedAt": "2026-12-01T18:01:05.000Z",
+          "title": "New Mexico sues Elon Musk and xAI, alleging Grok lacked safeguards"
+        },
+        {
+          "id": "n162",
+          "name": "BorderReport",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdXpCOVJWTXBEYzBveC0wbEEwejhEY21fRWlHT0wwZE9Ud1h6TTdJLXpKNkhHbzhmNG5VVlVxS0lMMC1PUWg3TlFiVzBUZzVEWEMtOXFBdTdZejNDdTNjN0JlS1dKRXJQWm5HVnVtbUNSUW1hcVhkRGcxZFY1R3A3bVZCT3pHSXZDOXFfSXh2dHhnR19FM3VXMmxVRG15cEw3bXA2N3kxcW9aRlNRa0NzUEdqYVMzNHBZVDNmQ2tRSXJIVHREZ280QlRuemIwV3FhRjhia3BKVmF1QVlZY2VpTFJKbVJ5QdIB6wFBVV95cUxOZF8wUFhQUDJ4dkdkRlI4QTN1WUhWd3hHOTZ4eWthMjZ4MWhjQTQ2ZDBjWHhGTUl4anF6aW1pQWN0MkhtbkZwcWdHWGNPRnFFTVlQQnZyeERVbEYtXzd6UHBfSU9aOXV4cmRWR3NqdW1aekg4enYtRU9Ta1ZacWNNUG1lQXZMbENXbW1ROFBjRnFNODRmUnk2Rk9jZTcxeFZtXzl5TTAwbjBYT2xxbXgxR0lwYk5kNktmQWxxczZGRHpmZVc4TG5ZSWxRZmVGajdvZjdsVUU1Z2VOS3lvOWo3SEh0X2R3djlEbmxr?oc=5",
+          "publishedAt": "2026-12-03T22:26:37.000Z",
+          "title": "New Mexico sues Musk, xAI over sexualized AI images allegedly depicting children"
+        },
+        {
+          "id": "n709",
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ2JNMHI1Z0dMaWxIY0xYXzQwdlpEWElGZGpRY3RMWnVMZU1HNGdxTFlsbFV0bWNVQVNFdTV3cmdwQVh0LTRhQ0dtaDJ1a1FhUGxzb09nUVhNWk9BTE1RVFlJLWZ1UmZkTGhEWDZHSEJqdlNVMWQ5VzZhazI5blpjcTJZZzVrU0pfREhPcXJwazRNTXJiN2U1eVpWOEJHTXNHb3A4MUszajFJdTJtREdXMXV3dXE?oc=5",
+          "publishedAt": "2026-12-03T00:04:00.000Z",
+          "title": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models"
+        },
+        {
+          "id": "n711",
+          "name": "TestingCatalog AI News",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUMxTnRWZkVna3Y5MXhFMi1yLTd0RGNXWl94dDdrdEdJeTZoS2hPU1ljTkktV0tsYXhXek5NanYtMUJHWWRvMjEzMVloTlZwUm1zUWVIVXF2QUhQS1ZVWUhhc2hsdldUR0VvTWVSS1FleU9PejBjdWFwYjB4dlM4ZkNoVDNjS1k?oc=5",
+          "publishedAt": "2026-12-06T09:55:40.000Z",
+          "title": "Grok 4.8 teaser hints at December 9 release date"
+        }
+      ]
+    },
+    {
+      "company": "Erebor Bank",
+      "title": "Erebor lends $125M to Positron AI and backs a $100M-plus Harbinger financing",
+      "brief": "Erebor Bank is giving Positron AI a $125M credit facility and backing a Harbinger Motors financing of more than $100M.",
+      "impact": "Erebor is now visibly lending deposits to frontier-tech companies, which is how it earns. It also shows a venture-debt route portfolio companies could use.",
+      "action": "Ask Erebor by Friday for the Positron facility's pricing and collateral terms; if portfolio companies qualify, make the Circuit intro it asked for.",
+      "sectorId": "money",
+      "confidence": "confirmed",
+      "itemIds": [
+        "n275",
+        "n277",
+        "n654",
+        "n655"
+      ],
+      "sources": [
+        {
+          "id": "n275",
+          "name": "PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOek1NNUZBYmdHVjVLV1JDTUtZNk5XelpTY3gzMlFRbnJ2R0Y3QlAxeG1PMEVIaUJ6ckZ4UkZxTnNqSUkzeDZfWk9tS21fc2tWaXJTaWg4d1o4cFFUZWRqTVYycGE2Y2Q3X0pfUEp2REVWeldwQjhlanRUZ2lSd1p0NTFiYWV6TVRMcC1zSDFGd2NxRy1RakZLZDJmWmdjUzg4TkZWYnZKcW5oUnpvNDI3TTFRSDR4ekJleVNXQUZ3?oc=5",
+          "publishedAt": "2026-12-07T22:30:00.000Z",
+          "title": "Erebor Bank to Provide $125 Million Credit Facility to Positron AI"
+        },
+        {
+          "id": "n277",
+          "name": "Dealroom",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOVFZbjQxOVEwV1lScUprcURSOVNhOHVicW9sVm9LVnRJVlBuNWVtWHRoZzdlNEItam1lSmZNMHhRUm1vNm9sWUtjYlNpNHJWT1cwNEFJaVJWSDVsNkJPNE5hOWlHcXU5cktaZnkyajc4MXhOYnJRa0V0NDUtU3FmTmRjUGdyZGNsVkUwRnM3aGEtSERETkl4TXhRb09KRlBnZ29VWg?oc=5",
+          "publishedAt": "2026-12-07T22:47:46.000Z",
+          "title": "Positron AI secures $125M credit facility from Palmer Luckey's Erebor"
+        },
+        {
+          "id": "n654",
+          "name": "Orange County Business Journal",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRE8tMEdaUmIxTktqRFpIdDBNWUNQdzRYbVVYd3Q2RkZmdmpidjJJeVk1TDJDSElKdEliUHVIU25GVThySWFxbG1YQ1hjLU0ydk5PMHluS3hqN3RwLUdUYllHeXdDcVY1S2NkNVJmbk85a0RSUXFISXExOVhDZndCOENReWY?oc=5",
+          "publishedAt": "2026-12-07T17:35:04.000Z",
+          "title": "Luckey’s Erebor Backs Harbinger in $100M-Plus Deal"
+        },
+        {
+          "id": "n655",
+          "name": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc2FDdUJfZ1U0YWs1YjVXanJjRTdUZXNEZGhEX09BdHE4ZTJyWHhBS0k0YW9WdEppc3dwbllNMHd2TWJoUDNPSnBMb0Y2bmdfQWZaRS1hcVBab0VZMVJiNFBOOW5pU1dtbmlRai1Kd1JHYjRaeXlJX2pfVFRhTEpFWXFfWXZhaThMcElvOG5MVUF2SERfOHZMMnVTYjdDaEZX?oc=5",
+          "publishedAt": "2026-12-07T23:00:00.000Z",
+          "title": "Erebor Backs $100 Million Harbinger Motors Financing"
+        }
+      ]
+    },
+    {
+      "company": "Perplexity",
+      "title": "Amazon's suit over Perplexity's shopping agent partly survives dismissal",
+      "brief": "Part of Amazon's suit over Perplexity's AI shopping agent survived dismissal. Separately, Perplexity caught an AI attacker (48,000 requests in 13 minutes) that reportedly hit two other companies.",
+      "impact": "The lawsuit, not the attack, is the risk: it tests whether agents can act on third-party sites, the core of Perplexity's agentic push. The blocked attack is a security credential, not a legal offset.",
+      "action": "Ask Perplexity's counsel by Dec 15 which Amazon claims survived and the settle-or-fight plan; use the call to get the NVIDIA-round confirmation.",
+      "sectorId": "ai",
+      "confidence": "confirmed",
+      "itemIds": [
+        "n286",
+        "n665",
+        "n677",
+        "n285",
+        "n289",
+        "n666",
+        "n667",
+        "n668",
+        "n287",
+        "n288"
+      ],
+      "sources": [
+        {
+          "id": "n286",
+          "name": "Bloomberg Government News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa3FCWjBGT1BiQW92WjZQak9qYTAtN3o1UDJVdmc0LXA1VnVwU3hYZWNmN1hPRjFhMnRyR1FkZmNDX3YxLUlKUkJ0bXNIdE93UU9vTG1SejB2OW55SDkzX0NBY2dNWnNfa2FmSmF1Zk9JcElVWDNWX254anFwcTdoUG9mbFBXVExyYWxHNGkwamtUeVlscVlr?oc=5",
+          "publishedAt": "2026-12-01T21:07:00.000Z",
+          "title": "Amazon Suit Over Perplexity’s AI Agent Partly Survives Dismissal"
+        },
+        {
+          "id": "n665",
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUGxMSnpvMVpXVVVwRE5hVHNta25XYVNWXzJON0stcGx5a19SREE3ZVVUTE9hbmJXaXhyano0bnZSWjliZFROUUFhVmlTRHhUU0I1eGJIR09HRWQ0Z1RkX1BLYzk5TlV4RWRwNlRmeHVlc2hRYnJEcFpLSXNUT3VCeTI3Y0NvZkg1eGN4a2dQemhSUzhjN2tXZWlidmExTnJNOTBleDFjcUhGaFp6UEszRVRlaDNZUDJLSHRxRHRpQjFKZw?oc=5",
+          "publishedAt": "2026-12-01T17:00:08.000Z",
+          "title": "Perplexity fends off some claims in Amazon lawsuit over AI shopping agents"
+        },
+        {
+          "id": "n677",
+          "name": "TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcHdaV0tfQW0za3BTMnludXJMaUJWTnpETjhENlJGNVQ4SlpxTDU0SUZrS3FLTW9rWjdhUnBDRFlHdnZEanJ4MFBFWEpiWlkwRk9LWmQ0Nl8yUXZPVjZ1TF9GZGVNS2JBU0o0S1YwSEpUYVp2Y3lRQ0R6VjM5X1VveVQwMTkycXQyVGVtQUsxRTJ0eXRHVnk5MUs5Y2J2aVZ5?oc=5",
+          "publishedAt": "2026-12-02T19:29:16.000Z",
+          "title": "Perplexity caught an autonomous AI hacker trying to steal tokens"
+        },
+        {
+          "id": "n285",
+          "name": "Help Net Security",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbnVpNlpmcm5XU0l6aDFQdVJYdlUwckhzSWJiZ0ZhN1RkRTRnOTd3TDVUbjVRWmZrMU1lbE1XRWNlYnIyN25XNjJ1SUpWd2tmWTQtNXVrZGRTSXNHRlVldldSZjlZWk9ubGhxczBRTENQTmNZT3IyV3dTa0hLSVhpR0FtbWVoX0xD?oc=5",
+          "publishedAt": "2026-12-03T10:42:54.000Z",
+          "title": "AI agent that failed to breach Perplexity compromised two other companies"
+        },
+        {
+          "id": "n289",
+          "name": "The Hacker News",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wSWVaREVvcHcwblp4VkE2YnZJbUU3MXNHTUxqTEJDN3Q2MHdTZEt2WlNiRzl4QjJsMVhLazhNNUR3ajF2eHBCY3RCOEhxTGhuS1JzeGdzOGdDNl9NcjVxRzhGTmhzb3RZQU9IY2ZBTnpzUERXT0ZKcjUzMGk?oc=5",
+          "publishedAt": "2026-12-03T08:56:00.000Z",
+          "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies"
+        },
+        {
+          "id": "n666",
+          "name": "BleepingComputer",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdHhpZWZpY213MzdPbFhIRDhxYlhXVUNBY2ljRkZnVnFmZ1V5TVFZNklOOEFxV2x2RVp0NE9ibkRHd09TSEUwektEZmVxNVhNdF84Vkl2UTI0LTAtWFl5NHc1UHk3Sl9oU3JvbE5UakRkTDY1Mlh0M1pKRTV1U2tWSE9IUkhRclFZQTFET1JxT1F2b3ZoendtOHdoRTZTZ2dhZm1KUnQtdGZxUS1jZ1VsNTdWcGNjQQ?oc=5",
+          "publishedAt": "2026-12-02T21:06:22.000Z",
+          "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials"
+        },
+        {
+          "id": "n667",
+          "name": "CSO Online",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLWtRclU5SGFKcEZQdFVkbGNNSURfd3NMVkpHU2Z4Tm9YTC1BZFhrcVdwU2J3bzRJN2Z0ay1kUHVnNnlEZzVyNFdsSkVrelh4dlNDSjRKb29wa0tKZ0lGNEdSb0E0Vm5uZks5b2lLdkVZYzR0MTNSWDNUUXpwemNnYTJqblJKQ2NWMkZkQmRRZzhmY3hNZVliMjVVY0Q?oc=5",
+          "publishedAt": "2026-12-03T09:50:10.000Z",
+          "title": "Perplexity caught an AI attacker casing its cloud"
+        },
+        {
+          "id": "n668",
+          "name": "Forbes",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb1h3X3kyRFBLTHFyYjBoWXdCUzJ4UDE4ZVdzejJUWDlibzAzNDNESmpxdk1yTzZmbnhDMFFUaTM2WldwSDBGcEM2dTJmc21tcm8tRDZIaklyeUF2dUhBdTE3R3pRQ3djNHpORE1QX2hCUHVoSW9RVGR2YW9WMzBRU3AyZlIzeDNSdGJyNGJLS0twamcwT2x5c2FORFZlb2s5VTV0WFhJUmhKSG1tUnBVN1JWbjVINS13?oc=5",
+          "publishedAt": "2026-12-04T18:05:59.000Z",
+          "title": "How Perplexity Fought Off An AI Agent Attack With A Defensive Swarm"
+        },
+        {
+          "id": "n287",
+          "name": "eSecurity Planet",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaWlJaGg4eHJCSXlUZmhROWJYY3FEdWlWczBvcjQ4T2dYLVptdDVheXpPVTZ0aHBjVzgxSkhMYU1yQWJTQ24wVE9pUTd3Q0VVYllQSjhod2tRNjJ5MDQwY3RhR3d4NGIyeDdjOGJFSUZVdjVHclQtQW1rNE5NMEdJVWw1UUJGWlg1TXZwQQ?oc=5",
+          "publishedAt": "2026-12-04T23:05:59.000Z",
+          "title": "Perplexity Fends Off AI-Driven Attack With 48,000 Requests in 13 Minutes"
+        },
+        {
+          "id": "n288",
+          "name": "Infosecurity Magazine",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUFFYdnhRTHYzdktwNDJVb1A3bWc3YUMtV3FIbHlwd0FnVkhzVjlfQjZPenRpMEZJV21POHZmWlZTc3ZKT2dJSmxldUI3QkM3YzExcDVTRHhONWZkNE9CVmtVX0VZdkFNSEJDM1hwVWNjczVnSGl4SlplLURQVDlxUA?oc=5",
+          "publishedAt": "2026-12-03T10:45:00.000Z",
+          "title": "AI-Powered Attacker Bombards Perplexity with 48,000 Requests in Just 13 Minutes"
+        }
+      ]
+    },
+    {
+      "company": "MetaKeep / Supercritical (RZLV)",
+      "title": "Rezolve AI reportedly plans $300M buyback; shares fell 12% Monday on no news",
+      "brief": "Scanx reports a $300M Rezolve AI buyback plan, with no company confirmation in the sources. GuruFocus says shares fell 12.4% Monday without company news.",
+      "impact": "An unconfirmed buyback and a 12% drop on no news mean the plan isn't supporting the stock. Treat it as a rumor until Rezolve files it.",
+      "action": "Ask Rezolve IR by Wednesday to confirm the $300M buyback in a filing; if live, press the transfer agent to finish M31's certificate reissue so it can sell into it.",
+      "sectorId": "web3",
+      "confidence": "single-source",
+      "itemIds": [
+        "n662",
+        "n280",
+        "n663"
+      ],
+      "sources": [
+        {
+          "id": "n662",
+          "name": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObVNvOGJZNlE0WkxMN2NoTlJNbkU4ZjE4V2N2RUFfRl9pMDBGd0tSZUxjVUVhR1ZhRGtqOGpZRGtBVEkybHVsUE9lckY3VFZuanhENUVYTllaN3B6aFd6YXNlNVhPa2VmY2lWNnBoaGJMaVhQd1RpSlpxME9Dcmc0WjhKZlVlMmtaSGU0ZS1BMURoVGw5TTdzbVpTOVlhS0hnUkRBS1VETG93NlBNSUJuSlF5TEE1RVo3ellDdVJfTVlaSHk5RUZYOU5Dbw?oc=5",
+          "publishedAt": "2026-12-06T01:31:48.000Z",
+          "title": "Rezolve AI soars on $300 million buyback plan"
+        },
+        {
+          "id": "n280",
+          "name": "GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTlRLQWhJVF91aldUYU52NFFTdnlQVmszZXd3T29CYVF5YWtHUXAtLTRmdUZ2OTVPOXl1TFhNYVNHNjJZS0lkNEt5NzRHVzcwV0JtWHhOb1VIMTlZaGsyTmdfM0lBbVVUZ1FkTlAzWUJQRnNSN0tkbXQ3eXdlZ05TYjQyMWlpS2EtRlNMZmh2WEpidnFwd2hucC1jLVlnWGw1?oc=5",
+          "publishedAt": "2026-12-07T17:43:55.000Z",
+          "title": "Rezolve AI (RZLV) Stock Is Down 12.4% Today Without Company News"
+        },
+        {
+          "id": "n663",
+          "name": "StocksToTrade",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XMFctZmtVUl96NGFQVXZVczJBbTBPMVJON0JYMk9PdmpKZ3FGdXFBYVQ2d24xcmhhLWIwZE42bW5tbFFpak54VmJhdXpyOEFpNVNsWkpoSVhhWmFHcEJ5cEpFQTZyejRKRktmRG1PYTJZXzBJWkE?oc=5",
+          "publishedAt": "2026-12-03T16:10:00.000Z",
+          "title": "Rezolve AI Rises 17% As Recent Rebound Continues"
+        }
+      ]
+    }
+  ],
+  "portfolioQuiet": "",
+  "thesis": [
+    {
+      "thesisId": "spiritual-warfare",
+      "verdict": "mixed",
+      "title": "NSA weighs limits on AI code-breaking research; labs pause voluntarily",
+      "brief": "Reuters: the NSA is weighing limits on AI code-breaking research and Google, OpenAI and Anthropic paused work. Amodei says pause only if China does; Altman, saying takeoff has started, backs oversight.",
+      "impact": "State pressure on AI labs is arriving as requests, not decrees, which complicates our call of sudden executive shocks. A lab-wide freeze at the NSA's ask still shows the security state setting the pace.",
+      "confidence": "single-source",
+      "itemIds": [
+        "n145",
+        "n152",
+        "n64",
+        "n37",
+        "n44",
+        "n45",
+        "n66",
+        "n25",
+        "n26"
+      ],
+      "sources": [
+        {
+          "id": "n145",
+          "name": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+          "publishedAt": "2026-12-06T21:53:21.000Z",
+          "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters"
+        },
+        {
+          "id": "n152",
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request",
+          "publishedAt": "2026-12-07T04:54:08.000Z",
+          "title": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request"
+        },
+        {
+          "id": "n64",
+          "name": "Forbes",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSy1sVllsYUM5WlAzcnRUN2haREM4VDFGX1BuTmNSbmt6ZS1oM2tUbjFvMk9fZ0xVMEpVeEFmdDNGdE1XSjkwdGhJd0IyU2hWN0RkcDRzWmdleFRNdzJhX25mUzlJVFd6TFQyeWdUeXZNLUNIT2k5b0wzVjJPZkFyVTEzVVJDTEc0TlRMdW5yM0VHVGRidm04aUNYczJQNVFVNlppWVpsSEhjUW9OeGZNamZnbjJOWTVvNVJEcmtqeFh5YUhVSWFDYXo5d2ViTjl2d3FyeU5VZENwdEhmdExBa2hDQnlrOXNrd3BMOE5NNnlvaE0?oc=5",
+          "publishedAt": "2026-12-07T06:09:18.000Z",
+          "title": "OpenAI CEO Sam Altman Backs Government Oversight Of Encryption Research As NSA Reportedly Eyes Restrictions"
+        },
+        {
+          "id": "n37",
+          "name": "Fox Business",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYks0a3FzcldzYnVQR2l0UmQyM2xQajJmZDdJTjlNSThCaDQ2d0ZZS0NLTTVCSXFtTFBVSFd6M25US04yYnJuNUZTV1Z6aDQ2QWpmUExQY3YtclNuV29PbWlfSF9BWnJWQW84bnBEUlhHOVljclVtVnJRZHlrWEEzZERZY0NKQWY0Mm1WedIBkgFBVV95cUxPT1RuaXJCcndhQ1IzSHNKZnR4dWNDRjQwcXZjRjR6VTdSWXVKcUZjNDJ2WV9MUWtqQ1EzbGQ4S01aZXRfY3BjZ1FESkJVeVhZdGg2OHVZOVMwQzRhbWtTMURpR1RlUmF5Y1AyenhmeWd4V2ItV2QzLThLajFNdEotTVJGUzVzNVhYSlJyLVltWVA2dw?oc=5",
+          "publishedAt": "2026-12-07T12:22:00.000Z",
+          "title": "Anthropic CEO backs AI pause on one condition"
+        },
+        {
+          "id": "n44",
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdC04VXd6cEdXOG1pY19vMEJ2UG9CMU1IV01valZFS0tOd24taVlqck9FSnVHVDN5N2dxWE5GNm5nQ09Ic0FkV1dITy1zVFpFNFdnc240VXdMcE5XYVNMeEt2TWlvSUZwVTRubzJNQkd5Nmd5UkdkSVdjbGF1ZUNMT1o3ZzczSGdBWkduRFU5Q0lTX3d1NkE4eg?oc=5",
+          "publishedAt": "2026-12-07T13:40:57.000Z",
+          "title": "Anthropic CEO Says US Shouldn't Pause AI Unless China Joins"
+        },
+        {
+          "id": "n45",
+          "name": "New York Post",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdkNGVGt2MUVUYklWbzZ0eXFRZkNESjY0cnZMa0d6dXdrNmtPUXdlMXE1UXdXdmZJUjZyZFF2d3hCV2dRamx5UmhGWi0tVWExREt1SnlJeW8yNEVTLUZPNy0tYktxcS04UlpGNkdrSmctckdncTJTSGhVSzdtcm1aZU5vZXBIWlhjSm83WUg0bzdoalpDWFJOeVJ3X0NScjN4MFJSemx2Ynl4RHFzZXhONk5jYi1pV01UQzVyTFJET1ZqbFFwOVE?oc=5",
+          "publishedAt": "2026-12-07T17:33:00.000Z",
+          "title": "Anthropic CEO Dario Amodei warns US shouldn't pause AI development unless China does too"
+        },
+        {
+          "id": "n66",
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3hoMEpJd3FKQy1qTjBjU0ExaFd2VEdXU01rcy1Mb1JIekh5WGQxSE5leGRrblh4RTAwU0k0UU5tenRnM2lvV1ZSVGZMcW4wUmN4N3VMbGZYbnZaRmhKeGlQQXV0OVBZRXFDRlpBYk1JeHZrUDNwUHRXX3J6YlJTbzFSUnZMaUxTYnhlbU5oSmQydk9RX2MtYl9ZV0VFVUZXREZaZ0FhNWJVZlhjY3Axd3h6RTJ4YV9nUUowdA?oc=5",
+          "publishedAt": "2026-12-07T11:29:12.000Z",
+          "title": "Anthropic CEO says US should only pause AI development if China does too"
+        },
+        {
+          "id": "n25",
+          "name": "Quartz",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yc3RtLW1lbnMwUUFzWlZHR0llaUhjcEdOQzNrSjQzc2I5a2h0UmhsNGd3ZU8tOXRMOVU2ZXBMTi1OVDZjdm15SUJhY2czbU96VXFqN1o0bS1vWnotZ0tVNVdHU3lGaE9iblF2d1FqLThab09nNHVJWg?oc=5",
+          "publishedAt": "2026-12-07T13:03:42.000Z",
+          "title": "OpenAI CEO Sam Altman said humanity is on the 'eve of the singularity'"
+        },
+        {
+          "id": "n26",
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY1Vrekh0TmFqblVIZXRGNXBJYl9FRE5Xb1JxbW45bjZwRU5fUWFRaHNMc2U2UW1DSDBVckE5V05jNWZ1ZGpMWG9LcEQxS3JqZUYwY2xpaG1CMWl5WEtkUEZNOVpJbGFsblY4TUxfUGZWSm1ncl8zMkk5NVNRdDFkTnJ0S2JLa2VOa256bkNGbHM2aTBCMUh6Yk5NbTRqWDVyNkZwVEk1TnNVaVZCRXfSAbMBQVVfeXFMTXJabDF2YVRLbk5UcVZjRTg4cXZWQTgzMTU3STE2NnpyUGFiUnc1SUJ5czNPTkNHb0hwWFdpWUg2SXdZNFV6M3A4cHRGZkQxRFNnclIwaFVXbUplLXhoVy00NldwVHR3NnZPTzA0V1VJR3o4dVZtVUZGbjZwbVVoOXJqMnJUNU50VG1JUWhMYjR4UEFhZmZleHFRZDhVNzhXMzFadVd2QWhSVWI1TUs1X1VvUzA?oc=5",
+          "publishedAt": "2026-12-07T04:51:21.000Z",
+          "title": "OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’"
+        }
+      ]
+    },
+    {
+      "thesisId": "atomic-turn",
+      "verdict": "confirms",
+      "title": "Iran says tankers hit mines in Hormuz; US F-16 downed by friendly fire",
+      "brief": "Iran says three to five oil tankers hit mines in the Strait of Hormuz, per its own statements. CENTCOM says friendly fire likely downed a US F-16 near the strait.",
+      "impact": "Mines and military accidents keep the chokepoint risky, which supports the case for nuclear and distributed power. No new nuclear deal appeared today, so this confirms the driver, not the shift.",
+      "confidence": "unconfirmed",
+      "itemIds": [
+        "n229",
+        "n230",
+        "n231",
+        "n227",
+        "n228",
+        "n232"
+      ],
+      "sources": [
+        {
+          "id": "n229",
+          "name": "Democracy Now!",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUnB6OW9ORlQzUHZ6YW1WbUh6VldudDBnMWYycnV5QjFuRG9KeExYSUxNT1Bld2g5eW1nM0Uxa1VXZTZiQUMxVkFkVjZqaUZXV2NSbjlYd1JhSmxxYkNzVmRSTjNHRFFaMHFuQlZlbUFPU3V5UWE3bnJFcktQOXJvM282cjR0eUZER3U2MlR2VFlkUDVkcEZVQ3pIM0Nwbmo0OWtkYm9TVTBhMW5HeWpzdDB2LWYyMGJLMWFhRWNlNkI?oc=5",
+          "publishedAt": "2026-12-07T15:57:40.000Z",
+          "title": "Iran Says Five Tankers Caught Fire in Strait of Hormuz After Hitting Mines"
+        },
+        {
+          "id": "n230",
+          "name": "Post Register",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORXhmcVA4VU42bDZQS3JxaDRFbURWRllXazNrRDJpcVFTMkw3QUZwVmxKWXRId2VuQjRDcVNHWHhDeVhOV3UzUEFzYWN1TEM1VTdTaFFYczNuSG5rSlp6Q0UzODJ3T3RJMzBnZW5HSHNPUE9KWWxkMEJ1UXRiV3dXZGVIeTBHNHpCeFdrYTl4UlVLNnRHZmJXcmdDaVZDZDJ5NW11TkR0SWpOMXlBdDF5dmYzRG1sUE1MR0NOa2xsUUFmdVpvaV9jS1F5VzZmTGZPeTFDRFBzdW9vZUJBaHhGREFiM25VVERIVW1TWEZoaDBqQzY0?oc=5",
+          "publishedAt": "2026-12-07T21:39:53.000Z",
+          "title": "Iran says 3 oil tankers struck mines in the Strait of Hormuz, and other Mideast news"
+        },
+        {
+          "id": "n231",
+          "name": "Ticker News",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV0p2UEdhZWtTUlBiQlhvb0t4ejdKVEpGbEZLVlR3cG93RUJtakQ4NG9ZSUxDSk0tZ1RObElsRWg1bll4VWxodWdPdzlIZndZa2N5RXBoUjN0X283MXZhLXB6Y3hTd2dJbEVTbjFkell2NmdOUHNZeDZWNDV4U25Qd016SVNfNUU?oc=5",
+          "publishedAt": "2026-12-07T23:18:44.000Z",
+          "title": "Iran says three oil tankers hit mines in Strait of Hormuz"
+        },
+        {
+          "id": "n227",
+          "name": "The Hill",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRElPQkRhZTFOVnZScUVPMkNwZzFrMTVYZlN0Qlk2WXNuNmJHOEJrQUM0UUdzWTNaNkpJYnNsSFIyV0Fqdlg1dThtSzNfX2tCcnR1RzVTSzhQMy1HNVhjR09DMDlPUGpFOXVQNDlqZjhwbVljTjR2eEZSdnI3ZmZhUTA4MUJTQms20gGOAUFVX3lxTE5ubU9HejIzNjNZSElseHg0bWdYYlBBUjE3anljelRYNW15U2s0NHlFNXpoU3Uyek9xTGpDSWRqbDVkUUlKR2hfQXZGSzRmZkM3NlRkQW5BODRpMDBhZEtnVVRCTzZ4QXoxTC1Xb2pqQ05xTGM2OFFHLVY5em5lY09CTGZmcC1ULVo1bFpxLWc?oc=5",
+          "publishedAt": "2026-12-07T17:53:00.000Z",
+          "title": "Centcom confirms F-16 downed by friendly fire near Strait of Hormuz"
+        },
+        {
+          "id": "n228",
+          "name": "PBS",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVk9yU0hfdENqZFZqRGM4NGlIVEVOd05reEVCeGRNRUVIVGpPVGM3Q3BOeVl1VUxtVzA1OUR0eTVhU204dE9rMEpHei1MbFpwZkZVc3Rjdm9oVkFOYlRHSEU3WUw5R1NYVkRtdzhWMVlVeXh6MVVjRzJ2T3NYQ1VDbmQwT2FKcHhHbTdocUp6cnV6MlJGSnhvWUlQemZza1Z1a3BZbGphTQ?oc=5",
+          "publishedAt": "2026-12-07T23:55:49.000Z",
+          "title": "How friendly fire brought down a U.S. fighter jet near Strait of Hormuz"
+        },
+        {
+          "id": "n232",
+          "name": "Fox Business",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCYmtlbW1td3NzVWhfQUZpcTEzX3lCUmVKZU54SW9jeUdGSEFBREhCekJiQ2FBN2VKcWJnWE95ck80cGdaU0dka3hxRzA3Q2JDZUtYbkt3T3Fmbms?oc=5",
+          "publishedAt": "2026-12-07T21:47:45.000Z",
+          "title": "Friendly fire likely brought down US F-16 near Strait of Hormuz: CENTCOM"
+        }
+      ]
+    },
+    {
+      "thesisId": "populist-1873",
+      "verdict": "contradicts",
+      "title": "Fed set to hike as gold slips and Bitcoin treasuries sell",
+      "brief": "Smarter Web sold 805 BTC (28% of holdings) at about a third of its purchase price to repay Coinbase; Strategy bought only 500 BTC. The Fed is expected to hike Dec 9.",
+      "impact": "Forced selling by Bitcoin treasuries and a tightening Fed are the opposite of loose money driving a rotation into hard assets. No sovereign buyer appeared today, so the G20 call gets no new support.",
+      "confidence": "confirmed",
+      "itemIds": [
+        "n80",
+        "n81",
+        "n84",
+        "n105",
+        "n72",
+        "n52",
+        "n83",
+        "n137"
+      ],
+      "sources": [
+        {
+          "id": "n80",
+          "name": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
+          "publishedAt": "2026-12-07T11:03:45.000Z",
+          "title": "Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt"
+        },
+        {
+          "id": "n81",
+          "name": "Decrypt",
+          "url": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
+          "publishedAt": "2026-12-07T11:28:35.000Z",
+          "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan"
+        },
+        {
+          "id": "n84",
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/converge/cefi/smarter-web-sells-805-bitcoin-to-repay-coinbase-loan",
+          "publishedAt": "2026-12-07T08:24:11.000Z",
+          "title": "Smarter Web Sells 805 Bitcoin to Repay Coinbase Loan"
+        },
+        {
+          "id": "n105",
+          "name": "FinanceFeeds",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWlZBcENoeHBIUmRwOWRsd1NvcFphVkxNeEtDbDczVkpULTZFbGkwY2xRa2dvZHVFaUZpZlV3ZVJJTS11YXVKdGVKdm9ydnJyOG51SnNkZV9tRkxuWktTeHpCVzR2UjM3S2NCRHlqOWRlV0RaSkVXUTIzdDdoSktrYnMtX0c?oc=5",
+          "publishedAt": "2026-12-07T14:50:25.000Z",
+          "title": "Smarter Web Sells 805 Bitcoin to Repay Coinbase Debt"
+        },
+        {
+          "id": "n72",
+          "name": "Bitcoin Magazine",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10Q0d4Z29RcDR2UXRxdGhmSzlJWGFIUm1OcGFnc3R0aEhSYzdKYko1eFFkY3hRU1czWWxmRjJDdVNHblN2UzkwTGtiRWI4c3E4V2NLdDJVaDRyRGZ2c25IaTU3d05xYzdmWlJrODBCc3hXZ2p3ZkE?oc=5",
+          "publishedAt": "2026-12-07T13:36:39.000Z",
+          "title": "Strategy (MSTR) Buys 500 Bitcoin At $48,270, Spends $293M On STRC"
+        },
+        {
+          "id": "n52",
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdHUteWhTU0d3S1N2MEh0cXBKaWlLODk5cVJUZk5qTWllckx5R0xlUG4wa0czSi1FMnhBakFDYThSenZVVUc1Z2c4bDVwNmN0Nm52ZzFlQnpldVAtNDY1XzFzMDdIN2ZhLVpkUkhxdFFacmpjNlBPcDFoRXJOYy1VY0p4OWEyWWw5SklIbjBBYXNKNjB2MDdTdk41Sl9zZjZKdk5KMjN3YTFMbUhtMUtPRUlOd0ZpeUc0?oc=5",
+          "publishedAt": "2026-12-07T13:03:02.000Z",
+          "title": "Strategy Raises $319.7M From MSTR Sales, Buys 500 Bitcoin"
+        },
+        {
+          "id": "n83",
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/news/cefi/strategy-sells-common-stock-to-fund-293m-strc-buyback",
+          "publishedAt": "2026-12-07T13:11:31.000Z",
+          "title": "Strategy Sells Common Stock to Fund $293M STRC Buyback"
+        },
+        {
+          "id": "n137",
+          "name": "USA Today",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRTVMYS1qNzliT25DTUpORmEweXAtLUdCOU5abGFLU3o4LWRsblJ1VVVHam1Jc3lIZjlPUjVYOG9HWlFJdXo2cVk3U0p1SlBVc1REbVBKRG9aS3BFeDJ0NUZCbTlpR2Vxb0ktWHVuX19NeU40bmV0dFdHVGdqU0xudW93NkpDbEpxM0dOSC1aWFNZVUw0MmxlOXl5NkZtN3REZHo5dEJoM0M0dUp3?oc=5",
+          "publishedAt": "2026-12-07T15:47:00.000Z",
+          "title": "Fed expected to raise rates in December with more hikes possibly ahead"
+        }
+      ]
+    },
+    {
+      "thesisId": "holy-war",
+      "verdict": "confirms",
+      "title": "Lilly says retatrutide beat Zepbound head-to-head in Phase 3 trial",
+      "brief": "Lilly reports retatrutide produced more weight loss than Zepbound in the TRIUMPH-5 trial, and it is advancing a monthly obesity drug. Lilly also set a $30B buyback.",
+      "impact": "A more potent GLP-1 pushes the re-engineering side of our split further into the mainstream. Results are company-reported and not peer-reviewed; the backlash half of our call has no new evidence today.",
+      "confidence": "company-claim",
+      "itemIds": [
+        "n23",
+        "n35",
+        "n40",
+        "n54",
+        "n85",
+        "n111",
+        "n112",
+        "n124",
+        "n212",
+        "n213",
+        "n214",
+        "n264",
+        "n53",
+        "n188",
+        "n189",
+        "n190"
+      ],
+      "sources": [
+        {
+          "id": "n23",
+          "name": "moneywise.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSVQtOFlEVWhCWkFNVnp2YWgzVjh1aEZmOXI0WTRFazNkTUFFZlVyX1RlUjlETzRxWVVJQ3hicE9WVGYtV29OSFZVMkVGNkhqNGRJbTFwUnZianBnN2VqZmprYmFFXzdPcmV4MzRvVUQxUi1UWUEyaENBNFE5UE9OREZZN0ZvOE8wamV0Q2NCdmZVXzlRQ3c?oc=5",
+          "publishedAt": "2026-12-08T00:11:08.000Z",
+          "title": "Retatrutide: Eli Lilly's new obesity drug beats Zepbound"
+        },
+        {
+          "id": "n35",
+          "name": "Drug Discovery & Development",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYW0wWjJTbmVUWTF6dVJJZlhXRmlyRlNTSHhsY085QkdZRm1BQTNQMURhcHpsV3k1ZzVpZHhYOWRodXB4dVIycmpsaFBLandPZl9XUlhnOWJJRXFBejF4Z1B2bmxTeUpJU0dWX1hhUHJvVUgxZUlQV0J2elU2RDFzeDQtc3RPY1prcy1kVWx4ZW4xSTNiRlFfcTNHZk1sbmREc3Br?oc=5",
+          "publishedAt": "2026-12-07T23:03:45.000Z",
+          "title": "Retatrutide beats Zepbound in TRIUMPH-5 obesity trial"
+        },
+        {
+          "id": "n40",
+          "name": "BioPharma Dive",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcm1SWXFDdjRxclhkSUFhZGNKSlFZdTRvbkJ4T3dKdXZrWXlDRlo1MTRyaVM3LTE5Q3RTTzNKR2F6b1FNNzEzSGFLQ2RscnpCZWd1dnhwdXlkb0duM25xckpJNUMzdzNiMzlQT2ZidXAyM0pWMUJlODVsUTNIWEM2LUNZd0UzN0NUUXZ2VVppM2swTDk1T2tBX2tHYVM2NFpYQjNfdA?oc=5",
+          "publishedAt": "2026-12-07T16:47:26.000Z",
+          "title": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial"
+        },
+        {
+          "id": "n54",
+          "name": "AJMC",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWVVNcW9sbmZfTmM3WWJPVDVDRnliZThxZHNxazhwa1MyMGhKeFB4ZXpFel81Q2F1LXh6M0dWUURzcEZ1N2JmREF3ekh4TEFFVDE5WWlsUUIwRUp5YVRYOXBxZnFuaUhnWG5Cbzh6Ri1QM3Znd0p5a3gxSUpyNzJSWTR1Q3BpYlk5TkRvTmx2ZElsX18zZ29r?oc=5",
+          "publishedAt": "2026-12-07T16:55:20.000Z",
+          "title": "Retatrutide Beats Tirzepatide on Weight Loss in Head-to-Head Trial"
+        },
+        {
+          "id": "n85",
+          "name": "STAT",
+          "url": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss",
+          "publishedAt": "2026-12-07T15:07:50.000Z",
+          "title": "STAT+: Lilly’s triple-G drug beats Zepbound head-to-head"
+        },
+        {
+          "id": "n111",
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV1Qtdk83QUF6dTBWc2FtbERRLVpWUDFlUkdLLXVSN1pCWEFUM09ESXJ4NzJ4Ml8zWXRKQ3BNbUh6ZVdEbHZBeFBQbWsxNUZUbk9fUjVjUURuUnlldWV1cnluOTN4cVJidm0wRExrYl9KNUZTRzJ6SGlOdXlEc01uTnJjLXltZ0x6MzZfUGh0R09Eczg?oc=5",
+          "publishedAt": "2026-12-08T00:12:00.000Z",
+          "title": "Eli Lilly Unveils $30 Billion Buyback as New Obesity Drug Outshines Tirzepatide"
+        },
+        {
+          "id": "n112",
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0bnk4bGhWV0pxVjRpSUFWUHkyOTBjNzdWZDkwellMWXpyYlphV0d6eGFDVF9DMDZaVmZpRmNLUXY2Z2l3b05INkpmV0tHN19sZnl0eEc0OEItR1FheE9TRE1Lc0xXc25PRVh2aF9zZXFObDhjdUE?oc=5",
+          "publishedAt": "2026-12-07T13:27:28.000Z",
+          "title": "Lilly CEO Says Obesity Market 'Barely Scratching the Surface' as Retatrutide Beats Zepbound"
+        },
+        {
+          "id": "n124",
+          "name": "HCPLive",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNalhaSTFJbXF4R3Q0bkZ4RDNuQ3IwMTlrUl9JdFpLa2RDekFINTdlbmFxZjV4Y2t3SUh2RVFrSjJiSlFUWlVGSkZzejhJWjQ4SHlqc18zWlY4SHZDeG91TkZZY3ZldHA5S3ZjWlgwM3hrWC1HNXI2dUhFakZKZ0JsSHdEbzVHWDVlSzliOHNSQjRuamE4U3lGdw?oc=5",
+          "publishedAt": "2026-12-07T12:43:59.000Z",
+          "title": "TRIUMPH-5: Retatrutide Tops Tirzepatide on Weight Loss in Obesity"
+        },
+        {
+          "id": "n212",
+          "name": "The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaU81NGg2bXdsb2pmOGJSVEdjbHZNWlVvNzV0a0JJMnRRMDhlRWtZbndFdDNuZkJ1MkJpNDBCQzJ5LWM2TGlUaUFEbG9wa0UwclphdHdBZVYwV19BS003a1p0dEpUV29DQV90bjQwSlliaGJ0QkxUbkQyTFZBS2VZY2VtbzhrSXNiUnM0c0tnYmFUNGgwQ0VVWkdiemMwRFZxTWVUN3JkSWZWY093YktxZTZVVlVTd3pzMi1B?oc=5",
+          "publishedAt": "2026-12-08T00:00:57.000Z",
+          "title": "Experimental GLP-1 drug is more powerful than Zepbound, Eli Lilly says"
+        },
+        {
+          "id": "n213",
+          "name": "Everyday Health",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1B6UzlVVnBJLXhobFg3WjlfQl96QTNvbjd5WG5BcG83bG1MV3Y3N1BxQ0ZQbk5hcnc2RTBqNlBvRi13eVZiemV3RmZxNVhLdFpnT19fclRKaGZPTUZuaHZaRTBOVnlRMTZycHpZMGo3NVJXZXdxRXBNOFFJb2d1Qk8tV3FUZFc1RklkNHNjOW1tSkdxZ3YyblhqWEdic2tYVERhZUNWbWlfQQ?oc=5",
+          "publishedAt": "2026-12-07T23:10:56.000Z",
+          "title": "Retatrutide Helped Adults With Obesity Lose More Than 75 Pounds in New Head-to-Head Trial With Tirzepatide"
+        },
+        {
+          "id": "n214",
+          "name": "Patient Care Online",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX3I5c0c5d09LZG9RWWJYeFBmU0RUckFDb29rZDYyRHhWZEdGRXFpOHlfcWt1MEVQU3hxTXZKZldaaVpWbHd4YUFYR21vTmRjYWYtY1U5MU0yb3BwemZHU3hNbW5xS0s5dFkwTExkV0xqVDVtMFhNYmZvM09nYzhESmZlaXVHNXE3UWo4ZUlZRGh4M20yOGlaa0dQNUdfT1lGY1FnMDhiOWh3ejZh?oc=5",
+          "publishedAt": "2026-12-07T16:11:49.000Z",
+          "title": "Retatrutide First to Top Tirzepatide for Weight Loss in Phase 3 Trial"
+        },
+        {
+          "id": "n264",
+          "name": "STAT",
+          "url": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/?utm_campaign=rss",
+          "publishedAt": "2026-12-07T19:44:35.000Z",
+          "title": "STAT+: Eli Lilly to advance monthly obesity drug to late-stage trials"
+        },
+        {
+          "id": "n53",
+          "name": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcWk0SHgxaDdBdXBDQ1Qzd1RBOFNRSkxKdHpfRjdSbkljb2U3dWZaLUxScWNudl9PVWN0NjNFaTRWcHNnRFJiVk02Y2paa2ZJQWY1a0M5NUdnY29kVmF4R0R3TFpnbzVOTEN3dWRPZUg4ckhPcUVDMU5YQjhxNy1wSEY2U0FqWExFOFhudzZ6NzhNVk9xbHlDU001aU9rbzFXUEdnUkxlNlpsTlBVdk43RW9HUlYycU5HaTNmS2VhbUFuQXp5cjQzWWVJZjBBdnBFc2NTLWxkZG5GdGI2UjN3dWZnZEpEMnpZdmtkalo1Qy1VMHBfb0NBOWhwTQ?oc=5",
+          "publishedAt": "2026-12-07T21:29:16.000Z",
+          "title": "Eli Lilly Just Beat Its Own Blockbuster Drug, Raised Its Dividend 15%, and Announced a $30 Billion Buyback. Is the Stock a Buy?"
+        },
+        {
+          "id": "n188",
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPck8zbW9YbFJZLXdJMWhzLTNlRWxCdEJHeFFxV2x3T25xbUJoOTk1Mk9pOHRWUFRNQjhENmJYc1BjLU1ZeVV6NHYtZU5XMk5vLWxfX3FKUE5QY2ZrQl9wWU1pZzBabU5ac1lmbTlhUjNSNGU1UUo3S3ZldDRKQkN2a205b0NsZ1k3UjBOZ2g0WGVxZVdka3NDNzRyNEloR0d6TzQ1VTVCSjM0bHFOZ1YxZm5pTQ?oc=5",
+          "publishedAt": "2026-12-07T18:16:38.000Z",
+          "title": "Lilly Sets $30 Billion Buyback as Obesity Drug Sales Soar"
+        },
+        {
+          "id": "n189",
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM19ZR09aSGt6QmdCR3doM3oxODc1bFowdVdaUW5lOXRlb2xrWk8tOW1abkpqS0trWnBxU0R0TXlXMUdkQ0J4dXNPQmlYZE4ta1RvOXhad3hYN2hmVDRoVEpsV1JkZ21tWEVwbnBSQkN4QURjS3p6WjRXazUtS1ZfX2d2bkdaU3lGYzVTODF2X0NsRUdweGVnaW9SRGdsNVZ0Wl82VjdiQ2pYbzV5dDFBTmlEblk3UGc0cmZLcEo0YWVSQUk?oc=5",
+          "publishedAt": "2026-12-07T22:03:05.000Z",
+          "title": "Eli Lilly authorizes $30B stock buyback program; boosts dividend"
+        },
+        {
+          "id": "n190",
+          "name": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUVhmTlhMYl8zWW14YjVVWGxyZDlmQnlzR29LR01VU1Z5V29JdGdvR1hNUllNcC1yMkVDeHZEcW4wU3AzemlCeFhUa2FOY3BjV3FfRlpBNTVWSExGa2VmQU9STTd5S3hlYllzVFFCNW1YUWxhVmpHMUFYVkloSm5UbHMwZXlCemJOZjdjX0lwbU5tOUx3RVBxbnV3QWMwWk1iUVZpMXNIR1VodDJGcXpYdU9GYw?oc=5",
+          "publishedAt": "2026-12-07T18:29:16.000Z",
+          "title": "Eli Lilly launches $30B buyback and raises dividend by 15%"
+        }
+      ]
+    }
+  ],
+  "regulation": [
+    {
+      "title": "ICE asks CFTC to clear USDC as margin for crypto futures, eyes Dec 21 start",
+      "brief": "NYSE parent ICE filed to let futures brokers accept Circle's USDC as customer margin, at a discount and held with a regulated custodian. It targets a Dec 21 start.",
+      "impact": "Stablecoin collateral at a top US exchange group is real institutional use of dollar tokens. A CFTC yes before Dec 21 makes stablecoins market plumbing, which helps the money and DeFi sectors.",
+      "next": "CFTC must clear the filing before ICE's Dec 21 target start",
+      "sectorId": "money",
+      "confidence": "confirmed",
+      "itemIds": [
+        "n116",
+        "n154",
+        "n71",
+        "n245"
+      ],
+      "sources": [
+        {
+          "id": "n116",
+          "name": "Cryptopolitan",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1VieVA3bk9rRlJ4cDBFMmxMSTlnend3U0swbktGTXhuRjl0RnVPV3o1S0l4THdRYVduVVFXWURXVTJPaTRtM0NCcm54RlkwWTJtbFROTTRBMjNuT2dpSUIxaWEtTkVnWjA0dG5KcnhvVXhLeTJfaGhZTHk4My1rVg?oc=5",
+          "publishedAt": "2026-12-07T19:55:33.000Z",
+          "title": "ICE asks CFTC to clear USDC margin for crypto futures, eyes December 21 start"
+        },
+        {
+          "id": "n154",
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/converge/tradfi-and-fintech/ice-files-to-allow-usdc-margin-for-select-crypto-futures",
+          "publishedAt": "2026-12-07T15:03:44.000Z",
+          "title": "ICE Files to Allow USDC Margin for Select Crypto Futures"
+        },
+        {
+          "id": "n71",
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOanZoMGJCaDZ3dzNSeVA2V2xyZzNEc0JqRjgyRzNhVG1qMTBkZWdEZ1BIaHZRWTBiMmYwMEh4M2FkdzlJYUJWOURydUJJVXRxNlpnMmprOC15ZE40NW05WlpMVFZMZ0JtdFpmeFlNSmxFcFJuM0ZQdXhoQmpWMFBKMFNBV25Kcl8xdjZMcERCQnRyb3lBZVU4aEVhcGU2MVUxN1JQbFFmMjMwa0hHc0REeDB6Qk9JQkdvMHlhV3p4NVBvQjRv?oc=5",
+          "publishedAt": "2026-12-07T16:52:29.000Z",
+          "title": "NYSE parent ICE to allow USDC as collateral for crypto futures"
+        },
+        {
+          "id": "n245",
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/07/nyse-owner-ice-turns-to-circle-s-usdc-for-futures-collateral-as-wall-street-embraces-longer-hours",
+          "publishedAt": "2026-12-07T17:02:30.000Z",
+          "title": "NYSE owner ICE turns to Circle’s USDC for futures collateral as Wall Street embraces longer hours"
+        }
+      ]
+    },
+    {
+      "title": "Vance: Huang not under DOJ probe; urges Congress to tighten chip export rules",
+      "brief": "Vice President Vance said Nvidia's CEO is not under DOJ investigation and urged Congress to strengthen AI chip export controls after Huang's testimony. Huang returns to Capitol Hill this week.",
+      "impact": "Washington is separating Huang's governance trouble from China policy and still pushing tighter rules, so expect controls to tighten whatever happens to Nvidia.",
+      "next": "Huang is on Capitol Hill this week; no export-control bill text reported",
+      "sectorId": "ai",
+      "confidence": "confirmed",
+      "itemIds": [
+        "n63",
+        "n73",
+        "n96",
+        "n117",
+        "n118",
+        "n95"
+      ],
+      "sources": [
+        {
+          "id": "n63",
+          "name": "C-SPAN",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTG1GbElPbzRtLVhhNGhVR2xaSThBcjlQTm1Tc1l1VGp1ZThwOUxhSEZOdHBYT2QwTjFGU0dZZkdCRWY1aGJLbWQxQUZ1MWY4S29qUGFQYjZkVDNjVVZPQi1UT3RWY2lCWXRnemZ2cFBfbUlrOUlkQjV0dktnMXhMX3lobndzZDI1YUlKOFpNR1BtQmozOGMwU2lVZnJSM2NBZDVBNG1wNEsxU0s4aEh2TUhnWTVVQlRBWTRnbHAzN0dRejdkbWxUaldHMmpER2tzTnlLM0l3RkZZNThRZ1FVWXpWNmg?oc=5",
+          "publishedAt": "2026-12-07T19:56:42.000Z",
+          "title": "VP Vance Says NVIDIA CEO Jensen Huang Wasn't Under Investigation, Pushes for Tighter Export Controls"
+        },
+        {
+          "id": "n73",
+          "name": "CASRAI",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNemJIOS1KZTJTZy1YWjZmSy1SaFoyX2kxZVZDdUV1UUhMa1hEWDc3Q0UzNG15MGU1SVRkdWFqZkNTX1pJYjI5ejNPVGJpY3h3NUUyVVJGV3FXdzNRZzV0ZWxvSFNRXy1LaFBrVG1fWTF5X05QaWFCa3FhOWhTTS1JcC1KQ0FQd0Zfd1QzemF4MWl6U3ZVeDYwdW1tc0dmbWZBbEE?oc=5",
+          "publishedAt": "2026-12-07T22:02:47.000Z",
+          "title": "Vance Says Huang Is Not Under DOJ Investigation and Urges Congress to Tighten Chip Export Controls"
+        },
+        {
+          "id": "n96",
+          "name": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYlpMbHhjME9hYVBxb25tckpwdUtlYjM1UlQxd1Y1QllfTkhjVGJ5aEtGYVlWR1JZZ0hGbkhGYTNmMllSYXVjbVVtRVVFa28tZWdJVHZHWDNUTGdHMEkyYmd0NW9MeDRTT0xNcllLcFI1VlJYM01fbkV2LU1FTjdvSXJVenZ5aW9zSlZLVUI5NVA2MFlKRGlsb202Z1FXMDdFbUF3SXFFUjlKQ1BPRXd3cVg0ZnZKdllsU2RwdFpETUN0LUpqTkZj?oc=5",
+          "publishedAt": "2026-12-07T19:43:41.000Z",
+          "title": "Vance says Nvidia CEO is not under investigation, urges tighter US tech export controls"
+        },
+        {
+          "id": "n117",
+          "name": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdVF1UWRqZ0d6SnBkaW1rdXJtMW9aQmRpY0phVzFfaEd6RjZoUTA5OHMzR1RsZDc1ZTJzRG5mbEtvNk9YdzlKRjgtRFBPV1liUnlyU0Y0WDByLUVfSU5hZ0NKel9ROXRobW9ZZURRSDFUcVlwNmxoam8xVElDVDdOclBzeVNTN1k?oc=5",
+          "publishedAt": "2026-12-07T20:06:05.000Z",
+          "title": "Vance Urges Congress to Strengthen AI Chip Export Controls"
+        },
+        {
+          "id": "n118",
+          "name": "Quartz",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvNHhXMzBjTGFLMWxSRmNhNGxoMU5yVTh1QnlubmJwNkF3S3Q3amVOV1RwM0FFMzBmN1FTamZVQ3pCMlFfZVVvdlZLbVd5N3ZtRU0tbWNQSXc0eTFYRjJZY2k2bHdwc3g1Q1VKQXlkcnJXRXYwWUZ5WTVFQmlyMHM?oc=5",
+          "publishedAt": "2026-12-07T20:28:13.000Z",
+          "title": "JD Vance urges Congress to strengthen AI chip export controls after Jensen Huang's testimony"
+        },
+        {
+          "id": "n95",
+          "name": "13newsnow.com",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUVctNXBvcGx0TWxLX2ZHcmZ6cDFHUExtZ2hJM1lxTFdOMkhPc1A2aTdHRktnVHVFb1N3RER1RF9UNXJqLS1CMVBjXzBrbWFPM0swZV9EYVNmdG0tRkpQQXNNbWhsSVFmRC13YjVidzk5eHFWa3hrcGRfeXVpdXVuQjBxLWdrLUpyeU92b3FYYzBoZ1Y4aG92MFJfT3pYbkhkSmRlR2lBN000UUxteHdkSmtEMWN6TEhQSl9NbWlDenJnWkFxYTR5blBjQ0RDaWd1THJteHZ5ZG5fbzE5OEE?oc=5",
+          "publishedAt": "2026-12-07T22:01:00.000Z",
+          "title": "NVIDIA CEO Jensen Huang returns to Capitol Hill this week"
+        }
+      ]
+    },
+    {
+      "title": "Kraken parent Payward wins conditional OCC approval for a national trust bank",
+      "brief": "The OCC conditionally approved Payward National Trust Company; CoinMarketCap separately reports Ripple received final OCC approval for its trust bank.",
+      "impact": "Crypto-native firms are now getting federal bank charters in sequence, which lowers regulatory risk for Erebor-style banks and gives custody rivals a new competitor.",
+      "next": "Payward must meet OCC conditions before opening; no date reported",
+      "sectorId": "money",
+      "confidence": "confirmed",
+      "itemIds": [
+        "n27",
+        "n28",
+        "n29",
+        "n30",
+        "n31",
+        "n32",
+        "n33",
+        "n34"
+      ],
+      "sources": [
+        {
+          "id": "n27",
+          "name": "BitKE",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVHJaWXRjckxwSmdRMlNKYl9tZlAtTnYwb0JlQ25ieFJ1VUZvSVFXQXZlZ2FmTnhMTDJaT1haRVkzQ2JHbkZuUDZjVk9Jbk1tbXZlN21tamdQdUR0eFFOSWwwYllrNFlsMTFkUmlsY1lScF9FUlQ3eURLTkJEbjR2aEFablNNZnlMYjlNcWNycWlyV1Q4TW9rRjdYaw?oc=5",
+          "publishedAt": "2026-12-07T10:00:21.000Z",
+          "title": "REGULATION | Kraken Parent, Payward, Secures Conditional OCC Approval to Establish U.S. National Trust Bank"
+        },
+        {
+          "id": "n28",
+          "name": "FF News",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMGNfck43QzZsNGJnM1JUYm9rZ3h0bVc4SGFYR3VvOVlxNFJpZENnNUE3VElub3VpREU4R0pxZEhEd2F6MEo0V29qZWxMSlp1VmpJMGNVM2llSWhBa1ZZY3VFbjV6TWJVWVg3VWthbkFsem56N2Y4cjVLS1ZkUnlsTmVmNnRtLVNkV2ZDWkpXYXpVLXlrczA3a2JEQXNKWm5XeEhwYzZJeXRCTVI4R2ZxVS1B?oc=5",
+          "publishedAt": "2026-12-07T20:19:43.000Z",
+          "title": "Payward Secures OCC Conditional Approval for National Trust Bank Charter"
+        },
+        {
+          "id": "n29",
+          "name": "MENAFN.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOFlGM1Zac3NtS1B3bDRHeEhFX1g2dk85cGxNRkRfQzJHbW81T09oWkdXMFNJR20xeE1zTzdWQnFTNFpzM2gxRFlDREphZGl0S1pndDFVSVBPdXhxT0ZJVUpndFNzcU5BTV9pMm84ekJfcmhUY3dIR2otWVRkSXJuUTdIU2RLc2hoOGZhcTBXSnY2V0tR?oc=5",
+          "publishedAt": "2026-12-07T17:30:33.000Z",
+          "title": "Payward Gains Conditional OCC Nod For U.S. National Trust Bank"
+        },
+        {
+          "id": "n30",
+          "name": "NewsCord",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMmM5V0xDdFIwSXlqWVY1ODJwOFNBa1VqUGRSRmQwUUo2V2Y3dFpkcE5VYjlBNG5FN0FSNDNXWnc0YXlITFlvdE5qVEIyZVVsSUpjR291RHh2SzcwSUFfNXgwZzg4YjgzTGNYY2o4c1FQVXNyQml4UmpGT0NUS3hRVmdmY1YxMzNQTVpicWhIWEtPSVRMb2lnTHFBOGJMdjJlZF8ySDVlMmNnbEliNXZvNDcyZFhzZ2VTa3pVWnJ1SllaeF9JX1FYSG1wWEFuMUl1bmlMM3hTOHBGYll1U3hR?oc=5",
+          "publishedAt": "2026-12-06T17:24:22.000Z",
+          "title": "Payward Wins Conditional OCC Approval for Payward National Trust Company: 7 outlets compared"
+        },
+        {
+          "id": "n31",
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqbm5nZXFlNXRFOWZwR2hndHpCZVpUT3hoeG0yY0M2WmFlYnRTRHhfdENRcmpWbVdLakdiY2w4bnZRYXFHcV9hSUE1dUpqSVhPeFl6V0t0ZlpyOUJOMDE5bDluS0Y2Tms1ZWNzcUphX21vQUZDQ2c?oc=5",
+          "publishedAt": "2026-12-06T23:55:00.000Z",
+          "title": "Kraken Parent Payward Wins Conditional OCC Nod to Charter National Trust Bank"
+        },
+        {
+          "id": "n32",
+          "name": "CoinMarketCap",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc0VhVmdWSkhMTVJQXy10Y1UtMTd2VzNjQVM5TWZJZGR5UTBxVnl1ZWxYUERxdW9kQXlUUTByc2lfTVZocHRpUFRfQWszdFBEY2lTdFpreVdXN3NwTDMwaU9RWDZfaWdzSFl1S29TWHJsa0lOVG1xSjdwcDlDQ2Z1RnZmM3VMVDZDNm9uUlp4aUFxZ3RlcWFQSmxfMEo?oc=5",
+          "publishedAt": "2026-12-06T01:25:08.000Z",
+          "title": "Ripple Gets Final OCC Approval for National Trust Bank"
+        },
+        {
+          "id": "n33",
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ0N1aWQ3bDR0dkNjN3hFRUJMbjg1Wm9oc3M2eUFZSTlJUWlPS09JUkc2QkRzY2VqcFJyV2RITlVxQURURUpjMnp4MEtuNGd1TGo5X3dzbDMtejVKSmV3bFJ5MTA4YVZVT0JkZGFkMHVhd2ppNW16OWNNNlpIcWd1YVJoQWNIUFNVSnpfSmVIaUtjT1p3cENBLVVSVnJfOEFZM2RLWWVPTlpsbnZKRWx6ZEVSNEo1TDJnbHhjTERPWWxOaXBqZHg4?oc=5",
+          "publishedAt": "2026-12-06T14:08:00.000Z",
+          "title": "Payward wins conditional OCC approval for US national trust bank"
+        },
+        {
+          "id": "n34",
+          "name": "MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY1ZfTzZtUk9qYVBCSG9XSkQ4TXFJeEI2dW1nMmVjLTk4bGo3dGVJTjRTYVNBMEx0X3NXRU5ocDdYR05WbHZfSDJ1NVBFbzVUZXBaYmtDRGtjS0RHclFLREw1LTBQbVF5SHZIUlVodzdqVW5TNTFSbnoyQWVUb2xQQXJCMmxGQWhQblZsT3ZhVFVDSmNjYmhzbQ?oc=5",
+          "publishedAt": "2026-12-06T15:22:06.000Z",
+          "title": "Kraken parent wins conditional OCC approval for a national trust company"
+        }
+      ]
+    }
+  ],
+  "tech": [
+    {
+      "title": "BlackRock, Coinbase, Strategy back Bitcoin post-quantum signature push",
+      "brief": "Nine firms, including BlackRock and Coinbase, pledged to fund and test Bitcoin's quantum-resistant signature plans. The Ethereum Foundation separately called BN254 insecure and urged Tornado Cash users to withdraw.",
+      "impact": "Bitcoin's largest institutional holders now fund a quantum fix, but it is a pledge, with no timeline. Musk says Bitcoin has 'plenty of time'; markets still sold off on the fear, so expect volatility.",
+      "sectorId": "money",
+      "confidence": "confirmed",
+      "topRank": 2,
+      "itemIds": [
+        "n42",
+        "n79",
+        "n148",
+        "n104",
+        "n70",
+        "n146",
+        "n149",
+        "n157",
+        "n254",
+        "n253",
+        "n15",
+        "n239",
+        "n240"
+      ],
+      "sources": [
+        {
+          "id": "n42",
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/news/security/blackrock-coinbase-back-push-for-quantum-resistant-bitcoin-signatures",
+          "publishedAt": "2026-12-07T15:30:32.000Z",
+          "title": "BlackRock, Coinbase Back Push for Quantum-Resistant Bitcoin Signatures"
+        },
+        {
+          "id": "n79",
+          "name": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113",
+          "publishedAt": "2026-12-07T16:17:54.000Z",
+          "title": "BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push"
+        },
+        {
+          "id": "n148",
+          "name": "Decrypt",
+          "url": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
+          "publishedAt": "2026-12-07T17:46:04.000Z",
+          "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan"
+        },
+        {
+          "id": "n104",
+          "name": "Bitcoin Magazine",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBldGpKek9FRWRaY0FQM3FzN1hNNVI3WHFZUzJFakRPcW5NcjE0R0x0S1JYd2p0bnB0NEstcktFQWZfNDlocXFzTlRVaGdaRjNuN19qUEkwbWE3eWI3ZmIyLTlZT2RfRDFlT0pSZXE3c1lfbTZfSnhtN2pBUVRoQQ?oc=5",
+          "publishedAt": "2026-12-07T15:27:14.000Z",
+          "title": "BlackRock, Coinbase, Strategy Back Developer Push for Post-Quantum Bitcoin Signatures"
+        },
+        {
+          "id": "n70",
+          "name": "Bitcoin News",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRXpGVHBhSUdkYWlVYWpMd3JlRUZuZzU3RWZUUFB3X25YN2hOSmxRcGR1T2pRblVlcG5PeFhSYkpLeHgwb2twM0N3aDlKZk90VWZYbi1hT2xGRDFqTVhWQkN5MWkxdjI0aVFSQlJmZUxoY0dTZlA4bWhYeWFQblRTX0RSYlBCVG9EMXdDYW1nSWdocGxLVTM5bjcxRXR5WXhydDdRSDExZw?oc=5",
+          "publishedAt": "2026-12-08T00:24:07.000Z",
+          "title": "Blackrock, Coinbase and Strategy Unite Behind Bitcoin Quantum Security Push"
+        },
+        {
+          "id": "n146",
+          "name": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+          "publishedAt": "2026-12-06T17:14:44.000Z",
+          "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds"
+        },
+        {
+          "id": "n149",
+          "name": "Decrypt",
+          "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+          "publishedAt": "2026-12-06T15:18:20.000Z",
+          "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw"
+        },
+        {
+          "id": "n157",
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/news/security/ethereum-foundation-urges-tornado-cash-withdrawals",
+          "publishedAt": "2026-12-06T14:22:15.000Z",
+          "title": "Ethereum Foundation Urges Tornado Cash Withdrawals"
+        },
+        {
+          "id": "n254",
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/news/security/ethereum-foundation-warns-against-relying-on-bn254",
+          "publishedAt": "2026-12-07T20:17:49.000Z",
+          "title": "Ethereum Foundation Warns Against Relying on BN254"
+        },
+        {
+          "id": "n253",
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/news/blockchains/ethereum-drafts-a-switch-to-quantum-resistant-signatures",
+          "publishedAt": "2026-12-07T20:34:07.000Z",
+          "title": "Ethereum Drafts a Switch to Quantum-Resistant Signatures"
+        },
+        {
+          "id": "n15",
+          "name": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
+          "publishedAt": "2026-12-07T15:38:54.000Z",
+          "title": "Elon Musk says Bitcoin has ‘plenty of time’ to address cryptographic threats as Tesla-SpaceX merger talks end"
+        },
+        {
+          "id": "n239",
+          "name": "Decrypt",
+          "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
+          "publishedAt": "2026-12-07T20:33:41.000Z",
+          "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears"
+        },
+        {
+          "id": "n240",
+          "name": "Decrypt",
+          "url": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
+          "publishedAt": "2026-12-07T16:25:06.000Z",
+          "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash"
+        }
+      ]
+    },
+    {
+      "title": "Blue Origin raises $10B at a $140B-plus valuation in its first outside round",
+      "brief": "The oversubscribed Series A was led by Coatue and Bezos, with Nvidia, OpenAI, Accel and Fidelity among investors. New Glenn gets its first job launching internet satellites for Amazon.",
+      "impact": "SpaceX's nearest heavy-lift rival now has a priced round and AI-industry backers, a fresh valuation yardstick for SpaceX's launch business. New Glenn's launch cadence is the proof point.",
+      "sectorId": "space",
+      "confidence": "confirmed",
+      "itemIds": [
+        "n24",
+        "n55",
+        "n75",
+        "n123",
+        "n131",
+        "n211",
+        "n397"
+      ],
+      "sources": [
+        {
+          "id": "n24",
+          "name": "www.trendingtopics.eu",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xRUs4cHgweV94aC14aEJOeFNtX25nUTV0VzlZcGtDc1lBMjcwM01jdTI0M3B5dFNkMnlUTW1yMGtqalFVWUNYQy1nc0pocUpiOXhMR0YzT0tGSllwTXdCNFk0QWZBV0wydnJLV2Excw?oc=5",
+          "publishedAt": "2026-12-07T19:22:01.000Z",
+          "title": "Blue Origin Raises $10 Billion at a $140 Billion Valuation"
+        },
+        {
+          "id": "n55",
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IUnY3LUtZNzZXdFU2amxDaGZjOV9RczNfeWFmcE1JcmpWdHpOVWNWTWFYUVJaYlQwV3pTcW9Td0dvUlJKWG9GU1IwOFpBeF93Qmt6SF9yTF9RUDBBbFRIYWpVcFRIREJnaC12anc4eGphb2FseGc?oc=5",
+          "publishedAt": "2026-12-07T11:05:00.000Z",
+          "title": "Blue Origin Raises $10 Billion in First Outside Round at $140 Billion Valuation, Backed by Nvidia and OpenAI"
+        },
+        {
+          "id": "n75",
+          "name": "The Tech Buzz",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVkxOdE5ZT3M5dC1JRW5NWU5qQTVDUUltcy1hM0pZVEIwNC1mS0VrSi1NTDVTSS15TGdVdG1pYWM5bHFITFJlbjN5LTM3eTVISzNyS0pRNnhxR1RKN2RMQ0hsdlhFU1JKX2c0bmg0TUxNbkV4OXoyTEVSTFJlOEZ0bDVueUt2YWJ6RmlTT0JtdXI1UUU?oc=5",
+          "publishedAt": "2026-12-07T10:59:47.000Z",
+          "title": "Blue Origin Hits $140B Valuation in First Outside Funding"
+        },
+        {
+          "id": "n123",
+          "name": "Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zZzRQWEI2NHAyOUg0RWYteDZSOE5KMFVGTnctTjVNMkNPRnFvLW9fdE9CUnh3VGFzWnczUGFIUV9JTGJxU296clJmNlRDeUJkOVE?oc=5",
+          "publishedAt": "2026-12-07T13:43:44.000Z",
+          "title": "Jeff Bezos-founded Blue Origin has secured more than $10 billion in its first external funding round, valuing the company at over $140 billion. The oversubscribed Series A round was led by Coatue and Bezos. Other investors include Accel, Fidelity Manageme"
+        },
+        {
+          "id": "n131",
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaS1kVHZMc2V4a3I2Q21NQi1HWm1jbU5XZjl5SzJORFVQVGVlN0ozaUZ2MEpoa2g4dXEzRkhFOTRMMmxOLUxqNi1QQ0E1bDhWY1o5NDdUaXFTRnE5M0xleF93OUpRcWdpLTFXTVBwU0IxVnFrYmtpS1JjblpzNFFFWDEzSnc2YWIxZl9kemVJN1dQMm51TTViYWNmVXpRWk9aUkswUWF4WERxVEhVV0R0M251YmMxdFdfZVphN2g2NGhLSGxoUE1PVUw1YVVYMmpDcmRZcGRMOA?oc=5",
+          "publishedAt": "2026-12-07T17:01:46.000Z",
+          "title": "Blue Origin raises $10B at valuation north of $140B in first outside funding round"
+        },
+        {
+          "id": "n211",
+          "name": "Beinsure",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3SUoxcHJjQlhDQlQ0NEoxb0RTSThQVnpNcnJ2M05UdHBiakxYODFlNDU2Q21FRE9xVWxQWDJ3UWNOcXVEODMtZGRQVzg1YjBnak9wQjZNcE5kQ1Q5N2Nn?oc=5",
+          "publishedAt": "2026-12-07T21:31:43.000Z",
+          "title": "Blue Origin raises $10 bn to accelerate New Glenn rocket launches"
+        },
+        {
+          "id": "n397",
+          "name": "autoevolution",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUElHeXd5YU5UVWJ2TjRIeHVIUlFVa3hJYVd1TTJvZ1VxcmJWYWh4eFRyMVFNcTYxZGhFY1AxeTB1WG1YTnp6UUp3XzZGdDdGSmY3blR3dU1LQTJ4NXhFeG1RYXpqekZxbEcyRGhpVU5UQl9NajBkbEtKQnVOaUVoVXFyWHdNdURHTGVqQU44X05zel9nbDVVSEVzampEcnVlTVNxSmhqZEtCcVJOWWFPZWxydWtUY055MGpZV1RHaTZBVXFaTko3MDJQY25pX3lFYjFzRkY2M2hrc2Fh?oc=5",
+          "publishedAt": "2026-12-07T07:29:04.000Z",
+          "title": "Upgraded Blue Origin New Glenn Rocket Gets Its First Gig, To Launch Internet Satellites for Amazon"
+        }
+      ]
+    }
+  ],
+  "deals": [
+    {
+      "kind": "round",
+      "sectorId": "money",
+      "firm": "Chainalysis",
+      "text": "acquired AI-agent crypto payments startup Gen Labs in a $100 million deal.",
+      "itemIds": [
+        "n246"
+      ],
+      "sources": [
+        {
+          "id": "n246",
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/12/07/chainalysis-acquires-ai-agent-crypto-payments-startup-gen-labs-in-usd100-million-deal",
+          "publishedAt": "2026-12-07T16:32:51.000Z",
+          "title": "Chainalysis acquires AI-agent crypto payments startup Gen Labs in $100 million deal"
+        }
+      ]
+    },
+    {
+      "kind": "round",
+      "sectorId": "robotics",
+      "firm": "AMD",
+      "text": "acquired robotics simulation developer Robotec.ai, three weeks after buying Fei-Fei Li's World Labs for about $8.2 billion.",
+      "itemIds": [
+        "n252",
+        "n263"
+      ],
+      "sources": [
+        {
+          "id": "n252",
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/frontier/ai/amd-buys-robotec-ai-to-expand-robot-simulation-tools",
+          "publishedAt": "2026-12-07T21:16:13.000Z",
+          "title": "AMD Buys Robotec.ai to Expand Robot Simulation Tools"
+        },
+        {
+          "id": "n263",
+          "name": "The Robot Report",
+          "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+          "publishedAt": "2026-12-07T22:08:42.000Z",
+          "title": "AMD acquires robotics simulation developer Robotec.ai"
+        }
+      ]
+    }
+  ],
+  "macro": [
+    {
+      "title": "Nvidia falls on delayed 10-Q citing control weaknesses and a shipment review",
+      "brief": "Nvidia's late 10-Q disclosed material control weaknesses and a US export-compliance review; TSMC fell about 5% in Taipei. TechCrunch reports a secret Nvidia deal with Beijing regulators helped Chinese labs catch up.",
+      "impact": "AI's key chip supplier now has governance and export-compliance risk just as Washington moves to tighten rules. GPU-dependent M31 AI companies face supply and policy risk, and sovereign compute gains.",
+      "action": "Ask Super Protocol by Friday whether the export review delays its NVIDIA-linked deployments, and press for the US-entity term-sheet signing date.",
+      "sectorId": "ai",
+      "confidence": "confirmed",
+      "topRank": 3,
+      "itemIds": [
+        "n147",
+        "n156",
+        "n163",
+        "n224",
+        "n173",
+        "n226",
+        "n451",
+        "n18"
+      ],
+      "sources": [
+        {
+          "id": "n147",
+          "name": "Decrypt",
+          "url": "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang",
+          "publishedAt": "2026-12-07T19:02:09.000Z",
+          "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return"
+        },
+        {
+          "id": "n156",
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/frontier/markets/taiwan-stocks-fall-5-early-after-nvidia-discloses-shipment-review",
+          "publishedAt": "2026-12-07T01:51:58.000Z",
+          "title": "Taiwan Stocks Fall 5% Early After Nvidia Discloses Shipment Review"
+        },
+        {
+          "id": "n163",
+          "name": "Barron's",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1UUlNdmVmeThXbk8zM2o3RDNKeXFhQ2JFUmdjeDg0ZzYwNVhfMTVHS3dyazY4eFlPYlBnNnRIOU1YYmkwRi04TFlYV0ZoMmI1UHRTZ1psN2h2cVMwSDBxd3drVXMwcEpLUXI3NTYtZWNxN3ZBWnpKRkxPV1JjZw?oc=5",
+          "publishedAt": "2026-12-07T19:07:00.000Z",
+          "title": "Nvidia Stock Falls as Jensen Huang’s Return Is Proving Costly"
+        },
+        {
+          "id": "n224",
+          "name": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0s1SXp2RkVmblpYbkRRT08xeFdFMUQwX0g0aVFVMTZZVmpBMkdpdDNiQ1p0bWlOanFmNHlBTEQ3VmNxVzl3Z0F0N2xRdWxCdnYwMldhbjRaN05qVl9nYnpEV3VmRE53Z2xwVUNZa1c3eFVBWF9MYWxtamJ6b2lDdzV1WFFOZDdBN043TUhlajNPdU9FZ3BYcUpucXl1dWNYTGo2UVdON01pVUJqMU12cnNzNUk?oc=5",
+          "publishedAt": "2026-12-07T22:53:00.000Z",
+          "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses"
+        },
+        {
+          "id": "n173",
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZXpQOXViX0drMXVPTW9WRDNPWTN6ZlZZX1ZlZGRKcUtZbDFPYlJqZE8xMDY3M2EzbjFYYktuVzEtVnVBWFBwZnMwZlJGUzN1VXNoMGRfbjl1a0RhZldvc3FsSHlxV2prYU5IU21XVVZaZV9IZVpJb1gtWEtwSlVhc3BWbklFbFZkWFF6TWE1UzdKZ2pFWVBvSFZOQjM5NTdmaTdfWkJpMXMwVnJEaDF0NU1LeC1Wa3ZnckFZdmdWbjhrQTdyT1VR?oc=5",
+          "publishedAt": "2026-12-07T17:48:09.000Z",
+          "title": "TSMC Stocks Fall 5.22% as Nvidia's Taiwan Shipment Review Hits Taipei"
+        },
+        {
+          "id": "n226",
+          "name": "Kiplinger",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTlJYM3BVTVFYTEhOWm05Q2MxOEFLY0RpdGZ3TkRUU1JzT0l0bUxIZkFfcUd5Rzh6MkxlSGl5STBxM3FmZUplX3IwaFZjTkI2SEZ2WEtrcWNXQ25IQUxsUnJrOXQwX0pqQnVlNmdybmtrNmxuNDRjWjZwaHJXRzhJSU9DRlMwbGJVc0FzX3RhRTN1QWdlVDhzemJIZnR3TmpaMG5vMkN0dHowZw?oc=5",
+          "publishedAt": "2026-12-07T21:10:36.000Z",
+          "title": "Nvidia, Tesla Drag the Nasdaq Down 360 Points: Stock Market Today"
+        },
+        {
+          "id": "n451",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "publishedAt": "2026-12-07T21:23:35.000Z",
+          "title": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up"
+        },
+        {
+          "id": "n18",
+          "name": "Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
+          "publishedAt": "2026-12-07T13:21:00.000Z",
+          "title": "Techs Tumble: Nvidia Hits AI. Tesla, SpaceX End Merger Talks."
+        }
+      ],
+      "actionWho": "Super Protocol"
+    },
+    {
+      "title": "Fed expected to raise rates Wednesday; gold slips below $3,800 before CPI",
+      "brief": "The Fed is expected to raise rates at its Dec 9 meeting, with more hikes possible; US CPI is also due. Gold fell below $3,800 ahead of both.",
+      "impact": "A hike would squeeze late-stage funding and AI-capex financing, the first hard test of our loose-money call. Raises and token-heavy companies are most exposed.",
+      "action": "Ask Freedom Biosciences and BlueNexus whether a hike changes the timing or terms of their Series B and bridge round before month-end.",
+      "sectorId": "money",
+      "confidence": "confirmed",
+      "itemIds": [
+        "n56",
+        "n139",
+        "n138",
+        "n140",
+        "n141",
+        "n142",
+        "n221"
+      ],
+      "sources": [
+        {
+          "id": "n56",
+          "name": "Investopedia",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVk5SlM2ZE4weHhEejNFWUlLWU5uYUR1dVozVlVGTl9hWi1nclkxWFVubVhlZ1JVb1lqc3U1OWxIN0hDSUJfZTN0OE1QMVhmTlVJUTBpSUR2bzQ0TVB3ek9CdVVKTTNHZXBVczJxeDVMcjFHd0ZDNlVCa25aWTdTNG1lbnB5RUktektwa1FMSGZxcGwtQkp0cjd3bTJrNWxpeGFmUEExZUZCYlU?oc=5",
+          "publishedAt": "2026-12-07T22:00:23.000Z",
+          "title": "Will the Fed Raise Interest Rates This Week?"
+        },
+        {
+          "id": "n139",
+          "name": "Briefs Finance",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSXhJVE1JTWhiZWxwbVlqV0pUeGtkX1FoU1Z4NG9TdkdyRGhIMEhJaXl6Q2RkSkFMZktYYThPeEJjSmdYWHBlWjVUVVo5eTdtRTdFSVgzV1FFQVdRQWFCVXh5cWZ2TWRDeDN4RG1vT3pPQ1NaOEpmQlhjYVMzOVVjdS1uMDNYcXQyWjFxN01FQXpNdw?oc=5",
+          "publishedAt": "2026-12-07T17:00:00.000Z",
+          "title": "Fed Rate Decision, CPI and Costco Results"
+        },
+        {
+          "id": "n138",
+          "name": "FOREX.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc2lBV2g0S2N4LUg2bndsSjdVRFB4ejBVRFRLNjBqY2loNm41ZDFqMGF1TkZqQTZxTWVxWWRWSGM2N0xqOGc0ZGFNcGl2aXFGZ05mS0xSZzNQNlE4ampkSy1qaTRfVklHSnV0allXUVROdVdEcnBTNk5DSnVlZGYyMFJuazFRajBmWHZnZGhRUndOZUxCUE93U2FpNVpNMmNSTEp0TllsekU1RDFmNWhGQ3Y0OTJpUkx5T0s0NFdkNzBsaHFtWDR6d9IByAFBVV95cUxOc2lBV2g0S2N4LUg2bndsSjdVRFB4ejBVRFRLNjBqY2loNm41ZDFqMGF1TkZqQTZxTWVxWWRWSGM2N0xqOGc0ZGFNcGl2aXFGZ05mS0xSZzNQNlE4ampkSy1qaTRfVklHSnV0allXUVROdVdEcnBTNk5DSnVlZGYyMFJuazFRajBmWHZnZGhRUndOZUxCUE93U2FpNVpNMmNSTEp0TllsekU1RDFmNWhGQ3Y0OTJpUkx5T0s0NFdkNzBsaHFtWDR6dw?oc=5",
+          "publishedAt": "2026-12-07T16:45:05.000Z",
+          "title": "Gold forecast: Fed decision and CPI could expose limits to dollar strength"
+        },
+        {
+          "id": "n140",
+          "name": "FXStreet",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTDVxVnFKNzBoZVFlNldKSkJsNWhONnB4QXFfMmdEU1JCWW9oZF9fTnFjSkxDWEFwUFdYbkdaMDZqQnAtZHZmRGR4ZkNUM0syb0ZaT3RXN3A2YlNRV1ctbTVOZFRrdmJkejlCMjQyMWptVjRDMXU5R29rTUhLNGM5RHdwQmR0TEIxWDVOTG91bWJPbTZsZ1BKejgtZm83QlE?oc=5",
+          "publishedAt": "2026-12-07T18:16:22.000Z",
+          "title": "Gold price surrenders $3,800 as Fed decision, US CPI lurk"
+        },
+        {
+          "id": "n141",
+          "name": "StoneX",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQazFJOVgxanpya1VRYkpBVGNJTExQVkZwdXFSMzJ1SDYtSGVTeHlMY0JjZ2JXQ1A5YV9BMHNLRlo0M1ZUSlBaSmJ1bDVndXVGSVBhYWtIZmVxYl80bHlXemo3VmpMRTlCNDJlOExJT2poWW43TC00VDBQZGVEOWF3R19seFRsRWFNTTVLbk5fN21BeXFUOVRjQkpaNA?oc=5",
+          "publishedAt": "2026-12-07T16:52:38.000Z",
+          "title": "Treasury Yields vs U.S. Stocks and the Gap in Fed Tightening"
+        },
+        {
+          "id": "n142",
+          "name": "GoldSilver",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX3p6bkRQRXBNODVQSi1ZSDdHbE1yTzN5b19aUjR4cjFyQ1R6cDJicXVhLXF6M2w0WHNhLXhwbGFrci1aV0o1b3hUeGFkdzBIcVNJWXhtTjM1ckVZQVp1M19vRlJkemNaQjBWY0dtMTNNY3FLYzJBV3drcjRpTUV0VER5U01mUjV1WEdaUy0zd2RkOFB3VFByY1dtbUdmQUF3TEE?oc=5",
+          "publishedAt": "2026-12-07T14:08:33.000Z",
+          "title": "Gold and the Fed: What Matters Beyond the Rate Decision"
+        },
+        {
+          "id": "n221",
+          "name": "The Mortgage Reports",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CenBEQUdGeHd0SFB3UE9oQ1dNa0prX0E0WnVLaVF3TDNna0VhQ0NFcHBYT1RqRDZrRUhTdVpoYkNlM2dRSW5SUDI4YVM5TXJ2UEtjSW53QmhxNEdrNDNaMTY5NTRFNEFZUFFOaXBFVV83YWRsMXVpbw?oc=5",
+          "publishedAt": "2026-12-07T17:19:41.000Z",
+          "title": "Fed Expected to Raise Rates Dec. 9: What a Hike Would Mean for Your HELOC and ARM"
+        }
+      ],
+      "actionWho": "BlueNexus · Freedom Biosciences"
+    }
+  ],
+  "frontier": [
+    {
+      "title": "NASA releases first images from the Nancy Grace Roman Space Telescope",
+      "brief": "NASA released the telescope's first images in a live event on Dec 7. The survey telescope is built to map millions of galaxies and probe dark matter.",
+      "impact": "This is first light, not a result. Roman's survey will supply data to test dark-energy ideas like the UBC-Sheffield vacuum-physics proposal, which is a theory paper, not data.",
+      "sectorId": "space",
+      "confidence": "confirmed",
+      "itemIds": [
+        "n76",
+        "n74",
+        "n135",
+        "n134",
+        "n86",
+        "n78"
+      ],
+      "sources": [
+        {
+          "id": "n76",
+          "name": "NASA Jet Propulsion Laboratory (JPL) (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORlE3RGlVM2V2UHJuUFI0WDJYR19xSFV1REFwdEs3cnBGY3A4WTc4cjMwN1dBLVVsYUFvNGVlXzJMQlBWNERXcWljejlJOGdIT3FPa1Q2M0d0eHB6UktLTTdCRVlGQ2hKdXdTUkJfbzFiVEM0a0ZLb2ZOaFJZZWFKNkZzUjJjZXZVME03VDA0Q3JLRWprLTZRQkRKdlQ?oc=5",
+          "publishedAt": "2026-12-07T21:21:13.000Z",
+          "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope"
+        },
+        {
+          "id": "n74",
+          "name": "PBS",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNakoyWng3UHVkWmtuR0FSVHg4QkdRZEFyY0VROWRNZTFpMHhZZHc1RWc0QkR1VkwzMWZLRnQycDJneVF3M0hUZmtzR3dYMjJycm9aaEFIZ3dyd0pod05CY2wwdmc5c1dwaFkwM3dQdjdCQ1VZQjJQTXpUMld5MUVWRmdBcjJVNUx3OU9Tb3IyUWpfUXljRGhjc2NHYUFyRkEzQzJjZHpQNnBFbnhOb1dHV1dvSm9CaU11Z1FfMjlKc9IBxAFBVV95cUxOSjlhT25DeUdCNkZCdnpydUVFbjBIUEdxZHc5VlItaWRzNExJeG92TENzc1dDV051d1NLM0ZXblozQV9jeWdmdUZwSW9lMnB1OFM1SVNqZU1xYnp3WS1yY05kRkdmNkFXUXFZRlEyY19jVlRqaVY1NW1HQmJGcHdYN3ZzQjRtMzZFZFgyeENYV242Qk4zcjV4d0s3TXpjbmxqckZPVDBQTGhBRmdZSFlSeVBZUTAyVVZzek9pOGNQaXZqaDJT?oc=5",
+          "publishedAt": "2026-12-07T19:53:16.000Z",
+          "title": "WATCH LIVE: NASA unveils Nancy Grace Roman Space Telescope's first images of the cosmos"
+        },
+        {
+          "id": "n135",
+          "name": "Space",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZVctRVRxbHdHa0czYWRueThIUWx1V0xXQm90R0hhVWpicXZhNWV1b2plZ1gyaVEyOHJmN1NJVWkxZzFUUVo2SmtUYU1UQ0pUZ01BR0VfUWVfX2pfX1hxLUEzV0NfSE9fZVFtdUJiRTgyYTI1WUlUUDZhb1N4YTExdEdsbS13MWdVa0t2ay1RM3F5Qm9FZnFSRjZ5UDN5TkJsLUViUzI1bDdkQ1ZOTFgzMmJmNlV6UQ?oc=5",
+          "publishedAt": "2026-12-07T11:00:00.000Z",
+          "title": "NASA reveals 1st images from the Roman Space Telescope today: Watch it live"
+        },
+        {
+          "id": "n134",
+          "name": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeDJoS2hGYS02VjBJRkF4ZGthMDRkYkI4a1NydjRQcnctejlNcVJZcFpUS0lYMjJCdEVtREhpejEtQzJpX3pfRHNRNkJEY0FmWkJjNmxJeXZQZkV3SjFRQzIwMVJmaG4tcXIxQTAzTDAyQlpjcHgxX0pZcG5VbG5JaVRuRlM2TXBJbGF1c0pac0xDbVhod2lIQndMZ3NyMVd4TEV1emRvWGdJX3hyMW1tT0Z0dkdzNGpBd0xHbWFaTTdSMTVqZVFtdDZpNURHS1JUcWZjTENWZjUwSThm?oc=5",
+          "publishedAt": "2026-12-07T21:58:41.000Z",
+          "title": "Breaking news: Humanity’s magnificent window into the universe, the Nancy Grace Roman Space Telescope, captured its very first cosmic vignettes.\n\nIt is expected to map millions of galaxies in the cosmos while also investigating the mysteries of dark matter. https://wapo.st/4jDs1eM"
+        },
+        {
+          "id": "n86",
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+          "publishedAt": "2026-12-06T07:34:35.000Z",
+          "title": "The same physics that holds matter together could be driving the universe apart"
+        },
+        {
+          "id": "n78",
+          "name": "Space",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaDYyQmhWRGJUU0xuSXlvaFJYeFFmRmpRMUpNOUhWTzFPZC1jR2VyTHktODBoUFc4aURLSjJRRnpJdGROVV9sVWl5enJROU0xOWdrakg3V1pEWGpDQ0JQMWo0bV9MWWJGTW5oekd4aGpZazB0MV9sdFV2RkhuZ0N4ek1zVHVQUGx3Vkh1Uy1Sdkl6cGhnSF9EWm9RMW9sd1RPWWtzSzN2WTI2ZlpleFluY1ZrNmVKTTRZN3c3LUJB?oc=5",
+          "publishedAt": "2026-12-02T20:00:00.000Z",
+          "title": "Dark energy may emerge from the same force that holds the universe together"
+        }
+      ]
+    }
+  ],
+  "frontierQuiet": "",
+  "meta": {
+    "generatedAt": "2026-12-08T00:48:13.366Z",
+    "date": "2026-12-08",
+    "edition": "daily",
+    "pass": false,
+    "weighted": 3.09,
+    "rounds": 3,
+    "round": 2,
+    "readMinutes": 6.7,
+    "poolSize": 400
+  }
+}
