@@ -1,0 +1,413 @@
+{
+  "week_label": "Dec 6 – 12, 2026",
+  "status": "5-minute scan",
+  "coverage_warning": "",
+  "cards": [
+    {
+      "id": "mondmap",
+      "nav": "MOND MAP",
+      "label": "ACT",
+      "label_detail": "READ FIRST",
+      "meta": "MOND · ARXIV PREPRINT · DEC 9",
+      "claim": "A 125-author white paper argues that MOND has a record of successful advance predictions and maps its successes, problems and prospects from the Solar System to cosmology.",
+      "people": "Federico Lelli plus 124 others, including Blanchet, Combes, de Blok, Desmond, Diaferio, Famaey, Freundlich, McGaugh, Milgrom, Mistele and Pawlowski; affiliations not in source",
+      "links": [
+        {
+          "label": "arXiv:2612.15663 ↗",
+          "url": "https://arxiv.org/abs/2612.15663"
+        }
+      ],
+      "stage": 0,
+      "stage_headline": "Review and roadmap, not a new result.",
+      "stage_note": "This is a 346-page community review, so an evidence stage doesn't apply. Its value is as a map of open tests and of who works on what.",
+      "impact_heading": "IF TRUE, HOW BIG A DEAL?",
+      "impact": "MEDIUM",
+      "impact_text": "It sets the agenda for MOND research and is effectively a directory of who works on which question.",
+      "details": [
+        {
+          "heading": "What the work shows",
+          "text": "The MOND community's own summary of where the theory works and where it fails, plus plans for simulations. MOND is an explanation for galaxies' missing mass based on a new law that only applies at very low accelerations (a₀ ≈ 10⁻¹⁰ m/s²). The cited successes include the tight link between visible mass and rotation speed, and fast early galaxy formation."
+        },
+        {
+          "heading": "Still unknown",
+          "text": "How openly it deals with the wide-binary dispute and with galaxy clusters. We haven't seen those chapters."
+        },
+        {
+          "heading": "Would make it more convincing",
+          "text": "For each open question, written-down predictions with pass/fail thresholds set before the data come in."
+        },
+        {
+          "heading": "Would prove it wrong",
+          "text": "This doesn't apply to a review. For MOND itself, a clean finding of Newtonian behaviour in wide binary stars would be strong evidence against it."
+        }
+      ],
+      "follow": [
+        {
+          "name": "Federico Lelli",
+          "role": "lead author"
+        },
+        {
+          "name": "Antonaldo Diaferio, W. J. G. de Blok, Tobias Mistele",
+          "role": "chapter coordinators (as named in notes: Diaferio, de Blok, Mistele)"
+        },
+        {
+          "name": "Stacy McGaugh",
+          "role": "co-author"
+        },
+        {
+          "name": "Mordehai Milgrom",
+          "role": "co-author, originator of MOND"
+        }
+      ],
+      "todo": "Read the wide-binary and galaxy-cluster sections first. List every test the authors say can be done but hasn't been. These are the best candidates for replication funding.",
+      "rule_label": "Decide",
+      "rule_text": "Contact a chapter coordinator only if a test has a stated pass/fail threshold and the data already exist.",
+      "needs_owner": true,
+      "compare_text": "The wide-binary dispute is the key current check on MOND. In 2026 Cookson et al. (MNRAS 547, stag342) reported \"no evidence for MOND\", while Chae's preprint (arXiv:2607.14450) claims to confirm a MOND-type anomaly.",
+      "compare_link": {
+        "label": "Cookson et al. 2026: no evidence for MOND in wide binaries ↗",
+        "url": "https://researchportal.port.ac.uk/en/publications/a-quality-framework-for-testing-gravity-with-wide-binaries-no-evi/"
+      },
+      "primary_link": {
+        "label": "arXiv: MOND white paper (2612.15663) ↗",
+        "url": "https://arxiv.org/abs/2612.15663"
+      }
+    },
+    {
+      "id": "ndgr",
+      "nav": "ND-GR",
+      "label": "WATCH",
+      "label_detail": "",
+      "meta": "MODIFIED GRAVITY · ARXIV PREPRINT · DEC 8",
+      "claim": "Galaxy rotation curves can be explained without dark matter using General Relativity derived from a non-Dirichlet variational principle, which adds an extra source of gravity tied to visible matter.",
+      "people": "K. Sravan Kumar, Wolfgang J. R. Enzi, David Bacon; affiliations not in source",
+      "links": [
+        {
+          "label": "arXiv:2612.15602 ↗",
+          "url": "https://arxiv.org/abs/2612.15602"
+        },
+        {
+          "label": "PDF ↗",
+          "url": "https://arxiv.org/pdf/2612.15602"
+        }
+      ],
+      "stage": 2,
+      "stage_headline": "Stage 2 of 5: uses data, but no comparison group.",
+      "stage_note": "The model is fitted to 143 SPARC galaxies and compared with competing models. Nothing is tested against a control, and no other team has repeated it.",
+      "impact_heading": "IF TRUE, HOW BIG A DEAL?",
+      "impact": "HIGH",
+      "impact_text": "Dark-matter-like effects would come from standard GR plus a boundary choice, with no new field or particle.",
+      "details": [
+        {
+          "heading": "What the work shows",
+          "text": "The cylindrical version gets a median χ² of about 1.03 (lower is a better fit). NFW dark-matter halos get 1.24 when tied to cosmology and 1.01 when not; MOND gets 2.42. Of the 108 galaxies fitted with χ² < 2, the new model is preferred or competitive against both halo models about 90% of the time, and against MOND about 70% of the time."
+        },
+        {
+          "heading": "Still unknown",
+          "text": "How many free parameters each model gets per galaxy (MOND's worse χ² may just reflect fewer parameters). Why 143 galaxies were used and how the other 35 behave. Whether it reproduces the small scatter of the radial acceleration relation. Whether it works for lensing, clusters and the CMB."
+        },
+        {
+          "heading": "Would make it more convincing",
+          "text": "A parameter-penalised model comparison on the same sample, predictions made in advance for galaxies not used in the fit, and agreement in the announced Milky Way companion paper."
+        },
+        {
+          "heading": "Would prove it wrong",
+          "text": "The extra source failing to produce the observed scatter in the radial acceleration relation, or failing lensing or cluster tests. No critiques yet; the paper is only a few days old."
+        }
+      ],
+      "follow": [
+        {
+          "name": "K. Sravan Kumar",
+          "role": "first author"
+        },
+        {
+          "name": "David Bacon",
+          "role": "co-author"
+        }
+      ],
+      "todo": "No action until the trigger is met.",
+      "rule_label": "Trigger",
+      "rule_text": "The Milky Way companion paper appears, or someone independently refits SPARC with matched parameter counts.",
+      "needs_owner": false,
+      "compare_text": "Read against the MOND white paper's treatment of the radial acceleration relation (card 1). We have no separate link for it.",
+      "compare_link": {
+        "label": "",
+        "url": ""
+      },
+      "primary_link": {
+        "label": "arXiv: ND-GR rotation curves (2612.15602) ↗",
+        "url": "https://arxiv.org/abs/2612.15602"
+      }
+    },
+    {
+      "id": "setisilence",
+      "nav": "SETI SILENCE",
+      "label": "WATCH",
+      "label_detail": "",
+      "meta": "TECHNOSIGNATURES · ARXIV PREPRINT · DEC 7",
+      "claim": "Communicating civilisations within 100 light years are unlikely, because they could detect Earth's biosphere and beam signals at us, yet none has been seen.",
+      "people": "Geoffrey W. Marcy; affiliation not in source",
+      "links": [
+        {
+          "label": "arXiv:2612.12114 ↗",
+          "url": "https://arxiv.org/abs/2612.12114"
+        },
+        {
+          "label": "Astrobiology.com coverage ↗",
+          "url": "https://astrobiology.com/2026/12/10/extraterrestrial-silence-within-100-light-years-despite-earths-detectable-biosphere/"
+        }
+      ],
+      "stage": 2,
+      "stage_headline": "Stage 2 of 5: uses data, but no comparison group.",
+      "stage_note": "It combines non-detections from earlier surveys with calculated beacon brightness. There is no control.",
+      "impact_heading": "IF TRUE, HOW BIG A DEAL?",
+      "impact": "MEDIUM",
+      "impact_text": "It narrows where to search and argues against claims of nearby beacons or probes.",
+      "details": [
+        {
+          "heading": "What the work shows",
+          "text": "It counts 1,418 Sun-like stars (F8–M2, Gaia DR3) within 100 light years and calculates how bright a beacon from them would appear at Earth. The radio figures assume 100%-efficient antennas, so they are best-case. The laser argument relies on Keck spectra of more than 6,000 nearby F, G, K and M stars."
+        },
+        {
+          "heading": "Still unknown",
+          "text": "How complete the surveys are: the abstract says \"hundreds of thousands\" of stars, but the body cites about 6,000 Keck spectra. Sky coverage: Keck only reaches north of −35° declination. How the conclusion holds for pulsed, intermittent or other-band beacons. The \"no probes found\" step isn't quantified."
+        },
+        {
+          "heading": "Would make it more convincing",
+          "text": "A sensitivity and time-on-target calculation for the same 100-light-year sample."
+        },
+        {
+          "heading": "Would prove it wrong",
+          "text": "A confirmed, repeating beacon from a star within 100 light years."
+        }
+      ],
+      "follow": [
+        {
+          "name": "Geoffrey Marcy",
+          "role": "author"
+        }
+      ],
+      "todo": "No action until the trigger is met.",
+      "rule_label": "Trigger",
+      "rule_text": "An independent team, for example at Breakthrough Listen, publishes completeness-weighted limits for this star sample.",
+      "needs_owner": false,
+      "compare_text": "Reines and Marcy (2002) found a laser-line detection threshold of about 3.4×10⁻¹⁷ W/m².",
+      "compare_link": {
+        "label": "Reines & Marcy 2002 ↗",
+        "url": "https://arxiv.org/pdf/astro-ph/0112479"
+      },
+      "primary_link": {
+        "label": "arXiv: Extraterrestrial silence within 100 light years (2612.12114) ↗",
+        "url": "https://arxiv.org/abs/2612.12114"
+      }
+    },
+    {
+      "id": "casimir",
+      "nav": "CASIMIR",
+      "label": "WATCH",
+      "label_detail": "LOW PRIORITY",
+      "meta": "VACUUM PHYSICS · ARXIV PREPRINT · DEC 7",
+      "claim": "The Casimir force can be recast as an entropic force arising from vacuum entanglement, and this recovers the standard formula F = −π²ħcA/(240a⁴).",
+      "people": "H. M. Dong; affiliation not in source",
+      "links": [
+        {
+          "label": "arXiv:2612.10155 ↗",
+          "url": "https://arxiv.org/abs/2612.10155"
+        }
+      ],
+      "stage": 1,
+      "stage_headline": "Stage 1 of 5: an idea, not yet tested.",
+      "stage_note": "It is a reinterpretation, and the link to entanglement is stated as a hypothesis. The abstract text we saw was cut off, so we haven't seen the paper's own conclusion.",
+      "impact_heading": "IF TRUE, HOW BIG A DEAL?",
+      "impact": "LOW",
+      "impact_text": "It recovers the known force and doesn't bear on any \"energy from the vacuum\" claim.",
+      "details": [
+        {
+          "heading": "What the work shows",
+          "text": "A \"Casimir entropy\" that increases as the plates get closer, so the force behaves like an entropic force. The result matches the standard Casimir formula."
+        },
+        {
+          "heading": "Still unknown",
+          "text": "Whether it predicts anything different from standard theory, for example in thermal corrections."
+        },
+        {
+          "heading": "Would prove it wrong",
+          "text": "A measured temperature dependence of the force that contradicts its entropy formula."
+        }
+      ],
+      "follow": [
+        {
+          "name": "H. M. Dong",
+          "role": "author"
+        }
+      ],
+      "todo": "Ignore unless a new testable prediction appears.",
+      "rule_label": "Trigger",
+      "rule_text": "The paper or a follow-up states a prediction that differs from standard Casimir theory.",
+      "needs_owner": false,
+      "compare_text": "The standard Casimir result, which the paper itself reproduces. Precision measurements are the benchmark, but no link was retrieved this week.",
+      "compare_link": {
+        "label": "",
+        "url": ""
+      },
+      "primary_link": {
+        "label": "arXiv: Casimir force as entanglement (2612.10155) ↗",
+        "url": "https://arxiv.org/abs/2612.10155"
+      }
+    },
+    {
+      "id": "marrs",
+      "nav": "MARRS AWARD",
+      "label": "PENDING",
+      "label_detail": "UNCONFIRMED",
+      "meta": "LENR · JOURNALISM · DEC 7",
+      "claim": "Fomitchev-Zamilov announced on December 6 that he received a DARPA MARRS award and moved his fusion research to Maximus Fusion Systems, LLC.",
+      "people": "Reported by Tim Ventura (AltSci); Fomitchev-Zamilov, affiliation per article: Maximus Fusion Systems, LLC",
+      "links": [
+        {
+          "label": "AltSci article ↗",
+          "url": "https://www.altsci.net/neutrons-gamma-rays-lenr-the-quest-for-cold-fusion/"
+        }
+      ],
+      "stage": 0,
+      "stage_headline": "Self-announcement, not data.",
+      "stage_note": "This is an announcement the researcher made about himself, reported by AltSci. We found no DARPA announcement.",
+      "impact_heading": "WHY IT MATTERS",
+      "impact": "",
+      "impact_text": "If confirmed, it would be a government-funded LENR effort worth tracking. The scope and size of the award are unknown.",
+      "details": [
+        {
+          "heading": "What we have",
+          "text": "An article reporting the self-announced award and the move to a new company."
+        },
+        {
+          "heading": "Still unknown",
+          "text": "Whether DARPA confirms the award, and its scope and size."
+        }
+      ],
+      "follow": [
+        {
+          "name": "Fomitchev-Zamilov",
+          "role": "researcher announcing the award"
+        }
+      ],
+      "todo": "Check for confirmation from DARPA's MARRS program office before any contact.",
+      "rule_label": "Trigger",
+      "rule_text": "DARPA confirms the award.",
+      "needs_owner": false,
+      "compare_text": "",
+      "compare_link": {
+        "label": "",
+        "url": ""
+      },
+      "primary_link": {
+        "label": "AltSci: Neutrons, gamma rays, LENR: the quest for cold fusion ↗",
+        "url": "https://www.altsci.net/neutrons-gamma-rays-lenr-the-quest-for-cold-fusion/"
+      }
+    },
+    {
+      "id": "llminterviews",
+      "nav": "LLM INTERVIEWS",
+      "label": "PENDING",
+      "label_detail": "TITLE ONLY",
+      "meta": "CONSCIOUSNESS · ARXIV PREPRINT · DEC 6",
+      "claim": "LLM agents can be used to interview people about experimentally altered states of consciousness.",
+      "people": "Farah, Albert, Bernasconi, Antani et al.; affiliations not in source",
+      "links": [
+        {
+          "label": "arXiv:2612.09258 ↗",
+          "url": "https://arxiv.org/abs/2612.09258"
+        }
+      ],
+      "stage": 0,
+      "stage_headline": "Not rated yet: we only saw the listing stub.",
+      "stage_note": "Headline results not yet seen.",
+      "impact_heading": "WHY IT MATTERS",
+      "impact": "",
+      "impact_text": "It may matter for how reports of anomalous experiences are collected.",
+      "details": [
+        {
+          "heading": "What we have",
+          "text": "Only the arXiv listing stub (q-bio.NC)."
+        },
+        {
+          "heading": "Still unknown",
+          "text": "Methods, sample and results."
+        }
+      ],
+      "follow": [],
+      "todo": "Read the abstract next week.",
+      "rule_label": "",
+      "rule_text": "",
+      "needs_owner": false,
+      "compare_text": "",
+      "compare_link": {
+        "label": "",
+        "url": ""
+      },
+      "primary_link": {
+        "label": "arXiv: LLM phenomenology interviews (2612.09258) ↗",
+        "url": "https://arxiv.org/abs/2612.09258"
+      }
+    },
+    {
+      "id": "coldfusion",
+      "nav": "COLD FUSION",
+      "label": "CRITIQUE",
+      "label_detail": "COMMENTARY",
+      "meta": "LENR · BLOG POST · DEC 7",
+      "claim": "A blog post argues that recent non-results from an MIT project may finally show cold fusion is dead.",
+      "people": "Byline not in retrieved text; The Seneca Effect (Substack)",
+      "links": [
+        {
+          "label": "The Seneca Effect post ↗",
+          "url": "https://senecaeffect.substack.com/p/cold-fusion-the-dead-horse-is-still"
+        },
+        {
+          "label": "callisto.review critique ↗",
+          "url": "https://callisto.review/review.html"
+        }
+      ],
+      "stage": 0,
+      "stage_headline": "Commentary, not data.",
+      "stage_note": "This is an observer reporting that no results report has appeared. It is not a published null result.",
+      "impact_heading": "WHY IT MATTERS",
+      "impact": "",
+      "impact_text": "It is the only LENR item this week. It shouldn't be treated as evidence until the MIT team's own write-up appears.",
+      "details": [
+        {
+          "heading": "What the post says",
+          "text": "An MIT project ended July 20, 2026. Four months later no results report has been published, and a presentation showed no neutrons above background."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is not a published null result. It is unclear whether this \"MIT experiment\" is the same as Project Callisto or something else."
+        },
+        {
+          "heading": "Related critique",
+          "text": "An October critique (outside this week's window) argues that Callisto's experiments ran mostly outside the conditions its own reports identify as necessary."
+        }
+      ],
+      "follow": [],
+      "todo": "Find out whether the MIT team has posted the arXiv preprint the post mentions.",
+      "rule_label": "Trigger",
+      "rule_text": "The primary MIT write-up appears.",
+      "needs_owner": false,
+      "compare_text": "Project Callisto, a privately funded search for cold fusion in deuterium-loaded palladium (2015–2024), was released September 8, 2026 and reports \"no evidence for any variety of cold fusion phenomenon.\"",
+      "compare_link": {
+        "label": "Project Callisto report ↗",
+        "url": "https://callisto.report/"
+      },
+      "primary_link": {
+        "label": "Substack: Cold fusion: the dead horse is still… ↗",
+        "url": "https://senecaeffect.substack.com/p/cold-fusion-the-dead-horse-is-still"
+      }
+    }
+  ],
+  "left_out": "We left out mainstream cosmology, gravity and Casimir preprints (including both physics.gen-ph papers), a muon-catalysed fusion simulation code, an off-topic IM Lup comment paper, AARO's $4.9M Casepoint FOIA-software contract (no sensor data), an unconfirmed \"On the Rarity of Technological Life\" item, a Dec 3 Substack post on failed micro-psychokinesis replications (out of window, to check next week as a possible critique) and seven off-topic Retraction Watch items.",
+  "searched_note": "We searched arXiv listings and comment papers, PsyArXiv, the Journal of Scientific Exploration, the Journal of Parapsychology, NASA Technical Reports, Retraction Watch and LENR, SETI and UAP news. arXiv rate limits meant only the Kumar et al. abstract was read in full. There was nothing new on psi, nothing on UAP with sensor data, only a stub on consciousness, no LENR data, nothing on frontier claims in physics.gen-ph, no new wide-binary results, and no comment papers, failed replications or retractions on our topics.",
+  "start": "2026-12-06",
+  "end": "2026-12-12",
+  "generated": "2026-12-12",
+  "generated_at": "2026-12-12T06:45:51+00:00"
+}
