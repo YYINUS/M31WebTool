@@ -1,0 +1,602 @@
+{
+  "week_label": "Dec 12 – 18, 2026",
+  "status": "5-minute scan",
+  "coverage_warning": "",
+  "cards": [
+    {
+      "id": "rngnull",
+      "nav": "RNG NULL",
+      "label": "ACT",
+      "label_detail": "READ FIRST",
+      "meta": "PSI · PEER-REVIEWED, JSE 40(4) · DEC 17",
+      "claim": "A preregistered program of 390 sessions found no evidence that people can influence a distant random number generator while watching real-time feedback.",
+      "people": "Gabriel Guerrer (D'Or Institute for Research and Education, Rio de Janeiro); Jan Walleczek and Nikolaus von Stillfried (Paradox Science Institute, Palo Alto, and Phenoscience Laboratories, Berlin); Soraya Kffuri (affiliation not in source); Jorge Moll (IDOR and Paradox Science Institute)",
+      "links": [
+        {
+          "label": "JSE paper ↗",
+          "url": "https://journalofscientificexploration.org/index.php/jse/article/view/4019"
+        }
+      ],
+      "stage": 3,
+      "stage_headline": "Stage 3 of 5: tested against a control.",
+      "stage_note": "Preregistered tests with counterfactual control conditions and a self-replication. No other team has repeated it yet.",
+      "impact_heading": "IF TRUE, HOW BIG A DEAL?",
+      "impact": "MEDIUM",
+      "impact_text": "A well-designed null weakens the RNG-influence literature and gives a reusable, open-hardware template for replication.",
+      "details": [
+        {
+          "heading": "What the work shows",
+          "text": "Four preregistered experiments of 60 sessions each; none reached the preregistered threshold (p ≤ .05). An exploratory 'hit' in Experiment 3 failed in a preregistered 150-session confirmatory study. Hardware and software are open-source for independent replication."
+        },
+        {
+          "heading": "Still unknown",
+          "text": "Effect-size bounds and power to detect the small effects claimed in earlier work. Headline equivalence-test numbers not yet seen (abstract only)."
+        },
+        {
+          "heading": "Would make it more convincing",
+          "text": "Another lab running the same open suite with the same preregistration."
+        },
+        {
+          "heading": "Would prove it wrong",
+          "text": "An independent replication with the same suite and preregistration that finds a significant effect."
+        }
+      ],
+      "follow": [
+        {
+          "name": "Jan Walleczek",
+          "role": "Co-author, Paradox Science Institute"
+        },
+        {
+          "name": "Gabriel Guerrer",
+          "role": "Co-author, IDOR"
+        }
+      ],
+      "todo": "Read the PDF first. Contact Walleczek about the cost of a two-site independent replication using the open suite.",
+      "rule_label": "Decide",
+      "rule_text": "Fund a replication if the full paper shows adequate power for d ≈ 0.1-scale effects.",
+      "needs_owner": true,
+      "compare_text": "Their earlier AMP replication project (link found but not opened this week).",
+      "compare_link": {
+        "label": "PMC12588471 ↗",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12588471/"
+      },
+      "primary_link": {
+        "label": "JSE: preregistered RNG-influence program ↗",
+        "url": "https://journalofscientificexploration.org/index.php/jse/article/view/4019"
+      }
+    },
+    {
+      "id": "aunivers",
+      "nav": "MOND A0",
+      "label": "ACT",
+      "label_detail": "READ FIRST",
+      "meta": "MOND · ARXIV PREPRINT (ASTRO-PH.GA) · DEC 15",
+      "claim": "Earlier evidence that galaxies do not share one MOND acceleration scale mostly comes from treating rotation-curve errors as independent, though some real scatter and a surface-brightness trend remain.",
+      "people": "Mikhael da Silva (affiliation not in source)",
+      "links": [
+        {
+          "label": "arXiv:2612.25635 ↗",
+          "url": "https://arxiv.org/abs/2612.25635"
+        }
+      ],
+      "stage": 2,
+      "stage_headline": "Stage 2 of 5: uses data, but no comparison group.",
+      "stage_note": "A reanalysis of one public dataset (SPARC, 153 galaxies), tested against simulated null catalogues rather than an independent sample.",
+      "impact_heading": "IF TRUE, HOW BIG A DEAL?",
+      "impact": "MEDIUM",
+      "impact_text": "It weakens a main argument against MOND, but it also identifies a residual that MOND does not explain.",
+      "details": [
+        {
+          "heading": "What the work shows",
+          "text": "Modelling correlated noise cuts intrinsic scatter in log a₀ from 0.41 to 0.19 dex; universal-a₀ simulations analysed the old way give a false 0.38–0.52 dex scatter; decisive MOND-vs-NFW verdicts fall from 73 to 13 galaxies. The remaining 0.19 dex exceeds all 10 universal-a₀ simulations, and a₀ rises with surface brightness (slope +0.15 ± 0.03, 3.8σ), driven by faint gas-dominated galaxies; neither external-field effect nor stellar mass-to-light ratios absorb it. The author corrects an earlier paper of his own."
+        },
+        {
+          "heading": "Still unknown",
+          "text": "Whether the trend survives better gas distances and disk inclinations."
+        },
+        {
+          "heading": "Would prove it wrong",
+          "text": "The trend disappears with independent HI data for the faint galaxies."
+        }
+      ],
+      "follow": [
+        {
+          "name": "Mikhael da Silva",
+          "role": "Author"
+        }
+      ],
+      "todo": "Read it. Ask the author whether the code and simulated catalogues are public.",
+      "rule_label": "Decide",
+      "rule_text": "Consider funding an independent rerun if the code and simulated catalogues are public.",
+      "needs_owner": true,
+      "compare_text": "The SPARC radial acceleration relation (McGaugh, Lelli & Schombert 2016); also the earlier 'no universal a₀' claim, Rodrigues et al. 2018 (arXiv:1806.06803). Both cited from memory, not re-checked this week.",
+      "compare_link": {
+        "label": "arXiv:1609.05917 ↗",
+        "url": "https://arxiv.org/abs/1609.05917"
+      },
+      "primary_link": {
+        "label": "arXiv: a₀ universality reanalysis ↗",
+        "url": "https://arxiv.org/abs/2612.25635"
+      }
+    },
+    {
+      "id": "survival",
+      "nav": "SURVIVAL",
+      "label": "WATCH",
+      "label_detail": "",
+      "meta": "PSI / CONSCIOUSNESS SURVIVAL · PEER-REVIEWED, JSE 40(4) · DEC 17",
+      "claim": "A fully automated plasma-globe system scores answers to structured questions from hypothesized post-material participants above matched controls.",
+      "people": "Gary E. Schwartz (Laboratory for Advances in Consciousness and Health)",
+      "links": [
+        {
+          "label": "Part I (methods) ↗",
+          "url": "https://journalofscientificexploration.org/index.php/jse/article/view/3981"
+        },
+        {
+          "label": "Part II (results) ↗",
+          "url": "https://journalofscientificexploration.org/index.php/jse/article/view/4171"
+        }
+      ],
+      "stage": 3,
+      "stage_headline": "Stage 3 of 5: tested against a control.",
+      "stage_note": "1,504 experimental vs 864 matched control sessions, p < 0.0001. The six 'replications' are by the same investigator, and whether the two multi-center experiments used independent centers is not in the abstract.",
+      "impact_heading": "IF TRUE, HOW BIG A DEAL?",
+      "impact": "HIGH",
+      "impact_text": "Would be extraordinary if it held; the author calls it a route to 'definitive proof-of-concept', which a self-replicated design does not support.",
+      "details": [
+        {
+          "heading": "Still unknown",
+          "text": "Whether the analysis was preregistered; whether control sessions were interleaved in time with experimental ones; how the plasma globe responds to ambient EMF, temperature, humidity and nearby people; whether raw data are available."
+        },
+        {
+          "heading": "Would make it more convincing",
+          "text": "An independent lab running a preregistered study with randomized sham/experimental session blocks and logged environmental EMF."
+        },
+        {
+          "heading": "Would prove it wrong",
+          "text": "The effect tracks time of day or environmental variables, or disappears when experimental and control sessions are randomly interleaved."
+        },
+        {
+          "heading": "Critiques",
+          "text": "None found in the window."
+        }
+      ],
+      "follow": [
+        {
+          "name": "Gary Schwartz",
+          "role": "Author"
+        }
+      ],
+      "todo": "Read Part II's methods; take no funding action.",
+      "rule_label": "Trigger",
+      "rule_text": "Raw data and protocol released, or an independent-lab result.",
+      "needs_owner": false,
+      "compare_text": "",
+      "compare_link": {
+        "label": "",
+        "url": ""
+      },
+      "primary_link": {
+        "label": "JSE: Part II results ↗",
+        "url": "https://journalofscientificexploration.org/index.php/jse/article/view/4171"
+      }
+    },
+    {
+      "id": "imstrontium",
+      "nav": "IM1 SR",
+      "label": "WATCH",
+      "label_detail": "",
+      "meta": "TECHNOSIGNATURES · ARXIV PREPRINT (ASTRO-PH.EP) · DEC 11",
+      "claim": "Spherules recovered near the proposed interstellar meteor IM1 show unusually large strontium-84 anomalies that the authors suggest may indicate an origin outside the solar system.",
+      "people": "Eugenia Hyung and Stein B. Jacobsen (Harvard Earth & Planetary Sciences); Abraham Loeb (Harvard Astronomy)",
+      "links": [
+        {
+          "label": "arXiv:2612.19344 ↗",
+          "url": "https://arxiv.org/abs/2612.19344"
+        },
+        {
+          "label": "Loeb press post ↗",
+          "url": "https://avi-loeb.medium.com/discovery-of-isotopic-evidence-for-materials-from-outside-the-solar-system-at-the-site-of-an-504218a890fc"
+        },
+        {
+          "label": "Live Science ↗",
+          "url": "https://www.livescience.com/space/harvard-professor-claims-mysterious-spheres-on-ocean-floor-are-of-interstellar-origin-others-arent-convinced"
+        },
+        {
+          "label": "Desch & Jackson critique ↗",
+          "url": "https://arxiv.org/abs/2311.07699"
+        }
+      ],
+      "stage": 2,
+      "stage_headline": "Stage 2 of 5: uses data, but no comparison group.",
+      "stage_note": "Measured data compared with published solar-system ranges. Whether control spherules from away from the site were measured is unknown; preprint found via a mirror (submitted the day before the window) and the arXiv abstract was not opened.",
+      "impact_heading": "IF TRUE, HOW BIG A DEAL?",
+      "impact": "HIGH",
+      "impact_text": "Isotopic evidence of interstellar material at a recovery site would be a major result.",
+      "details": [
+        {
+          "heading": "Pushback already in",
+          "text": "Desch, quoted by Live Science, says the paper does not support the claim and that normal iron isotopes count against an interstellar origin. Earlier: Gallardo's 2023 coal-ash interpretation (per Live Science) and the Desch & Jackson critique."
+        },
+        {
+          "heading": "Would make it more convincing",
+          "text": "An independent lab measuring the same spherules, plus spherules from a background site away from IM1."
+        },
+        {
+          "heading": "Would prove it wrong",
+          "text": "Background spherules show the same strontium anomalies, or the anomaly turns out to be measurement interference."
+        }
+      ],
+      "follow": [
+        {
+          "name": "Abraham Loeb",
+          "role": "Co-author, Galileo Project"
+        },
+        {
+          "name": "Steven Desch",
+          "role": "Critic quoted by Live Science"
+        }
+      ],
+      "todo": "",
+      "rule_label": "Trigger",
+      "rule_text": "An independent isotope measurement or a published background-site comparison.",
+      "needs_owner": false,
+      "compare_text": "Desch & Jackson critique of the IM1 spherule claims.",
+      "compare_link": {
+        "label": "arXiv:2311.07699 ↗",
+        "url": "https://arxiv.org/abs/2311.07699"
+      },
+      "primary_link": {
+        "label": "arXiv: IM1 spherule strontium isotopes ↗",
+        "url": "https://arxiv.org/abs/2612.19344"
+      }
+    },
+    {
+      "id": "iittwins",
+      "nav": "IIT TWINS",
+      "label": "WATCH",
+      "label_detail": "",
+      "meta": "CONSCIOUSNESS SCIENCE · ARXIV PREPRINT (Q-BIO.NC) · DEC 16",
+      "claim": "Under current integrated information theory only noisy systems can be integrated, so published deterministic feedforward twins no longer work as examples, and exact noisy twins carry a provable size cost.",
+      "people": "José R. Portillo and Fernando Soler-Toscano (affiliations not in source)",
+      "links": [
+        {
+          "label": "arXiv:2612.26452 ↗",
+          "url": "https://arxiv.org/abs/2612.26452"
+        },
+        {
+          "label": "Lean 4 proofs (Zenodo) ↗",
+          "url": "https://doi.org/10.5281/zenodo.25288428"
+        }
+      ],
+      "stage": 1,
+      "stage_headline": "Stage 1 of 5: an idea, not yet tested.",
+      "stage_note": "Formal, machine-checked theory with no empirical data.",
+      "impact_heading": "IF TRUE, HOW BIG A DEAL?",
+      "impact": "LOW",
+      "impact_text": "Low to medium: it refines the central 'unfolding argument' objection to IIT but makes no empirical prediction.",
+      "details": [
+        {
+          "heading": "What the work shows",
+          "text": "Proves when a noisy system has an exact feedforward twin and the twin's minimum size. For some systems every twin needs at least log₂(1/ε)+1 units, where ε is the probability of leaving the noiseless cycle; the cost is large only for nearly deterministic systems."
+        },
+        {
+          "heading": "Still unknown",
+          "text": "How IIT proponents and unfolding-argument authors respond."
+        }
+      ],
+      "follow": [
+        {
+          "name": "José R. Portillo",
+          "role": "Co-author"
+        },
+        {
+          "name": "Fernando Soler-Toscano",
+          "role": "Co-author"
+        }
+      ],
+      "todo": "",
+      "rule_label": "Trigger",
+      "rule_text": "A response from IIT proponents or unfolding-argument authors.",
+      "needs_owner": false,
+      "compare_text": "",
+      "compare_link": {
+        "label": "",
+        "url": ""
+      },
+      "primary_link": {
+        "label": "arXiv: Feedforward twins under noisy IIT ↗",
+        "url": "https://arxiv.org/abs/2612.26452"
+      }
+    },
+    {
+      "id": "melchiorri",
+      "nav": "SN HUBBLE",
+      "label": "PENDING",
+      "label_detail": "TITLE ONLY",
+      "meta": "COSMOLOGY · ARXIV PREPRINT · DEC 12–18",
+      "claim": "A Handful of Supernovae Cannot Close the Hubble Tension.",
+      "people": "Melchiorri (affiliation not in source)",
+      "links": [
+        {
+          "label": "arXiv:2612.25044 ↗",
+          "url": "https://arxiv.org/abs/2612.25044"
+        }
+      ],
+      "stage": 0,
+      "stage_headline": "Not rated yet: we only saw the title.",
+      "stage_note": "The arXiv page could not be opened this week; headline results not yet seen. Potential BENCHMARK.",
+      "impact_heading": "WHY IT MATTERS",
+      "impact": "",
+      "impact_text": "May constrain claims that lean on the Hubble tension.",
+      "details": [
+        {
+          "heading": "Still unknown",
+          "text": "Headline results not yet seen."
+        }
+      ],
+      "follow": [],
+      "todo": "",
+      "rule_label": "",
+      "rule_text": "",
+      "needs_owner": false,
+      "compare_text": "",
+      "compare_link": {
+        "label": "",
+        "url": ""
+      },
+      "primary_link": {
+        "label": "arXiv: A Handful of Supernovae Cannot Close the Hubble Tension ↗",
+        "url": "https://arxiv.org/abs/2612.25044"
+      }
+    },
+    {
+      "id": "weyl",
+      "nav": "WEYL",
+      "label": "PENDING",
+      "label_detail": "LISTING ONLY",
+      "meta": "MODIFIED GRAVITY · ARXIV PREPRINT · DEC 12–18",
+      "claim": "A measurement of the Weyl potential is reported, per the listing, as consistent with ΛCDM.",
+      "people": "Grimm, Harscouet & Alonso (affiliations not in source)",
+      "links": [
+        {
+          "label": "arXiv:2612.26464 ↗",
+          "url": "https://arxiv.org/abs/2612.26464"
+        }
+      ],
+      "stage": 0,
+      "stage_headline": "Not rated yet: we only saw the listing.",
+      "stage_note": "Not opened. A likely modified-gravity BENCHMARK once read.",
+      "impact_heading": "WHY IT MATTERS",
+      "impact": "",
+      "impact_text": "Modified-gravity claims would need to be consistent with it.",
+      "details": [
+        {
+          "heading": "Still unknown",
+          "text": "Numbers and methods not yet seen."
+        }
+      ],
+      "follow": [],
+      "todo": "",
+      "rule_label": "",
+      "rule_text": "",
+      "needs_owner": false,
+      "compare_text": "",
+      "compare_link": {
+        "label": "",
+        "url": ""
+      },
+      "primary_link": {
+        "label": "arXiv: Weyl-potential measurement ↗",
+        "url": "https://arxiv.org/abs/2612.26464"
+      }
+    },
+    {
+      "id": "scharnhorst",
+      "nav": "SCHARNHORST",
+      "label": "PENDING",
+      "label_detail": "TITLE ONLY",
+      "meta": "VACUUM PHYSICS · ARXIV PREPRINT · DEC 12–18",
+      "claim": "The Scharnhorst effect is analysed beyond perfect reflectors.",
+      "people": "Bennett (affiliation not in source)",
+      "links": [
+        {
+          "label": "arXiv:2612.24528 ↗",
+          "url": "https://arxiv.org/abs/2612.24528"
+        }
+      ],
+      "stage": 0,
+      "stage_headline": "Not rated yet: we only saw the title.",
+      "stage_note": "Mainstream vacuum-QED theory; page not opened.",
+      "impact_heading": "WHY IT MATTERS",
+      "impact": "",
+      "impact_text": "Relevant to 'faster than c' claims about the vacuum.",
+      "details": [
+        {
+          "heading": "Still unknown",
+          "text": "Results not yet seen."
+        }
+      ],
+      "follow": [],
+      "todo": "",
+      "rule_label": "",
+      "rule_text": "",
+      "needs_owner": false,
+      "compare_text": "",
+      "compare_link": {
+        "label": "",
+        "url": ""
+      },
+      "primary_link": {
+        "label": "arXiv: Scharnhorst effect beyond perfect reflectors ↗",
+        "url": "https://arxiv.org/abs/2612.24528"
+      }
+    },
+    {
+      "id": "jsetitles",
+      "nav": "JSE TITLES",
+      "label": "PENDING",
+      "label_detail": "TITLE ONLY",
+      "meta": "PSI · PEER-REVIEWED, JSE 40(4) · DEC 17",
+      "claim": "Two comments on Dullin's (2024) poltergeist phenomenology and a terminal-lucidity paper appeared without abstracts we could see.",
+      "people": "Solfvin & Williams (one comment; affiliations not in source); other authors not in source",
+      "links": [],
+      "stage": 0,
+      "stage_headline": "Not rated yet: we only saw the titles.",
+      "stage_note": "No abstracts seen for the poltergeist comments or 'On the Banks of the River Styx'.",
+      "impact_heading": "WHY IT MATTERS",
+      "impact": "",
+      "impact_text": "The poltergeist comments may be critiques; unknown until read.",
+      "details": [
+        {
+          "heading": "Still unknown",
+          "text": "Content and conclusions of all three items."
+        }
+      ],
+      "follow": [],
+      "todo": "",
+      "rule_label": "",
+      "rule_text": "",
+      "needs_owner": false,
+      "compare_text": "",
+      "compare_link": {
+        "label": "",
+        "url": ""
+      },
+      "primary_link": {
+        "label": "",
+        "url": ""
+      }
+    },
+    {
+      "id": "pubbias",
+      "nav": "PUB BIAS",
+      "label": "CRITIQUE",
+      "label_detail": "",
+      "meta": "PSI META-SCIENCE · JSE COMMENT AND REPLY · DEC 17",
+      "claim": "Commenters argue that psi's high null-result rate reflects low statistical power, not an absence of publication bias.",
+      "people": "Comment: Bierman, Spottiswoode, Bancel & Bartoš (affiliations not in source). Reply: Lance Storm (School of Psychology, University of Adelaide) and Tressoldi (affiliation not in source)",
+      "links": [
+        {
+          "label": "Comment ↗",
+          "url": "https://journalofscientificexploration.org/index.php/jse/article/view/4139"
+        },
+        {
+          "label": "Reply ↗",
+          "url": "https://journalofscientificexploration.org/index.php/jse/article/view/4137"
+        },
+        {
+          "label": "Spottiswoode ResearchGate ↗",
+          "url": "https://www.researchgate.net/profile/James-Spottiswoode-2"
+        }
+      ],
+      "stage": 0,
+      "stage_headline": "A methods dispute, not new data.",
+      "stage_note": "The comment page could not be opened; authors confirmed via a ResearchGate preprint listing (Aug 2026).",
+      "impact_heading": "WHY IT MATTERS",
+      "impact": "",
+      "impact_text": "It affects how much weight any psi meta-analysis can carry.",
+      "details": [
+        {
+          "heading": "What they say",
+          "text": "Tressoldi & Storm (2026) called publication bias in psi a 'myth' because psi has higher null rates than mainstream psychology. The comment argues low power alone produces high null rates and that the fields' power was not shown to be comparable."
+        },
+        {
+          "heading": "The reply",
+          "text": "Preregistered studies have similar expected power; the commenters applied bias tests inconsistently; there is no agreed bias-detection method when studies vary a lot."
+        },
+        {
+          "heading": "What would settle it",
+          "text": "A neutral reanalysis matching studies by power and using preregistered bias-correction methods such as RoBMA (Bartoš is a RoBMA developer)."
+        }
+      ],
+      "follow": [
+        {
+          "name": "František Bartoš",
+          "role": "RoBMA developer, commenter"
+        },
+        {
+          "name": "Dick Bierman",
+          "role": "Commenter"
+        },
+        {
+          "name": "Lance Storm",
+          "role": "Replying author"
+        }
+      ],
+      "todo": "Read both pieces (about 10 pages). Consider scoping a small grant for an adversarial reanalysis with both camps agreeing the plan in advance.",
+      "rule_label": "",
+      "rule_text": "",
+      "needs_owner": false,
+      "compare_text": "",
+      "compare_link": {
+        "label": "",
+        "url": ""
+      },
+      "primary_link": {
+        "label": "JSE: Reply on publication bias in psi ↗",
+        "url": "https://journalofscientificexploration.org/index.php/jse/article/view/4137"
+      }
+    },
+    {
+      "id": "mondwhite",
+      "nav": "MOND PAPER",
+      "label": "CONTEXT",
+      "label_detail": "DO",
+      "meta": "MOND · ARXIV REVIEW + BLOG · DEC 9 / DEC 15",
+      "claim": "A 125-author white paper reviews the MOND research program.",
+      "people": "Lelli, Blanchet, Combes, McGaugh, Milgrom and others (affiliations not in source)",
+      "links": [
+        {
+          "label": "arXiv:2612.15663 ↗",
+          "url": "https://arxiv.org/abs/2612.15663"
+        },
+        {
+          "label": "McGaugh blog ↗",
+          "url": "https://tritonstation.com/2026/12/15/the-mond-white-paper-is-live/"
+        },
+        {
+          "label": "arXiv:2612.01848 ↗",
+          "url": "https://arxiv.org/abs/2612.01848"
+        }
+      ],
+      "stage": 0,
+      "stage_headline": "A review, not new data.",
+      "stage_note": "Submitted Dec 9, outside the window; McGaugh's Dec 15 blog post is in the window.",
+      "impact_heading": "WHY IT MATTERS",
+      "impact": "",
+      "impact_text": "The blog's comment thread points to an unresolved wide-binary dispute: Shepherd et al. (not opened) argue undetected triple systems produce the apparent MOND signal.",
+      "details": [
+        {
+          "heading": "Keep in mind",
+          "text": "The wide-binary question is live; the triple-star argument has not been checked by us."
+        }
+      ],
+      "follow": [
+        {
+          "name": "Stacy McGaugh",
+          "role": "Co-author, Triton Station blog"
+        }
+      ],
+      "todo": "Use the white paper's wide-binary section as reference reading for any wide-binary funding request.",
+      "rule_label": "",
+      "rule_text": "",
+      "needs_owner": true,
+      "compare_text": "Shepherd et al. on triple-star contamination of wide-binary tests (not opened).",
+      "compare_link": {
+        "label": "arXiv:2612.01848 ↗",
+        "url": "https://arxiv.org/abs/2612.01848"
+      },
+      "primary_link": {
+        "label": "arXiv: MOND white paper ↗",
+        "url": "https://arxiv.org/abs/2612.15663"
+      }
+    }
+  ],
+  "left_out": "Left out: mainstream papers outside the remit (Casimir, QCD, Lamb shift, dark energy, neutrino hierarchy, gravity theory, heavy-ion comment), the lone physics.gen-ph MHD paper, an unopened quant-ph electron-model paper, uncontrolled JSE reviews and qualitative analyses, JSE notices, NASA Artemis volumes and five off-topic Retraction Watch items.",
+  "searched_note": "Searched arXiv listings, JSE 40(4), Galileo Project, NASA NTRS, Retraction Watch and PsyArXiv (0 hits); PubPeer, Journal of Parapsychology, PLOS ONE, Royal Society Open Science, Bial and Templeton were not checked, and page fetches ran out before several arXiv pages could be opened. Nothing new turned up for LENR, UAP sensor data, SETI/Breakthrough Listen, zero-point physics beyond mainstream theory, or physics.gen-ph.",
+  "start": "2026-12-12",
+  "end": "2026-12-18",
+  "generated": "2026-12-18",
+  "generated_at": "2026-12-18T18:16:51+00:00"
+}
