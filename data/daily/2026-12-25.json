@@ -1,0 +1,702 @@
+{
+  "date": "2026-12-25",
+  "headline": "Trump will sign AI chip export bill as China threatens countermeasures",
+  "bottomLine": "Trump said he will sign the unanimously passed AI chip export bill and China threatened retaliation, while OpenAI's Altman asked for a federal AI agency. Tesla delivered its first Cybercab to a private buyer and the US-China truce now runs to July 2027.",
+  "portfolio": [
+    {
+      "company": "Erebor Bank",
+      "title": "Erebor lends $40M to Foundry Robotics; ClashReport says assets top $10B",
+      "brief": "Erebor provided $40M of debt financing for Foundry Robotics' autonomous factory, and Foundry plans to double its workforce. ClashReport separately says Erebor passed $10B in assets in 10 months.",
+      "impact": "Credit to hardware builders gives Erebor an interest-earning loan book beyond deposits, the base its profitability case needs. The $10B figure is one outlet's claim.",
+      "action": "Ask Erebor's CEO for the Foundry loan's terms and its 2027 loan-book target, to judge profitability and raise timing, before the first January partner call.",
+      "sectorId": "money",
+      "confidence": "confirmed",
+      "itemIds": [
+        "n6",
+        "n41",
+        "n186",
+        "n188"
+      ],
+      "sources": [
+        {
+          "id": "n6",
+          "name": "FinSMEs",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTlJxWVBWMTBTSlRpRml4M05CYUpnVEFhZTFiVG11SnNEUkNDMno3cjU5cmpna29SZUNqX0dOODhkZXpyVjJPSzJZVWNWZXdLZHIwT1djNXNObmNYZVdqRjhQamNhWk9uWUEwWkFnVVJxVHdzNzBWcVZzNGpEd01nOGVOdlRiN2hpdmRKMzhXNzVNR2xUVXlfMFM4cUdGRlIxb0RF?oc=5",
+          "publishedAt": "2026-12-24T15:00:39.000Z",
+          "title": "Foundry Robotics Receives $40M in Debt Financing from Erebor Bank"
+        },
+        {
+          "id": "n41",
+          "name": "The Business Journals",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb3QwOGhIYmo2cHpxNWhZTWtOcVZTeldGZUp3QkFuZGQyYTBDUXo2ZDVTR2JXMVVEN2F2akh0Wm5QNGNIUWgxWW5XTWc1RDc2aFB4NDhCMU9SeF9sVmlyTUt3ZlRfTmlZN3hHVTItaGVoRUw2bnlUZjdBb2R5MGxGdWt4WTl6R0xhN2h6TFptXzNBODFtQ1lfMnRhQVZvYnJjRnNpaERMOA?oc=5",
+          "publishedAt": "2026-12-23T21:28:00.000Z",
+          "title": "Foundry Robotics plans to double workforce after $40 million financing from Palmer Luckey's bank"
+        },
+        {
+          "id": "n186",
+          "name": "ClashReport",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTzNhaFltaTVWTXVOWG84Z3RKR3RSOHJDX25KSUNqWWsxOXF5aVk3VHJkV19hZGVTM0UzZmUwT2tzYzhOQjFheDZnd2ppRkRzdVVEaTNaVWozOUF6ZnRQc1BkYWEtd1RDaFI3OGNLYnNDZXpXb3g1RVg2Q3otT1BMQnB5Y1F1bVA4T3lqY25TTXpYSDFCLThULTBvOHozdV9lMklEdkZndFZQQTlESFduRWotdTV1ZXc4dDlB?oc=5",
+          "publishedAt": "2026-12-22T18:35:00.000Z",
+          "title": "Palmer Luckey’s Erebor Bank Tops $10 Billion in Assets in 10 Months"
+        },
+        {
+          "id": "n188",
+          "name": "New York Post",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcFJyTUR3c1BlNlFoUE9mbGZmaVE0Ul96YWxiZG5mTEZ2ajlkcDdkUHF0YUtVWjg2U2VMdjJQbzlPakVHaDB0Wmt1aTBEMHZFVXdjMTdvNl9PZjNPTkNSd2duWDM5VzhXSlFfT0FRcEk5aDRVT1NRN0VVWC1oWnZ1MnE4eGl1d1NxRUY0X0NwWjYtRUQxQWlXRUI1bFhmVkpCVFQwWWVkWEJGYlJKTFlLa3hEQ1g1LThWY3hmUlN3RjVhQ2tMNk5hVkRtNnVJRXpvekpUc3h3TTV5b3NIQWpCODVsMjdhZFdHMlE?oc=5",
+          "publishedAt": "2026-12-22T11:00:00.000Z",
+          "title": "How Erebor is changing banking — funding Silicon Valley’s hottest companies to build robots, factories and more"
+        }
+      ]
+    },
+    {
+      "company": "SpaceX (prev. xAI)",
+      "title": "SpaceX catches Super Heavy V3 booster; reportedly nears $250B Nvidia chip deal",
+      "brief": "SpaceX caught its first Version 3 Super Heavy on Flight 16, which NASASpaceflight calls the first fully recoverable orbital rocket. TradingView reports SpaceX and Nvidia are nearing a $250B chip deal (unconfirmed).",
+      "impact": "Full reuse is a cost lead no rival has, and a deal that size would tie SpaceX's AI ambitions to Nvidia supply. Only the catch is confirmed; the chip deal is a report.",
+      "action": "Ask SpaceX investor relations whether the Nvidia chip deal is signed and what spending it commits SpaceX to, before the first January partner call.",
+      "sectorId": "space",
+      "confidence": "confirmed",
+      "itemIds": [
+        "n418",
+        "n198",
+        "n505"
+      ],
+      "sources": [
+        {
+          "id": "n418",
+          "name": "NASASpaceflight",
+          "url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+          "publishedAt": "2026-12-23T22:36:15.000Z",
+          "title": "Humanity now has its first Fully Recoverable Rocket"
+        },
+        {
+          "id": "n198",
+          "name": "Spaceflight Now",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV3FZd0Zxa01BME9GNEdBR0dhcHVYRDhjbUk4YmlDcTdvb2VKWThFcXJWZ2ZzMDAtdjNCWExWY2NyNWswTDljaVRvdnNIM1RZaURFYmdXcW9tUzktaE1EU0huSVlfTjFHZElQREZjbEVYUlhrd0ZLQmluUHZab2lOLXV0c0wtWWRPZnpTS25xQXF3TDR4d0E1OVRIQnl4S1FqZUVZUlBCNS1CTmk3emxRUm40cw?oc=5",
+          "publishedAt": "2026-12-20T14:24:25.000Z",
+          "title": "SpaceX catches first Version 3 Super Heavy booster on Starship Flight 16"
+        },
+        {
+          "id": "n505",
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVGhqNm52WGJYN19keThUVHpsLU1QdW5JdWRLdmZrS2JLNkNHRWxyZ09sMW52aTZ6VVJUSUp3S0xKbzFXWGROWDNMcHBncXNOWnoyb2FiWGJGZGl3UnRhU05EWkppTzgtRkhKcXRraFRfNmpxYTFjd0FyQ2czaGx6MFRjY0c2d0s3V0R6cndfYXlBRFNxQlZOWURCcy1nNW9SMUZqd2R3RG5CTjJxY1h1OGJzZFFQMm9SbE10RG9zTnJSS0s4ZkplZHN3X1VDekZGN01iSFBrYjFFRklFT3RDRg?oc=5",
+          "publishedAt": "2026-12-23T12:47:19.000Z",
+          "title": "Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gain Premarket"
+        }
+      ]
+    },
+    {
+      "company": "SpaceX (prev. xAI)",
+      "title": "SpaceX admits Starlink limits in Ukraine; lawsuit alleges overwork death",
+      "brief": "SpaceX said it limited Starlink speeds in Ukraine over drone use; Ukrainian officials say this hampered drone interception. A lawsuit alleges an employee died after pressure to work 80-hour weeks.",
+      "impact": "A company that rations its network in a war invites government pressure over who controls critical infrastructure, and the lawsuit adds a governance flag. Both are headline risks for SPCX holders.",
+      "action": "Ask SpaceX IR whether Starlink terms with Kyiv are being renegotiated and what it will say on the lawsuit, ahead of the January partner call.",
+      "sectorId": "space",
+      "confidence": "confirmed",
+      "itemIds": [
+        "n40",
+        "n56",
+        "n500"
+      ],
+      "sources": [
+        {
+          "id": "n40",
+          "name": "Defense News",
+          "url": "https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/",
+          "publishedAt": "2026-12-23T19:12:10.000Z",
+          "title": "SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use"
+        },
+        {
+          "id": "n56",
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5VVBhT21nN2paU2lsNHQ5QV9MN3UxVENLaGhzbERObUs2R3JGR21RaHlCbktTMG1VenBRbUZ0ZHlPZjlJZ19MT2NCOWpaTWV1UzNyUVpsZVNKTzg?oc=5",
+          "publishedAt": "2026-12-24T12:52:12.000Z",
+          "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare"
+        },
+        {
+          "id": "n500",
+          "name": "NBC News",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX0xOMFZ5ZW1jWFlfUXR0SEN6UXYtY1VCdTgwcGlVT3M5aWlNRlgxdk43Sk5HLVFqckpjbHlJa0M2c1dqWllkcUQwUWk3dVp5U204WHJQekFySTl2NkV6YjdqRlJJVFl3a2JkZ05Da3ZnSkVlXzVZUUFtNmVoODh3ck01LUJoVFRnbU5jWDc3bGJTQzhkUU93bURXbjE4U2JETkZYTVRyaEtCSFlyVnlDc3I0UzluOVpIX0E?oc=5",
+          "publishedAt": "2026-12-23T19:47:51.000Z",
+          "title": "SpaceX employee died after being pressured to work 80 hours a week and denied medical leave, lawsuit says"
+        }
+      ]
+    },
+    {
+      "company": "Anduril",
+      "title": "Anduril reportedly seeks funding at $105B–$120B; pre-IPO perpetual implies $137B",
+      "brief": "Business Insider reports Anduril is seeking funding at a $105B–$120B valuation. A pre-IPO perpetual on Liquid opened at a $137B implied valuation, and work has begun on its Arsenal-2 factory in Baltimore County.",
+      "impact": "The perpetual is a thin, unofficial price, but it signals the market values Anduril above the round's reported range, which favors raising sooner. Arsenal-2 shows capacity growing.",
+      "action": "Ask Anduril's CFO whether the reported round is live, whether insiders can participate before pricing, and how it views the $137B perpetual, before the first January partner call.",
+      "sectorId": "defense",
+      "confidence": "single-source",
+      "itemIds": [
+        "n450",
+        "n455",
+        "n449"
+      ],
+      "sources": [
+        {
+          "id": "n450",
+          "name": "Orange County Business Journal",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55QVZYanhmOFhweFZ5SHFrUGl2NV9CSDNvVkl6VDFZZzJIREZYeEZ3YmdiVkpiNE1FSy1RZ3gyeE82cTJlQjZIZVBuYXJZT1ZTaHp4c1B3VQ?oc=5",
+          "publishedAt": "2026-12-21T18:49:20.000Z",
+          "title": "Anduril Aims for $105B+ Valuation: Business Insider"
+        },
+        {
+          "id": "n455",
+          "name": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjaVZPVXdyZVh4VUtJTlJfNm1pem04SjNuUTNoYzBKemE3RWlQa0MyNG40Y0VYLVJidWxES0tTRnpyckJpOWs0ekZIZFg4X0xXV0VGNWNVbnBia3V3OUNyUE1pTHBEamVfbFgzVlNNTnpod3Q3OTFnUFE0R2Q?oc=5",
+          "publishedAt": "2026-12-23T17:34:15.000Z",
+          "title": "Anduril pre-IPO perpetual opens at $137 billion implied valuation on Liquid"
+        },
+        {
+          "id": "n449",
+          "name": "WYPR",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOelcxcEdYdmsweDNISVA0c0h3dlVCbUZvWWd4TWFSSlhRMkZpblVDUTdZek43elNPOGE4VXIwVXowQXBCbWhXWmVOd0tzSmZ1Mjl4c0MyTzNYNG1keGp5VHI3ZGE5N2ZBSV9WVmNKUmd0Mzg1dklySGd4azEtOFlHQjM3cmlDLU9Zd0E0RHlDbFhnR3dQc0JkTkdR?oc=5",
+          "publishedAt": "2026-12-22T17:46:00.000Z",
+          "title": "Anduril starts work on Arsenal-2 in Baltimore County"
+        }
+      ]
+    },
+    {
+      "company": "MetaKeep / Supercritical (RZLV)",
+      "title": "Rezolve Ai says it targets positive adjusted EBITDA by June 2027",
+      "brief": "Rezolve Ai (RZLV) says it targets positive adjusted EBITDA by June 2027 and $60M in cost savings, both company claims. The stock is heading for its best month since June 2025 while analysts have trimmed revenue views.",
+      "impact": "The rally rests on a company pledge while analysts cut revenue forecasts, so the move is sentiment, not proof. It still gives M31 more room to decide on its stake.",
+      "action": "Ask MetaKeep for a date on the pending RZLV certificate reissue so partners can decide on the stake, and ask Rezolve what backs the June 2027 target, before the January call.",
+      "sectorId": "web3",
+      "confidence": "company-claim",
+      "itemIds": [
+        "n108",
+        "n109",
+        "n464",
+        "n465"
+      ],
+      "sources": [
+        {
+          "id": "n108",
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWk51MTJYVW1EY2hTaVpTZDFDOG1fWWFUVHhfTFdBT0taMEJycWwybFc0b01uanRJSWpYVXQ1b2N0R28xazQtZUpyYnU0UllSTVhtZVdsZlFVVGt4bDM3Y2FRYWVudkkxa0hrbm1KZXhQSDVzM1luU3ZFb2lBQXJ3bEpWRU15akdrVFh2WUZqN1VUYlk4V3VKM2VlUDVyWkhvQ05GUlpYdExKUlFnWWx3WlkzMy1RcU5vWGNCM3ZwV0M?oc=5",
+          "publishedAt": "2026-12-19T17:34:00.000Z",
+          "title": "Rezolve Ai (RZLV) Targets Positive Adjusted EBITDA by June 2027"
+        },
+        {
+          "id": "n109",
+          "name": "Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUGRjSFpNT1B4NXFNNVlkRFJfN3FhXzJxQjRzQVNFQUpPUTZMLWtNNUE3SkVRYndqSHd6b0U1UXgtaFVDbXUybXpwXzFaYktXOFgxWmZ3YkZFVHVKX3BQcUFQTDVDT043ajNLcDI3U1JWREtSd3luV2tjTlNIbkNLamd6ZXJMVzgyX2I2a2NvVE5ueEVCaFNjZEFFOUpkQVpQQkg1Z1FKa20zMDdZSXNhT3BhajRkZ05IdUgwN2tIYk56T3p0UFFwejh4NGJOaDhNc1Y3WkVqUG5DeEZFNTR2dmlSd3N1emdPSEVz?oc=5",
+          "publishedAt": "2026-12-21T06:13:00.000Z",
+          "title": "RZLV Stock Heads For Best Month Since June 2025: Retail Cheers Rezolve Ai’s 2027 Profit Plan"
+        },
+        {
+          "id": "n464",
+          "name": "StreetInsider",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYkN1S2ZHNVJyeHVDcGVzNHBIa2pEdEdOVXZ3R1drUnVIbE5weHh6Y2xIQTdnWXhQRHJNdHVyV1M1V1NaOUgtQmRkOGtieDNaczlHVkIwbFVabmltMUVycnlwZVhyOFZCM3BXQ2FPMTdGS3o4QVZjTmRLaFB0Ylg0SEQ4bVVtbUV5eFdjV1FneFFjeG9CVHJOblgxa1lVS2FYa1BDNVhScU9rWXhxcGNvTGJMT1FkcVd6bVd0RDctYk5nUQ?oc=5",
+          "publishedAt": "2026-12-21T08:38:36.000Z",
+          "title": "Rezolve Ai outlines 2027 strategy with $60M cost savings target"
+        },
+        {
+          "id": "n465",
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOWVQblJRbXFESV9mVi1XVDlVa2xjSWJHVFNFWEtORWJFVkphOXE2QkZHNmdTN1laNW5Wd01SWGEyczVsTUtfdFJseWNHdFNoWjlTTldjb1ZycTE5MnFUQUR3bmx1UGFIYV92WFNNYl9qT2J2S0NyY29JU1oySmw5YTNzeVBucE1WTzFrUkt5bzQxU01zTFE?oc=5",
+          "publishedAt": "2026-12-24T19:12:02.000Z",
+          "title": "Rezolve AI (RZLV) Stock Fair Value Edges Lower As Analysts Trim Revenue Views"
+        }
+      ]
+    },
+    {
+      "company": "Perplexity",
+      "title": "Perplexity seeks appeal in its legal fight with Amazon",
+      "brief": "Perplexity is seeking an appeal in its dispute with Amazon, per MediaPost and Yahoo Finance. A JD Supra briefing separately covers the New York Times' trademark suit alleging hallucinated content.",
+      "impact": "Two live fronts, one with a major commerce platform and one with a major publisher, raise the cost of Perplexity's push into agents. Outcomes will set what AI agents may fetch and cite.",
+      "action": "Ask Perplexity's general counsel what is at stake in the Amazon appeal for its agent products and when it is heard, before mid-January.",
+      "sectorId": "ai",
+      "confidence": "single-source",
+      "itemIds": [
+        "n193",
+        "n194",
+        "n469"
+      ],
+      "sources": [
+        {
+          "id": "n193",
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRk9EejdQcGFMdVlfZmgwSllscUJFSWtub1h6ZzM4WFgtNkltSXVrTHNfWmxKeU9TS2RJdEVucHVkT1pfWkVIMVdWNnN2OFQwa1U3cEdHc0c4bEpidGh2MjZNZTA5ZTlWYzRHNnkxVHZmdTZqUDNUX0pDMlYtempFYXZBTTJiMjlkSnItSXFBRmhwb0phUFFuMUFwdll4MnM?oc=5",
+          "publishedAt": "2026-12-24T16:19:59.000Z",
+          "title": "Perplexity Seeks Appeal In Battle With Amazon"
+        },
+        {
+          "id": "n194",
+          "name": "MediaPost",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOODdKVWhUM2txREZFeDZFNURvSTlEeE9hbkdVeF9qc3F4ZlY0X3NlZkJ6Sk54RE4wRG5BcFhtT28xYkpoeEFhYzZ1Y3BJU2tTdnQzbmctTm8yd3R6MFNUQmRKei15Q1pZSGQ3V19GT2hNc3Znbkl5ZVdwRFpuZzdfY3FlckIwOWk4c3FGT3NyZWY1Wlg4cWdRZXdMZXhHLVRiblh4aUZNOA?oc=5",
+          "publishedAt": "2026-12-24T23:27:28.000Z",
+          "title": "Perplexity Seeks Appeal In Battle With Amazon 12/24/2026"
+        },
+        {
+          "id": "n469",
+          "name": "JD Supra",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORGFnLTZPVnVVaXdBeEZiRnZLMUY4UHpyNEo4VHAzbmdkR1pIWWl3SWU0cmhIamI5cTlFSlZ3RG02VWR6b2NkUmZFbGZ1LUdsRWVQeVJUUnVMYkNlZXRUcEppVlNNMThfZzZrbzB3SFI2cmFzQjU1MDlVazFPZzFGZkEzVHU1Zw?oc=5",
+          "publishedAt": "2026-12-23T18:13:38.000Z",
+          "title": "The Briefing: Trademark Infringement by Hallucination: Breaking Down NYT v Perplexity (Featured)"
+        }
+      ]
+    }
+  ],
+  "portfolioQuiet": "",
+  "thesis": [
+    {
+      "thesisId": "spiritual-warfare",
+      "verdict": "confirms",
+      "title": "China threatens 'chaos' if Trump signs AI chip export bill",
+      "brief": "China threatened 'resolute countermeasures' and global supply-chain 'chaos' if Trump signs the chip export bill, which Congress passed unanimously.",
+      "impact": "Unanimous passage plus a retaliation threat shows chips are being handled as a security contest, with shocks coming from state action, not markets. That is the call our essay makes.",
+      "confidence": "confirmed",
+      "itemIds": [
+        "n35",
+        "n267",
+        "n326"
+      ],
+      "sources": [
+        {
+          "id": "n35",
+          "name": "South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX0VkUUJIRUJVSThTOGl6XzlqOEs1bloyZTVIWGVOcnNERW5fZXdwNHZiT1hIRDhYSDZEQlg4aXFHVFMyRFBRZnJoSFMzblhRSWxaQ0RXYWZUV2hua3QzTjJWUmhweHVjUmQ5aFdRTl9yNFVfZnBabFljbHZIOWZPOVhRT1BBY2txbnFhWERGdE54eXV6UGtWckg0MUNxMTh3Si1nMkJ6WWNRc29JSVIzUF96VU92YXhTTFBQd1FCWDMxdXAybS0ydmFYU05sY1R6Vk1GX0tRRnPSAdgBQVVfeXFMTV9rcXNlNkltcWdyNS1TdVRGU0JQZWZrVEw1RVZydy0wc0VGV3RxVzh1UFNxUDlDT2sxbV9JdUF4eFZ0YTVCVEZLNnFtQy0wVW1Hdm9GUjlKTmpudEJ6VTFpMWdEeGRkRVU1MTZjSlFMV3RkQXdxcDlLQ2FrVUdvRnkta1dUOHhvbFRmNEdqYWNFc3JHa2MxUUEzNGpibDRtNWxCZTczdUdmeHF0dk05Z0JuRTFac1RoZ24tamsydDhYNlB0RUp4TWZDVzE4NzdUcHpfakxhRkZ6?oc=5",
+          "publishedAt": "2026-12-25T13:30:10.000Z",
+          "title": "China warns of global supply chain chaos if Trump implements chip export control bill"
+        },
+        {
+          "id": "n267",
+          "name": "The Independent",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMEJvOGUydlUzdm5FTGU5bllzTHV4cEo4RXhLWVF1b3FTQlJVdjlZOVo2Ulp1QzE0N09NaWJGT2lGSmV5LU5xaTlkMzJzUWhtRk96T3hPNFl6MmtGRTdIRmUtYm1XVXZSazhHZVNNd3Q5LXRDODdMdkNfaGIzV1R3UUpLSGVyZl9sbTV1NGh3VGE4cVFweWk2VWpDbXhuSDJzNThJdg?oc=5",
+          "publishedAt": "2026-12-25T13:30:00.000Z",
+          "title": "China threatens ‘resolute countermeasures’ and ‘chaos’ if Trump signs sweeping new US AI chip bill"
+        },
+        {
+          "id": "n326",
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44alk5MDBSbWNrU3JUYWtOeUM0M2FhWkZFQWZUMEp2THZaUVBzbGkyOC1Ra2EtMFRrYVFiQVF0S0RPUi1NZmJoQ2x0R1EzX0JpdHdJVFh6ZEdBd0U?oc=5",
+          "publishedAt": "2026-12-25T14:01:20.000Z",
+          "title": "China warns of global economic chaos over US chip law"
+        }
+      ]
+    },
+    {
+      "thesisId": "atomic-turn",
+      "verdict": "mixed",
+      "title": "NRC clears early filing for laser enrichment; NuScale outlook rests on one deal",
+      "brief": "The NRC granted LIS Technologies an exemption to file its environmental report early for US laser enrichment licensing. One analyst piece says NuScale's outlook hinges on a single power deal in 2027.",
+      "impact": "Regulators are smoothing the fuel supply chain the nuclear shift needs, but lone-deal dependence at a leading SMR firm shows demand is not yet broad. Progress is real; pace is the open question.",
+      "confidence": "single-source",
+      "itemIds": [
+        "n100",
+        "n101",
+        "n1013"
+      ],
+      "sources": [
+        {
+          "id": "n100",
+          "name": "Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1hVMWk0VG9ia0h3aWJDalJoMGdTZjZTUUlJNmo2cW53YndNdkFWQmZQczVyd3RvMFEzZDRUYVBmTVo5cHlvWU1MdVJQRk0tRG5xOTBjT1hzUjYxMTkwWmV2dnBvRlFvbDJ5NW5wclVkaFFmYUJFOTR1ZGc5M3Y4Skk3bWoxaUR3WVFNTi1Kc2FzZw?oc=5",
+          "publishedAt": "2026-12-24T13:59:00.000Z",
+          "title": "LIS Technologies Inc. Receives Exemption Grant from the U.S. Nuclear Regulatory Commission for Early Environmental Report Submission for Its U.S.-Origin Laser Enrichment Technology Licensing"
+        },
+        {
+          "id": "n101",
+          "name": "energynews.pro",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaXZwU3lBVlpMWE1VUm9JMWZMcGZ4MmpwZTEzeF83WUpqRURkLXBBdko2SkZOeThERGJVS2lxMnlfTzhPbHBnaFAzVVZNM3lIRGlLTEpnZ0tyTXE5dWp1X3RDR3hPZU9GVzN1VDJ5SU5fRy05Y19qQzg2VlVWUkJjakJqTTRtYkMzWlRaYmQtX3dRTmVqTmdhMnZzcURUUTUxMERF?oc=5",
+          "publishedAt": "2026-12-25T04:34:44.000Z",
+          "title": "NRC Grants LIS Technologies Licensing Exemption for Uranium Enrichment Project"
+        },
+        {
+          "id": "n1013",
+          "name": "Foreign Policy Journal",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMG50WExnUHdoaUlyclZDdUtrX2ZSeXdRWG9uSlR2UHhrbXRUclZEcTA0NC01eTJ6Q3FHVUpFbmNoajZ5V0pWSXFUN0hIUnZVYndOaHJxN0lpOVZ1WDNhYWJkcjJhM3h5ZDBocGtqQ1QzWGVOT2N5M21EMVBBREVWXzlrdEc3X1NSZ0xiendORmJITUxmVy1tQUtTWHoxWGtGa3dmWnF1REJrcjlDZjdlNGNyWUxRdWE2TzRDQUhIQlYzTjhNLUE?oc=5",
+          "publishedAt": "2026-12-25T16:39:00.000Z",
+          "title": "NuScale Power’s (NYSE: SMR) Last Real Chance Hinges On A Single Power Deal In 2027"
+        }
+      ]
+    },
+    {
+      "thesisId": "populist-1873",
+      "verdict": "mixed",
+      "title": "Anthropic hits a record near $2.1T while Bitcoin ends 2026 lower",
+      "brief": "Anthropic shares hit a record $160.86 on Christmas Eve, and Yahoo Finance puts its value near $2.1T. Decrypt says Bitcoin fell over 2026 on war, rising rates and AI-driven cryptography fears.",
+      "impact": "Record AI valuations fit our capex-boom call, but Bitcoin falling as rates rose cuts against the idea that savers rotate into it. In 2026, rates, not debasement, drove the price.",
+      "confidence": "confirmed",
+      "itemIds": [
+        "n368",
+        "n212",
+        "n344"
+      ],
+      "sources": [
+        {
+          "id": "n368",
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/frontier/markets/anthropic-shares-hit-record-160-86-in-christmas-eve-trading",
+          "publishedAt": "2026-12-24T15:48:21.000Z",
+          "title": "Anthropic Shares Hit Record $160.86 in Christmas Eve Trading"
+        },
+        {
+          "id": "n212",
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdHJTNWxxWGYyaF9CSXpwRHdibk1BUlhSZmFoZHpLZEFMb3FlNHMzc3ZvXy02VUQ2aXUzTUtDV0JDaDkyMTgwRnJUU2NibXl6VG9Ld2EwLWFlY1phQjV1MUJ2M3pwRnlSTVNPUndkWHpCNGtfSy1UWlZpUDl1MktKQ2dqcFRlZ2FBTk9EMjB4RkFkWUZaamc?oc=5",
+          "publishedAt": "2026-12-25T14:37:19.000Z",
+          "title": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It"
+        },
+        {
+          "id": "n344",
+          "name": "Decrypt",
+          "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+          "publishedAt": "2026-12-23T20:01:02.000Z",
+          "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors"
+        }
+      ]
+    }
+  ],
+  "regulation": [
+    {
+      "title": "Trump says he will sign AI chip export control bill despite reservations",
+      "brief": "Trump said he will sign the AI chip export control bill, which Congress passed unanimously, despite his reservations. The bill seeks curbs on chip sales to China.",
+      "impact": "Export limits become statute rather than executive discretion, raising compliance costs for chipmakers and AI labs and favoring compute outside the US–China supply chain.",
+      "next": "Presidential signature expected; China has threatened countermeasures",
+      "action": "Ask Super Protocol how the export bill affects its NVIDIA-based deployments abroad before term-sheet signing.",
+      "sectorId": "ai",
+      "confidence": "confirmed",
+      "topRank": 1,
+      "itemIds": [
+        "n16",
+        "n25",
+        "n36"
+      ],
+      "sources": [
+        {
+          "id": "n16",
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcDRqOElzaFlLNl8xUFdlUGxJZ0JLWm12Rk9QeVdlX1diREd0OVdxbjJMNXZCNHFvSUhJeXBIVHlUX1VUT2pnOXRxd1BEamwtSGM4OGo3UURDYUVwV1cwVEw1VzlrMWJxUW5IN01iYkx1Z2hhMktDWHhxNEU0dFlOQ1B0YmwzR2o2V01UZXBiVlRJd2NSbmRNSmhCdXZoRVY4dGZ0Rmx2V3E0cEljZ21jTDlBNA?oc=5",
+          "publishedAt": "2026-12-25T12:04:36.000Z",
+          "title": "Trump Says He Will Sign Chip Export Control Legislation"
+        },
+        {
+          "id": "n25",
+          "name": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUUpQVXR3SWVZYy1pM2pteGFjNkROWGNETGVFalEtTF9OYThRSmktemlhdEpLM1BZZndaRmNna2Q5TzV0R180S193M3ZfYmxoOGRkRnE3ZGE1VmttVzZlNG5GWmZNZnR4Wng0Slp3cGtDcUhKU1RZaFo1Q1RMRTY2czRsUGpodw?oc=5",
+          "publishedAt": "2026-12-24T23:34:00.000Z",
+          "title": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations"
+        },
+        {
+          "id": "n36",
+          "name": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbW1ET2FlQUhOS1dyTkhtVmdJOEZQdEtYaF9ITlRxVTRROEZ5ODVOa3pNZi1HbkR1X2RrOVMwdkNaVHpUZmRLR01SbmJSYVhIS0J4ajB3ZFZQb0MyMUEtMlNMekM4S0lkRVJaU2k3bl9ILVlGN05iQlJpQzMtMThTSWQxbkh0WXVlTElKQ0lXajVTUHAwdEVQX3NNdi1rd9IBowFBVV95cUxNa1FFT0RNcVp1cDU2QUhrZGxsd2JxMW9ldEtXeTVwT1oxOFpKVGZfNm9uVG45NjNvM0tfRlBvbVljN3dUWDJYTXl2Mm1kNi16VlljOXRvMVJyTDdQdWltWkpKcEV4OS1NbldfN3lfYV9abThGV1owRXdHcjIwOEJDM295NGF3emktYkZrUUdBYWJURS1PYjlqbWM5WnBfTWFJRTRR?oc=5",
+          "publishedAt": "2026-12-25T00:25:53.000Z",
+          "title": "Trump says he'll sign chip export control bill that Congress passed unanimously"
+        }
+      ],
+      "actionWho": "Super Protocol"
+    },
+    {
+      "title": "OpenAI's Altman calls for a new federal agency to oversee AI",
+      "brief": "Altman said on X that models are 'now smarter than people in some important ways' and that AI safety 'requires the attention of the federal government.' He proposed a new federal agency.",
+      "impact": "The category leader asking for a regulator is a bid for a licensing moat that would favor incumbents and burden open and decentralized AI builders in our portfolio.",
+      "next": "Proposal only; no bill or agency design announced",
+      "action": "Decide this week whether M31 writes a public view on a federal AI agency, and ask Aizel Network how licensing would affect its agent products.",
+      "sectorId": "ai",
+      "confidence": "confirmed",
+      "topRank": 2,
+      "itemIds": [
+        "n1",
+        "n24",
+        "n45",
+        "n67"
+      ],
+      "sources": [
+        {
+          "id": "n1",
+          "name": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMzZxODdjUVl5Nk9vWWktLUJkQ0RMUnE5aGIxREVSdGdYeF81TDdvekZjLXp1cTBBQzcxMFNBY2hEZEs4Q2Y5ZTMzd0d2MS1rS2w0aWJDYWNKSWR5SlVCNVBNdE9QcmFVbEJYTVZ5ZTBBVmw1T1RESGFZSk80bm9nY2tJN1RtY0VYZDNtSC1RUlhFLXUweklHUFJ1MG11TzIzcTJjanpn?oc=5",
+          "publishedAt": "2026-12-24T11:25:00.000Z",
+          "title": "OpenAI CEO Sam Altman calls for federal agency to oversee AI"
+        },
+        {
+          "id": "n24",
+          "name": "TechRadar",
+          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNeFhlRXZMSnFyN2JGWG5Sa2NzNmFhdHFXajJzUE1ZTExLN28tVlMzR2syanhsNXU5ZXlJNzFmWXYwdHZ2UTVoRGw0Ujl1c3Bha0t5UTBPZ3ZMd0FwWWRwbWZtZHh6ajZfVVFaOUkzZkNGSVVBLVlVRkc3WlJubFlGUVBBUlJiT0g4S0NOLWU5TFF1eWNoX2JFMFFTbWN1SnRKQTNja08zYkVwVUswb09zQUl6Z1dVbVhTclB4M0pETlV4M0gtSy1FVjduTXBJdDE1LURSMXkyOWhwNDlEVkRaOEN4d19FOGhlSVFHZWJwQUtxVlQ5VUNUcmRXejBBUnpqY2xwb2tPZlNJTl8xckVjdkdEWWsxcmZfcFdmM09WQmMyYUg3aXdPb1E5WlM?oc=5",
+          "publishedAt": "2026-12-24T19:05:00.000Z",
+          "title": "'This is an urgent moment for AI': OpenAI CEO Sam Altman says a new federal agency is needed to help regulate AI — claims security \"requires the attention of the federal government\""
+        },
+        {
+          "id": "n45",
+          "name": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oeGx6NklWdFhQWVVVSVdMRDVIY0dnZTFFMHZPeG5QdVpDNDVJQXYtRDdpRGs2QlgtUWpfUmlQRlRtWE9vcjB4em9zRlVScDNhVFpsQjJqMVY4aG1Obk5ZZGlXUVRGUHdIT2tTTGFiSWtMYTJFN3ZxcGJSRQ?oc=5",
+          "publishedAt": "2026-12-24T18:55:00.000Z",
+          "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight"
+        },
+        {
+          "id": "n67",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "publishedAt": "2026-12-23T22:19:38.000Z",
+          "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'"
+        }
+      ],
+      "actionWho": "Aizel Network"
+    },
+    {
+      "title": "Treasury sets state stablecoin rules; Stripe's Bridge gets trust bank approval",
+      "brief": "Treasury set principles for state stablecoin rules under the GENIUS Act; some state-approved issuers get up to 12 months' relief from the new approval requirement from Jan. 18. Stripe's Bridge won final trust-bank approval.",
+      "impact": "Regulated stablecoin rails now have a timeline, favoring chartered issuers such as Bridge over offshore ones and widening institutional on-ramps.",
+      "next": "Relief window opens Jan. 18 and runs up to 12 months",
+      "action": "Ask Erebor whether it plans to bank state-licensed stablecoin issuers or their reserves before the Jan. 18 relief window opens.",
+      "sectorId": "money",
+      "confidence": "confirmed",
+      "itemIds": [
+        "n39",
+        "n49",
+        "n151"
+      ],
+      "sources": [
+        {
+          "id": "n39",
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/converge/regulation/treasury-sets-rules-for-state-licensed-stablecoin-issuers",
+          "publishedAt": "2026-12-23T18:50:03.000Z",
+          "title": "Treasury Sets Rules for State-Licensed Stablecoin Issuers"
+        },
+        {
+          "id": "n49",
+          "name": "PYMNTS.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRGw5Wl9KYk5LLWhJTktmT2trU0RzR1RhOUVLWl9lN0lndzNEZVN4akt0RzM1OEFCSnc5cHhTTUVGVkNRZFpyWUE2LVUtc1c2NlY2S3RYczlYREJleVpyX2t6aFNmczRRUXh2V2hTVkhMZzRCU3ZFd2Q4OUZqTVNQVzZlMlZHd0pzNU5fRzljT2pMellHRFc4UHd5OS1MZFdEZEdTaE91MDVYVWoxTkdLV0taZFItUQ?oc=5",
+          "publishedAt": "2026-12-24T19:23:27.000Z",
+          "title": "Treasury Establishes Principles for State Stablecoin Rules Under GENIUS Act"
+        },
+        {
+          "id": "n151",
+          "name": "TOKENPOST",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yUWd1RmZLSnpyOVFWTUVKdGxsdlJPbWtNcWkySVdxTy1kMDlCTkJ1UEJRVXMwREliQ2lkVEUtQnAwR2VFTXAxVVlfdjM4bEl5dlppbzdFYWw2VkE?oc=5",
+          "publishedAt": "2026-12-24T14:10:44.000Z",
+          "title": "Stripe’s Bridge Receives Final Approval for National Trust Bank"
+        }
+      ],
+      "actionWho": "Erebor Bank"
+    },
+    {
+      "title": "Dutch court orders Meta to halt smart glasses sales over privacy",
+      "brief": "An interim Dutch court order bars sales of some Ray-Ban and Oakley Meta AI glasses, finding they could record bystanders without adequate warning. Meta says it will appeal.",
+      "impact": "A court blocking camera-equipped AI glasses over bystander privacy sets a template other EU courts may copy, and favors privacy-preserving designs over always-on capture.",
+      "next": "Meta appeal pending; interim order covers the Netherlands",
+      "action": "Ask Aizel Network whether its TEE KYC and privacy tooling can be pitched to wearable and agent makers facing EU privacy limits, before the January call.",
+      "sectorId": "ai",
+      "confidence": "confirmed",
+      "itemIds": [
+        "n2",
+        "n3",
+        "n10",
+        "n68"
+      ],
+      "sources": [
+        {
+          "id": "n2",
+          "name": "Taipei Times",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hNjNFbXRjQjg2Q0x5OG9mWWZZRTJ0WDBOa2k1YUxCWFZEb2d0RWcxd2JOUFAyTW1ZMk5YbFU1RUsxTDk2XzFEb0NVVEZSOGdUWi1lcHNHTUdUMFpKVDBZeURiak1NLW94TDhQUzZVci1LcU40SFE?oc=5",
+          "publishedAt": "2026-12-25T16:00:00.000Z",
+          "title": "Meta to appeal Dutch sales ban on smart glasses"
+        },
+        {
+          "id": "n3",
+          "name": "Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRjhBdDY1djkydFZybXZheUpVYWtUckt5Z3ZtM0F3SV8zNGxLV1ZuNE8zMG5EZXlhenVnQU9IVGNCRFlRcG1XM1E0Ym5wcUNfSHJ5VnNlb1hmQ0RrS1FkcjRBNEx0WnNpSHNaNnBKdWx3bkpfLVUyclplMHUtaFEzZEJmQWdLYXVSaHdj?oc=5",
+          "publishedAt": "2026-12-24T15:45:00.000Z",
+          "title": "Meta Smart Glasses Sales Banned In Netherlands Over Privacy Concerns"
+        },
+        {
+          "id": "n10",
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMUFTR2Njci1LOWZLMEp5eWRuOFpPR1JSTFhIOWJkWUhnbmxJNE1kWkJVdG9vek9UdElwaTNuSTFqdjdXR1UtTU5JbGZ6dE1HNC13R3dUdGlCMnU3QUFmZnc2ZmFWUklrZkZCcG9ibktlcEQ4YlpvRW1FMFR0dXlkVkNHcm9UeW1oY0xvMm9jTDNTakZaMGpqUTZTSWN1U0VMZTAySzctV0lzYmg2YUNBelJVX29HQdIBuwFBVV95cUxQUzFkdVBFUGRBUEVWTjBheFc4MGJMeHdLVXhkdE9wTXFrdW1nOENvdkxTcHJiSEhheVhoSDBiOWJERU1PYklrZUdZemVvdVpnLWNLY2JCbnVMazlLVm1vSkF3aGFWRTZ1MEl5bkNUakRvOWgzWUtxbnVDcDVBN1BQMmFCaDdsTi1zMUxadXdrWXRYNE5RX25Wdmdoc1VuMHJpdTE3TFZzWm16U1Y0NTN3WEVQQkhadmtLUE9V?oc=5",
+          "publishedAt": "2026-12-24T17:03:50.000Z",
+          "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears"
+        },
+        {
+          "id": "n68",
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/frontier/ai/dutch-court-bans-sales-of-certain-meta-ai-glasses",
+          "publishedAt": "2026-12-24T12:10:34.000Z",
+          "title": "Dutch Court Bans Sales of Certain Meta AI Glasses"
+        }
+      ],
+      "actionWho": "Aizel Network"
+    }
+  ],
+  "tech": [
+    {
+      "title": "Tesla delivers first Cybercab to a private buyer in Austin",
+      "brief": "Tesla delivered its first Cybercab to a private Austin buyer for $29,990, driving itself to him. Owners need an active subscription, and federal regulators are still reviewing how Tesla certified the vehicle.",
+      "impact": "A sub-$30K self-driving car with a paying owner turns autonomy into a consumer product and pressures robotaxi operators such as Uber and Lucid. The certification review is the swing risk for scaling.",
+      "sectorId": "robotics",
+      "confidence": "confirmed",
+      "topRank": 3,
+      "itemIds": [
+        "n5",
+        "n14",
+        "n34",
+        "n37",
+        "n47"
+      ],
+      "sources": [
+        {
+          "id": "n5",
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/frontier/technology/tesla-delivers-its-first-cybercab-to-a-private-buyer",
+          "publishedAt": "2026-12-23T23:49:29.000Z",
+          "title": "Tesla Delivers Its First Cybercab to a Private Buyer"
+        },
+        {
+          "id": "n14",
+          "name": "The Next Web",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRjBCaHBBQ1hsV1dIREZzOXB6ekJhbFJPWGxnNS0xS1RtVHNmbnB2VzUzWUsxWXlaSG1UX2FLMmRRU1VPTkM0T3NsQ0d3NUF3cjdIWkNZRTdCR1VIekxjdUVvVHpYU1J0QzdSY0JObWJJZ1drRVFGMFJPRGJCN0dUYnNPMjI5T1hjYlE0?oc=5",
+          "publishedAt": "2026-12-23T19:19:18.000Z",
+          "title": "Tesla Cybercab reaches its first private owner in Austin for $29,990"
+        },
+        {
+          "id": "n34",
+          "name": "The Supercar Blog",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeVRaMmxYNjN6RDZwTjdEbGRGVmhsZ2lwZnFUbl94Mm81RDRLeU9XVVdGdHg2ZkJqMDVDVEVHS2dCWDB6eU83cWh3VVdtemc5TER0YjJGamE4S2o5TjB1NjBQck5EN3pnMkoyN3hMU1lBRF81STFwTUFXcG83Wl9KQWRkSXk3cTZqWnVGc0p4VkVWYmVSMWdCVFJSdVItTjRkcXlEZ0xBMXFBYjZD?oc=5",
+          "publishedAt": "2026-12-25T03:38:36.000Z",
+          "title": "Tesla delivered first Cybercab to private owner, it drove itself to his home"
+        },
+        {
+          "id": "n37",
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGxqSXhIWUZ6eGJwRzgzY1JIUy1EQ1VzXzVLNmhGR08xYnFEM1QzRlM4bjcwaW8tNzJZM1l3a3phdVk1d2lpNmNtcHo0OWJVN040V2o1SS1fWDdQU1J5QWhCd0ZnSmQ4bkZfckE0ckFRWm9kMTdyZU5LaWZaNVpsa1lZZEl2Wlh4aEN6NEY2NjA4Um5Mdk0zOS1mMUYxMWJDS0oyVW8wYzVjc0tLS3hPcGkzb244b3ExOXU5Q19IWHBMUFV3N0tYeA?oc=5",
+          "publishedAt": "2026-12-23T18:11:14.000Z",
+          "title": "Tesla delivers first Cybercab to private customer amid US scrutiny"
+        },
+        {
+          "id": "n47",
+          "name": "Tesla Oracle",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVlNrLWNLMGdVSFVyeWJ3TnE2ZnF0M2JVYkpQRDFZdTBIQ0ZrLUJwR0dFZ1lBZ19rZVYxbkRid2dEakhRQ3U2aVJpckI4Q0RiZlROMGRydEFHc3NiZ1Q2NXpEM3RTZkNhMWlFMVF0dXc5ekwtRGlmSW10bWRBYXVQT2pMaUd3QW10TjJ2TDhKelA1c0hTVXM5WjlGSWlWWjh3VDFlNVdyN2tPNjc2RzZtb0dIOWFwYzgxQ01ucTJpdDBiRFNMQlU4YThUMG5tMkZoOXJtWHJXV2ZTOXEwdzVUem9yNGphb1VJNV9TUjZ6bGw?oc=5",
+          "publishedAt": "2026-12-24T19:11:20.000Z",
+          "title": "First Cybercab owner shares his experience in short vlogs (manual driving, software version, Tesla Reality View, frunk, more)"
+        }
+      ]
+    },
+    {
+      "title": "Coinbase loses over $80M to a deposit-processing bug; customer funds unaffected",
+      "brief": "An attacker exploited a bug in Coinbase's deposit processing and took more than $80M in USDC and cbBTC, per CoinDesk. Coinbase says customer funds were unaffected.",
+      "impact": "A top US exchange losing its own funds to a logic bug dents the 'safe institutional rails' story as states and banks license crypto, and favors custody and security vendors.",
+      "sectorId": "money",
+      "confidence": "single-source",
+      "itemIds": [
+        "n347",
+        "n1044"
+      ],
+      "sources": [
+        {
+          "id": "n347",
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+          "publishedAt": "2026-12-25T14:24:30.000Z",
+          "title": "Coinbase exploited for more than $80 million through deposit-processing bug"
+        },
+        {
+          "id": "n1044",
+          "name": "Coinpaper",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSDlGb3ZwLTIybE5GaEw5dlhBNHREaEhWUG1lWUhtVkhxRzdtMC1VaU5jcnVoTURlWngzNG9sY1ZkVmFWUndISFIyMWt6WlhxSElnREFzMk8tZ09rNnItN1kzbW80aGpBWFI0cWtsaWlvVTN6aW9lTi05by1aZWp5bVlUTXR6RzZSRmZTRVBRM0NLblZoeU1RYWwyMXZVUWtxd2RsYXpB?oc=5",
+          "publishedAt": "2026-12-25T15:58:35.000Z",
+          "title": "Coinbase Hit by Reported $80M Exploit Weeks Before Bitcoin Security Upgrade"
+        }
+      ]
+    }
+  ],
+  "deals": [],
+  "macro": [
+    {
+      "title": "US and China extend trade truce six months to July 10, 2027",
+      "brief": "The extension delays a January tariff deadline. A US official told Reuters the administration expects Chinese critical minerals to keep flowing; stocks rose on the news.",
+      "impact": "This is a tariff truce, not a tech truce: calm on critical minerals helps defense and energy hardware makers, while the chip bill keeps the real fight alive.",
+      "confidence": "confirmed",
+      "itemIds": [
+        "n4",
+        "n18",
+        "n26",
+        "n64"
+      ],
+      "sources": [
+        {
+          "id": "n4",
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/frontier/regulation/us-says-china-trade-truce-extended-to-july-10-2027",
+          "publishedAt": "2026-12-24T03:41:12.000Z",
+          "title": "US Says China Trade Truce Extended to July 10, 2027"
+        },
+        {
+          "id": "n18",
+          "name": "NPR",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sNU9QYTdpSU9GUzNlejZjdnBUTk5ETlRYakVWZHZRZjJWZXdyZ0w2ak1GeC05ai1vMF9MMVJSQTJ3NW9TUVlkU1JCbG5VMTRGLWVTaXZWWXBDNFBfLUplZy1ZZ0h1aWt4a0ZyWG1lWlpqdnE5UE1vcDh0NG9XQQ?oc=5",
+          "publishedAt": "2026-12-24T06:33:05.000Z",
+          "title": "U.S. and China agree to extend their trade truce for 6 months"
+        },
+        {
+          "id": "n26",
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+          "publishedAt": "2026-12-23T21:18:00.000Z",
+          "title": "US, China agree to extend trade truce for six months despite chip tensions"
+        },
+        {
+          "id": "n64",
+          "name": "The Mighty 790 KFGO",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZDVJOGVNb0VMQVZlbmoyaG95cWx3RUlrSWNRMXRUeW5FQjFXb2t5T1VsUUNjeHZNRVRDdUFPRnlhNmpnSHdjSW9rUHRiLTVTVG9IaTVkT3VLYXRvTkhrcXdKNU51WHFsZFlXc3FqZ3QyTUpOd0ZpdVV6cTl5RGxzcHdPMA?oc=5",
+          "publishedAt": "2026-12-24T13:37:32.000Z",
+          "title": "Stocks get Christmas boost from US-China trade truce, dollar firm"
+        }
+      ]
+    },
+    {
+      "title": "Two tankers hit mines near Hormuz, Iran says; US calls claim a lie",
+      "brief": "Iran's IRGC Navy says two tankers struck sea mines in the Strait of Hormuz; the US says Iran is lying. Bitcoin rose almost 5% above $50,000 after Trump ruled out near-term strikes on Iran.",
+      "impact": "The facts are disputed, but chokepoint risk is still live, which supports the case for nuclear and distributed power. Bitcoin's jump on de-escalation shows it still trades as a risk asset.",
+      "sectorId": "energy",
+      "confidence": "unconfirmed",
+      "itemIds": [
+        "n38",
+        "n105",
+        "n172"
+      ],
+      "sources": [
+        {
+          "id": "n38",
+          "name": "Sada Elbalad English",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mUll5M1gzdVg5VUE2MGRCSzNZMUpuNUlOYmZVSFlUOHFhcGtxT0xSSjFodmxGVEtBenNZZDcwdERmNXczNDFsNGg3OE9LRHRWTmJNSVpzR0dGSXduSTNiWHFhRjR4Mjg?oc=5",
+          "publishedAt": "2026-12-25T12:48:14.000Z",
+          "title": "2 Tankers Explode Near Strait of Hormuz"
+        },
+        {
+          "id": "n105",
+          "name": "The Defense Post",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOWRSZGpIWjdBR3lIbkg4alpucnJPUDRiaXByb1V3bnFoMXdFNHpjYjVaMGxUNXVnQzVIRHZKUGJfQll1c0NtcWlKU2x5RzAyUUR4NU5SZGw0cFoxZHltZWx6Y1J4WW11X3I5WlFwTGtXTXR3SnJsVjkzMXRQZm1Mdkl5X1lFb2FZcFVpRVdrTVlSWU40X1ZNeEI1ZHdaeHNRZDluNEhVOV9vTXF5?oc=5",
+          "publishedAt": "2026-12-25T13:07:02.000Z",
+          "title": "US Says Iran Is Lying About Tankers Hitting Mines in Strait of Hormuz"
+        },
+        {
+          "id": "n172",
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+          "publishedAt": "2026-12-25T06:12:21.000Z",
+          "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases"
+        }
+      ]
+    }
+  ],
+  "frontier": [],
+  "frontierQuiet": "No first-of-a-kind, peer-reviewed or replicated results in this week's pool; Starship's full-reuse milestone is covered under Portfolio.",
+  "meta": {
+    "generatedAt": "2026-12-25T17:56:45.731Z",
+    "date": "2026-12-25",
+    "edition": "daily",
+    "pass": false,
+    "weighted": 3.18,
+    "rounds": 3,
+    "round": 2,
+    "readMinutes": 7,
+    "poolSize": 400
+  }
+}
