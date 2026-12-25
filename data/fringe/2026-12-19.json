@@ -1,0 +1,527 @@
+{
+  "week_label": "Dec 19 – 25, 2026",
+  "status": "week in progress",
+  "coverage_warning": "",
+  "cards": [
+    {
+      "id": "quantumphi",
+      "nav": "QUANTUM PHI",
+      "label": "ACT",
+      "label_detail": "READ FIRST",
+      "meta": "CONSCIOUSNESS · ARXIV PREPRINT · DEC 22 (V2 DEC 23)",
+      "claim": "A classical network can integrate at most 2 bits of an IIT-based measurable quantity, whatever its size or wiring, and one quantum setup goes past that limit.",
+      "people": "Daniele Faccio (affiliation not in source)",
+      "links": [
+        {
+          "label": "arXiv:2612.37608 ↗",
+          "url": "https://arxiv.org/abs/2612.37608"
+        }
+      ],
+      "stage": 1,
+      "stage_headline": "Stage 1 of 5: an idea, not yet tested.",
+      "stage_note": "The abstract says two network setups preserved quantum information, but only one exceeded the classical limit. We could not tell whether these are lab experiments or simulations; if they are experiments, this rises to stage 2.",
+      "impact_heading": "IF TRUE, HOW BIG A DEAL?",
+      "impact": "MEDIUM",
+      "impact_text": "A clean classical-versus-quantum bound on integrated information would give quantum-consciousness claims something testable. It does not test consciousness itself.",
+      "details": [
+        {
+          "heading": "What the work shows",
+          "text": "A classical bound (one bit per site, 2 bits total) that does not depend on network size, plus one quantum example that beats it."
+        },
+        {
+          "heading": "Still unknown",
+          "text": "Whether there is real data, how much the bound depends on the exact definition, and how it relates to IIT's own Φ."
+        },
+        {
+          "heading": "Would make it more convincing",
+          "text": "An experimental demonstration with loophole analysis, as is done for Bell tests."
+        },
+        {
+          "heading": "Would prove it wrong",
+          "text": "A classical model with the same local resources that beats 2 bits."
+        }
+      ],
+      "follow": [
+        {
+          "name": "Daniele Faccio",
+          "role": "Author"
+        }
+      ],
+      "todo": "Read the full text this week, decide whether the setups are experimental, and prepare a one-paragraph note before press coverage turns it into \"quantum consciousness\".",
+      "rule_label": "Decide",
+      "rule_text": "If the setups are lab experiments, treat as stage 2 and consider outreach; if simulations only, file and move to WATCH.",
+      "needs_owner": true,
+      "compare_text": "Bell-inequality tests are the template for classical bounds. No consciousness benchmark applies.",
+      "compare_link": {
+        "label": "",
+        "url": ""
+      },
+      "primary_link": {
+        "label": "arXiv: IIT-based classical bound and quantum excess ↗",
+        "url": "https://arxiv.org/abs/2612.37608"
+      }
+    },
+    {
+      "id": "jspace",
+      "nav": "J-SPACE",
+      "label": "ACT",
+      "label_detail": "READ",
+      "meta": "CONSCIOUSNESS · ARXIV PREPRINT · DEC 23",
+      "claim": "A reportable-content subspace of large language models (the \"J-space\") lines up with human brain activity during story listening beyond other predictors, and more capable models match the brain better.",
+      "people": "Pierre Orhan, Laurent Bonnasse-Gahot, Lina Jeantin, Alexis Thual, Bertrand Thirion, Laurent Cohen, Lionel Naccache, Stanislas Dehaene (affiliations not in source)",
+      "links": [
+        {
+          "label": "arXiv:2612.38943 ↗",
+          "url": "https://arxiv.org/abs/2612.38943"
+        }
+      ],
+      "stage": 2,
+      "stage_headline": "Stage 2 of 5: uses data, but no comparison group.",
+      "stage_note": "Brain-scan data are compared with model features and rival predictors (sound, sight, words, grammar, meaning) across 24 models, but consciousness is never manipulated. A secondary index reports +2.9% average correlation (maximum 6.0%, in the precuneus).",
+      "impact_heading": "IF TRUE, HOW BIG A DEAL?",
+      "impact": "MEDIUM",
+      "impact_text": "A major Global Neuronal Workspace group is linking AI internals to the neural basis of consciousness; it is an influential framing.",
+      "details": [
+        {
+          "heading": "What the work shows",
+          "text": "A small extra correlation with brain activity that other predictors don't explain, increasing with model capability."
+        },
+        {
+          "heading": "Still unknown",
+          "text": "Whether \"reportable\" stands in for \"conscious\", and whether the result holds when attention or awareness is varied."
+        },
+        {
+          "heading": "Would make it more convincing",
+          "text": "Masking or inattention conditions where J-space correlation follows what people report seeing or hearing."
+        },
+        {
+          "heading": "Would prove it wrong",
+          "text": "The same correlation for content people can't report."
+        }
+      ],
+      "follow": [
+        {
+          "name": "Stanislas Dehaene",
+          "role": "Senior author"
+        },
+        {
+          "name": "Lionel Naccache",
+          "role": "Senior author"
+        }
+      ],
+      "todo": "Read the paper. Contact the authors only if a manipulation study is planned.",
+      "rule_label": "Decide",
+      "rule_text": "Reach out only if the group plans a masking or inattention study; otherwise no action.",
+      "needs_owner": true,
+      "compare_text": "The IIT-versus-GNW adversarial collaboration (Cogitate). URL not re-confirmed this week.",
+      "compare_link": {
+        "label": "",
+        "url": ""
+      },
+      "primary_link": {
+        "label": "arXiv: LLM J-space and brain activity during story listening ↗",
+        "url": "https://arxiv.org/abs/2612.38943"
+      }
+    },
+    {
+      "id": "mondefe",
+      "nav": "MOND EFE",
+      "label": "WATCH",
+      "label_detail": "",
+      "meta": "MOND · ARXIV PREPRINT · DEC 20",
+      "claim": "In some versions of MOND, the Galaxy's external field effect makes planetary and binary-star orbits slowly rotate in calculable ways, worked out here for any orbit shape and orientation.",
+      "people": "Lorenzo Iorio (affiliation not in source)",
+      "links": [
+        {
+          "label": "arXiv:2612.33473 ↗",
+          "url": "https://arxiv.org/abs/2612.33473"
+        }
+      ],
+      "stage": 1,
+      "stage_headline": "Stage 1 of 5: an idea, not yet tested.",
+      "stage_note": "An analytic prediction; the abstract fits no data. Headline numbers not yet seen.",
+      "impact_heading": "IF TRUE, HOW BIG A DEAL?",
+      "impact": "MEDIUM",
+      "impact_text": "It turns MOND into precise, checkable predictions for the Solar System, exoplanets and binary stars.",
+      "details": [
+        {
+          "heading": "What the work shows",
+          "text": "Formulas for long-term orbit changes the effect would cause, plus signatures in star spectra."
+        },
+        {
+          "heading": "Still unknown",
+          "text": "Whether the full paper compares the numbers with planetary ephemerides or binary-star timing."
+        },
+        {
+          "heading": "Would make it more convincing",
+          "text": "Predicted sizes set against current ephemeris and pulsar-timing error bars, for the MOND versions that have this effect."
+        },
+        {
+          "heading": "Would prove it wrong",
+          "text": "Measured orbit changes (Saturn and outer planets, wide binaries, pulsars) smaller than predicted would rule out those MOND versions."
+        }
+      ],
+      "follow": [
+        {
+          "name": "Lorenzo Iorio",
+          "role": "Author"
+        }
+      ],
+      "todo": "No action.",
+      "rule_label": "Trigger",
+      "rule_text": "Revisit if a follow-up gives a number compared with ephemeris data.",
+      "needs_owner": false,
+      "compare_text": "The wide-binary dispute: an MNRAS 2026 paper finding no evidence for MOND versus a preprint (arXiv:2607.14450) claiming a MOND-type anomaly; status overview in the MOND white paper (arXiv:2612.15663).",
+      "compare_link": {
+        "label": "MNRAS 2026: no evidence for MOND in wide binaries ↗",
+        "url": "https://scixplorer.org/abs/2026MNRAS.547ag342C/abstract"
+      },
+      "primary_link": {
+        "label": "arXiv: MOND external field effect and orbital precessions ↗",
+        "url": "https://arxiv.org/abs/2612.33473"
+      }
+    },
+    {
+      "id": "ppoisson",
+      "nav": "P-POISSON",
+      "label": "WATCH",
+      "label_detail": "",
+      "meta": "MODIFIED GRAVITY · ARXIV PREPRINT · DEC 22",
+      "claim": "A relativistic gravity theory built only from torsion reduces to a modified Poisson equation in weak fields, giving Newton for p=2 and, apparently, MOND-like galaxy dynamics for p=3.",
+      "people": "Sergio Mendoza, Sarahí Silva (affiliations not in source)",
+      "links": [
+        {
+          "label": "arXiv:2612.36326 ↗",
+          "url": "https://arxiv.org/abs/2612.36326"
+        }
+      ],
+      "stage": 1,
+      "stage_headline": "Stage 1 of 5: an idea, not yet tested.",
+      "stage_note": "Theory only. The abstract stub is cut off at the p=3 case, so the MOND-like reading is inferred.",
+      "impact_heading": "IF TRUE, HOW BIG A DEAL?",
+      "impact": "MEDIUM",
+      "impact_text": "Every MOND-like idea needs a relativistic version that survives lensing, cosmology and gravitational-wave tests.",
+      "details": [
+        {
+          "heading": "What the work shows",
+          "text": "A weak-field limit that works mathematically. That is all we saw."
+        },
+        {
+          "heading": "Still unknown",
+          "text": "Gravitational-wave speed, lensing, cosmology and stability."
+        },
+        {
+          "heading": "Would make it more convincing",
+          "text": "Showing gravitational waves travel at light speed, plus fits to lensing and cluster data."
+        },
+        {
+          "heading": "Would prove it wrong",
+          "text": "Gravitational waves at a different speed from light, or lensing that doesn't match the dynamics."
+        }
+      ],
+      "follow": [
+        {
+          "name": "Sergio Mendoza",
+          "role": "Author"
+        }
+      ],
+      "todo": "No action.",
+      "rule_label": "Trigger",
+      "rule_text": "Revisit on a v2 or follow-up with gravitational-wave or lensing constraints.",
+      "needs_owner": false,
+      "compare_text": "GW170817/GRB 170817A, where gravitational waves and light arrived almost together (link cited from memory, not reopened this week).",
+      "compare_link": {
+        "label": "arXiv:1710.05834 ↗",
+        "url": "https://arxiv.org/abs/1710.05834"
+      },
+      "primary_link": {
+        "label": "arXiv: torsion gravity and a p-Poisson weak-field limit ↗",
+        "url": "https://arxiv.org/abs/2612.36326"
+      }
+    },
+    {
+      "id": "collapseqec",
+      "nav": "COLLAPSE QEC",
+      "label": "WATCH",
+      "label_detail": "",
+      "meta": "CONSCIOUSNESS AND COLLAPSE · ARXIV PREPRINT · DEC 23",
+      "claim": "Trapped-ion error correction at two code sizes (d=3 and d=5, 66 physical qubits) could put limits on the extra noise objective-collapse models predict.",
+      "people": "Alexander Buts (affiliation not in source)",
+      "links": [
+        {
+          "label": "arXiv:2612.39954 ↗",
+          "url": "https://arxiv.org/abs/2612.39954"
+        }
+      ],
+      "stage": 1,
+      "stage_headline": "Stage 1 of 5: an idea, not yet tested.",
+      "stage_note": "A proposal with no data.",
+      "impact_heading": "IF IT WORKS, HOW BIG A DEAL?",
+      "impact": "LOW",
+      "impact_text": "Low to medium: it could add a new kind of test of collapse models, but only as limits.",
+      "details": [
+        {
+          "heading": "What the work shows",
+          "text": "An unusually careful abstract: error correction can remove some collapse noise entirely, rising errors at larger code sizes \"would not identify objective collapse by itself\", and collapse noise cannot be told apart from environmental noise of the same type."
+        },
+        {
+          "heading": "Still unknown",
+          "text": "Expected sensitivity compared with existing collapse-model limits, and whether any lab plans to run it."
+        },
+        {
+          "heading": "Would make it more convincing",
+          "text": "A specific collapse model mapped onto the noise operator, with a predicted size above the hardware's background noise."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "As the author says, it can only set limits. It cannot confirm collapse."
+        }
+      ],
+      "follow": [
+        {
+          "name": "Alexander Buts",
+          "role": "Author"
+        }
+      ],
+      "todo": "No funding.",
+      "rule_label": "Trigger",
+      "rule_text": "Revisit if a trapped-ion group actually runs the test.",
+      "needs_owner": false,
+      "compare_text": "Existing collapse-model limits from underground germanium radiation tests (Diósi–Penrose bounds). URL not re-confirmed this week.",
+      "compare_link": {
+        "label": "",
+        "url": ""
+      },
+      "primary_link": {
+        "label": "arXiv: bounding collapse noise with trapped-ion error correction ↗",
+        "url": "https://arxiv.org/abs/2612.39954"
+      }
+    },
+    {
+      "id": "mufuse",
+      "nav": "MUFUSE",
+      "label": "WATCH",
+      "label_detail": "LENR BENCHMARK-IN-WAITING",
+      "meta": "FUSION IN SOLIDS · ARXIV PREPRINT · DEC 21",
+      "claim": "A detector and data system has been built to measure muon-catalysed fusion in deuterium–tritium inside a large diamond anvil cell, so far at up to 933 MPa and 20–400 K.",
+      "people": "D. Mayer, H. P. Binney, S. Varner, M. Khandaker et al. (affiliations not in source)",
+      "links": [
+        {
+          "label": "arXiv:2612.35231 ↗",
+          "url": "https://arxiv.org/abs/2612.35231"
+        }
+      ],
+      "stage": 0,
+      "stage_headline": "Instrument paper, no result yet.",
+      "stage_note": "Describes detectors and data acquisition; no fusion rate has been reported.",
+      "impact_heading": "IF IT WORKS, HOW BIG A DEAL?",
+      "impact": "MEDIUM",
+      "impact_text": "As a benchmark: careful mainstream fusion rates in dense hydrogen that claims of solid-state fusion enhancement should be checked against.",
+      "details": [
+        {
+          "heading": "What the work shows",
+          "text": "The measurement setup and the pressure and temperature range reached so far."
+        },
+        {
+          "heading": "Still unknown",
+          "text": "Fusion rates versus density. Headline results not yet seen."
+        }
+      ],
+      "follow": [
+        {
+          "name": "MuFusE collaboration",
+          "role": "Team running the measurement"
+        }
+      ],
+      "todo": "No action.",
+      "rule_label": "Trigger",
+      "rule_text": "Revisit when the first published rate measurement appears.",
+      "needs_owner": false,
+      "compare_text": "The ARPA-E LENR instrumentation paper (date not checked); also the Google-funded 2019 Nature null study (Berlinguette et al.; URL not re-checked).",
+      "compare_link": {
+        "label": "ARPA-E LENR instrumentation paper ↗",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/15361055.2026.2762618"
+      },
+      "primary_link": {
+        "label": "arXiv: MuFusE detector and data system ↗",
+        "url": "https://arxiv.org/abs/2612.35231"
+      }
+    },
+    {
+      "id": "galileonull",
+      "nav": "GALILEO NULL",
+      "label": "CRITIQUE",
+      "label_detail": "",
+      "meta": "UAP · BLOG POST · ~DEC 22",
+      "claim": "The Galileo Project's sky cameras show no anomalous object along the line of sight of the triangular UFO reported over Arlington and Winchester, MA, on Dec 12, 2026.",
+      "people": "Avi Loeb (author); analysis by \"Alex\" (surname not in source), repeated independently by Jacob Haqq-Misra and Richard Cloete (affiliations not in source)",
+      "links": [
+        {
+          "label": "Medium: Galileo Project does not confirm UFOs ↗",
+          "url": "https://avi-loeb.medium.com/the-galileo-project-observatory-does-not-confirm-ufos-above-arlington-winchester-massachusetts-3aa00472584b"
+        }
+      ],
+      "stage": 2,
+      "stage_headline": "Stage 2 of 5: uses data, but no comparison group.",
+      "stage_note": "Instrument data (Alcor and Dalek systems, 5:45–7:00 PM EST) and a second analyst, but no published detection-efficiency check for an object like this. Post date inferred from a \"3 days ago\" search index.",
+      "impact_heading": "WHY IT MATTERS",
+      "impact": "",
+      "impact_text": "A single civilian case with five database reports, no checked images and no official statement, but a good template for sensor-based checks of sighting claims.",
+      "details": [
+        {
+          "heading": "What they say",
+          "text": "No anomalous object appears in the camera data over the reported window. The post notes the first and later witness descriptions look like different objects."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Unknown whether the target was within the cameras' field of view and sensitivity, or what weather and range were."
+        },
+        {
+          "heading": "Would make it more convincing",
+          "text": "A published detection-efficiency calculation for the reported size, height and brightness."
+        }
+      ],
+      "follow": [
+        {
+          "name": "Avi Loeb",
+          "role": "Galileo Project, author"
+        },
+        {
+          "name": "Richard Cloete",
+          "role": "Independent re-analysis"
+        },
+        {
+          "name": "Jacob Haqq-Misra",
+          "role": "Independent re-analysis"
+        }
+      ],
+      "todo": "None.",
+      "rule_label": "",
+      "rule_text": "",
+      "needs_owner": false,
+      "compare_text": "An independent Dec 23 analysis of AARO's dashboard: its totals (953 closed-case resolutions, 643 shape entries, 1,219 altitude entries) come from different tables, so percentages can't be applied across them.",
+      "compare_link": {
+        "label": "AARO dashboard statistics, Dec 2026 ↗",
+        "url": "https://newspaceeconomy.ca/2026/12/24/aaro-uap-dashboard-statistics-closed-cases-morphology-altitude-december-2026/"
+      },
+      "primary_link": {
+        "label": "Medium: The Galileo Project Observatory does not confirm UFOs above Arlington/Winchester ↗",
+        "url": "https://avi-loeb.medium.com/the-galileo-project-observatory-does-not-confirm-ufos-above-arlington-winchester-massachusetts-3aa00472584b"
+      }
+    },
+    {
+      "id": "activeinference",
+      "nav": "ACTIVE INFERENCE",
+      "label": "CRITIQUE",
+      "label_detail": "MILD",
+      "meta": "CONSCIOUSNESS THEORY · ARXIV COMMENT · DEC 22",
+      "claim": "Whyte et al.'s active-inference \"minimal theory of consciousness\" is appealing but may not be truly minimal.",
+      "people": "Shervin Safavi (affiliation not in source)",
+      "links": [
+        {
+          "label": "arXiv:2612.37999 ↗",
+          "url": "https://arxiv.org/abs/2612.37999"
+        }
+      ],
+      "stage": 0,
+      "stage_headline": "Commentary, not data.",
+      "stage_note": "A \"Comment on\" paper; no new evidence.",
+      "impact_heading": "WHY IT MATTERS",
+      "impact": "",
+      "impact_text": "Low relevance unless the foundation funds active-inference work.",
+      "details": [
+        {
+          "heading": "What he says",
+          "text": "The proposal is appealing, but its claim to minimality is questioned."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "We saw only the abstract; the specific arguments are not yet seen."
+        }
+      ],
+      "follow": [
+        {
+          "name": "Shervin Safavi",
+          "role": "Comment author"
+        }
+      ],
+      "todo": "Skim only if the foundation has active-inference grantees.",
+      "rule_label": "",
+      "rule_text": "",
+      "needs_owner": false,
+      "compare_text": "",
+      "compare_link": {
+        "label": "",
+        "url": ""
+      },
+      "primary_link": {
+        "label": "arXiv: Comment on a minimal theory of consciousness ↗",
+        "url": "https://arxiv.org/abs/2612.37999"
+      }
+    },
+    {
+      "id": "setilifetime",
+      "nav": "SETI LIMITS",
+      "label": "BENCHMARK",
+      "label_detail": "",
+      "meta": "TECHNOSIGNATURES · ARXIV PREPRINT · DEC 21",
+      "claim": "Repeated radio SETI visits can distinguish transmitter lifetime patterns, and applied to Breakthrough Listen's 882-target GBT L-band survey the upper limit on transmitters loosens from 2.67% (always-on) to 25.4% (on 30% of the time) and 49.9% (continuous through all three scans).",
+      "people": "Hayato Shimabukuro (affiliation not in source)",
+      "links": [
+        {
+          "label": "arXiv:2612.34355 ↗",
+          "url": "https://arxiv.org/abs/2612.34355"
+        },
+        {
+          "label": "Astrobiology.com coverage ↗",
+          "url": "https://astrobiology.com/2026/12/23/identifying-technosignature-lifetime-distributions-with-repeated-radio-seti-observations/"
+        }
+      ],
+      "stage": 2,
+      "stage_headline": "Stage 2 of 5: uses data, but no comparison group.",
+      "stage_note": "Real survey data plus modelling; a comparison group does not apply. Limits are 95% upper limits assuming a 0.127 chance of recovering a real signal (28.7% for the 30% duty case using measured scan start times).",
+      "impact_heading": "WHY IT MATTERS",
+      "impact": "",
+      "impact_text": "Shows that \"no detection\" limits loosen a lot if transmitters are intermittent; the standard to check any repeat-signal claim against.",
+      "details": [
+        {
+          "heading": "What the work shows",
+          "text": "How SETI non-detection limits depend on assumed transmitter lifetime and duty cycle."
+        },
+        {
+          "heading": "Still unknown",
+          "text": "How sensitive the results are to the assumed 0.127 recovery rate."
+        }
+      ],
+      "follow": [
+        {
+          "name": "Hayato Shimabukuro",
+          "role": "Author"
+        },
+        {
+          "name": "Breakthrough Listen team",
+          "role": "Survey data source"
+        }
+      ],
+      "todo": "Use these limits as the reference for any repeat-signal claim. No outreach.",
+      "rule_label": "",
+      "rule_text": "",
+      "needs_owner": false,
+      "compare_text": "Breakthrough Listen's galaxy-cluster search found no credible candidates (Dec 1); see also \"First Decade of Breakthrough Listen\" (arXiv:2610.07482).",
+      "compare_link": {
+        "label": "SARAO: Breakthrough Listen searches trillions of stars ↗",
+        "url": "https://www.sarao.ac.za/news/breakthrough-listen-searches-for-alien-technology-among-trillions-of-stars/"
+      },
+      "primary_link": {
+        "label": "arXiv: Identifying technosignature lifetime distributions with repeated radio SETI observations ↗",
+        "url": "https://arxiv.org/abs/2612.34355"
+      }
+    }
+  ],
+  "left_out": "Left out: three routine physics.gen-ph model-fitting papers, mainstream DESI/dark-energy and Casimir/vacuum papers, an unopened Milky Way–M31 orbit paper (possible MOND benchmark), the SETI Institute ALPACA move, off-topic Retraction Watch items, and out-of-window items including the Dec 17 JSE psi papers (von Stillfried et al. preregistered micro-PK null, Schwartz survival claims, the Bierman et al. power comment and reply), which should run next week if last issue missed them.",
+  "searched_note": "Searched arXiv listings, JSE, PsyArXiv, Journal of Parapsychology, Retraction Watch, PubPeer, NASA NTRS, Breakthrough Listen, SETI Institute, Galileo Project and AARO via search results only (no full PDFs); nothing new this week on in-window psi, LENR claims, zero-point physics, physics.gen-ph or official UAP sensor releases. DARPA MARRS, Bial and Templeton grants, PLOS ONE and Royal Society Open Science psi papers, and Quanta were not searched because of tool limits.",
+  "start": "2026-12-19",
+  "end": "2026-12-25",
+  "generated": "2026-12-25",
+  "generated_at": "2026-12-25T19:27:11+00:00"
+}
